@@ -1,0 +1,20 @@
+JDT standalone selected-release compatibility integration
+
+This artifact includes Eclipse JDT Core and ECJ 3.46.0, copyright IBM Corporation and others,
+under Eclipse Public License 2.0. Upstream source revision:
+247b3dbfeb183cc6fc364722953862664210d516 (eclipse-jdt/eclipse.jdt.core).
+ECJ upstream source revision: ef3d6f2115df89d7964bc13aa363ab8d6bd21256.
+The original copyright, license and contributor header is retained in ASTParser.java.
+
+Local modification: when a standalone binary signature classpath has no java.base
+module descriptor, require actual binary java.lang.Object and java.lang.String.
+The check does not add the host platform. JDT class bytes outside ASTParser and its generated companion are unchanged.
+Original signature metadata is removed because the rebuilt JAR is not signed by Eclipse.
+Both upstream about.html notices are retained under META-INF/upstream-jdt-core and
+META-INF/upstream-ecj. Core and ECJ share a single unsigned provider to avoid signer
+conflicts in their shared packages; ECJ class bytes are unchanged. Full license: LICENSE-EPL-2.0.txt in this directory.
+The modified source is supplied at frontends/frontend-jdt/jdt-standalone/src/main/java/
+org/eclipse/jdt/core/dom/ASTParser.java in the accompanying Java module source tree.
+
+This notice and the EPL scope cover this JDT derivative only. The parser's first-party
+material is separately licensed under Apache License 2.0; see LICENSE in the Java module.

@@ -1,0 +1,4 @@
+variant_version: "1.0"
+id: mutation-suite
+mutation_manifest: ../mutations/cases.yaml
+oracle_rewrite_allowed: false

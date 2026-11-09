@@ -1,0 +1,2 @@
+#!/usr/bin/env node
+const dep = require('../safe.cjs'); dep();

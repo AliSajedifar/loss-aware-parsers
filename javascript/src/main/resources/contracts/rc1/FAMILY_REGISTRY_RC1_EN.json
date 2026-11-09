@@ -1,0 +1,130 @@
+{
+  "status": "PROPOSED_DESIGN_RC1_NOT_EXECUTED",
+  "profile_id": "JAVASCRIPT_NATIVE_MONOLITH_V1_RC1",
+  "family_rules": [
+    {
+      "family": "JS.FILE",
+      "dimension": "FILE",
+      "universe_kind": "INVENTORY",
+      "obligation": "Original requested source-file candidates, before acquisition or admission."
+    },
+    {
+      "family": "JS.REGION",
+      "dimension": "REGION",
+      "universe_kind": "INVENTORY",
+      "obligation": "Discovered container regions; unknown contents remain unobservable, not zero."
+    },
+    {
+      "family": "JS.ENTITY",
+      "dimension": "ENTITY",
+      "universe_kind": "SOURCE_AND_LANGUAGE_RULE",
+      "obligation": "Native source anchors and explicitly required implicit environments/scopes; no fabricated Java owners."
+    },
+    {
+      "family": "JS.DECLARATION",
+      "dimension": "ENTITY",
+      "universe_kind": "SOURCE",
+      "obligation": "Every authored declaration occurrence; multiple occurrences may refer to one proven binding."
+    },
+    {
+      "family": "JS.BINDING",
+      "dimension": "BINDING",
+      "universe_kind": "DERIVED_SEMANTIC",
+      "obligation": "Native binding identities from independent scope/declaration rules, not mapper output."
+    },
+    {
+      "family": "JS.REFERENCE",
+      "dimension": "RESOLUTION",
+      "universe_kind": "SOURCE",
+      "obligation": "Every admitted identifier/member/this/super/JSX/label use surface, irrespective of resolution success."
+    },
+    {
+      "family": "JS.CAPTURE",
+      "dimension": "RELATION",
+      "universe_kind": "DERIVED_SEMANTIC",
+      "obligation": "Capture obligations independently determined from source reference and lexical binding evidence; unknown binding evidence does not prove no capture."
+    },
+    {
+      "family": "JS.INVOCATION",
+      "dimension": "RESOLUTION",
+      "universe_kind": "SOURCE",
+      "obligation": "Written CALL/NEW/TAGGED_TEMPLATE/DYNAMIC_IMPORT sites; subordinate projections do not create extra calls."
+    },
+    {
+      "family": "JS.MODULE",
+      "dimension": "RESOLUTION",
+      "universe_kind": "SOURCE",
+      "obligation": "Written module/import/export/load surfaces under an explicit context, including uncertainty."
+    },
+    {
+      "family": "JS.PROPERTY",
+      "dimension": "ORDERED_SYNTAX",
+      "universe_kind": "SOURCE",
+      "obligation": "Each property/spread/member-write occurrence; duplicate names retained."
+    },
+    {
+      "family": "JS.ARRAY_ELEMENT",
+      "dimension": "ORDERED_SYNTAX",
+      "universe_kind": "SOURCE",
+      "obligation": "Each written element/spread/elision slot, with ordinal."
+    },
+    {
+      "family": "JS.PATTERN",
+      "dimension": "BINDING",
+      "universe_kind": "SOURCE",
+      "obligation": "Each native declaration/assignment pattern node, with explicit mode and nested order."
+    },
+    {
+      "family": "JS.LITERAL",
+      "dimension": "LITERAL",
+      "universe_kind": "SOURCE",
+      "obligation": "Written literal/template chunk syntax without runtime evaluation."
+    },
+    {
+      "family": "JS.COMMENT",
+      "dimension": "LEXICAL",
+      "universe_kind": "SOURCE",
+      "obligation": "Admitted comments/shebang; source declaration-name projections join declaration/entity candidates."
+    },
+    {
+      "family": "JS.STRUCTURAL",
+      "dimension": "RELATION",
+      "universe_kind": "SOURCE_AND_LANGUAGE_RULE",
+      "obligation": "Source structural relations and their explicit native declaration obligations."
+    },
+    {
+      "family": "JS.SCOPE_DECISION",
+      "dimension": "SCOPE",
+      "universe_kind": "INVENTORY",
+      "obligation": "Explicit root/file/region/context admission decisions, including excluded candidates."
+    },
+    {
+      "family": "JS.NORMALIZATION",
+      "dimension": "NORMALIZATION",
+      "universe_kind": "PROCESS_OBLIGATION",
+      "obligation": "A bounded declared list of source/identity normalization obligations, independent of resulting output."
+    },
+    {
+      "family": "JS.VALIDATION",
+      "dimension": "VALIDATION",
+      "universe_kind": "PROCESS_OBLIGATION",
+      "obligation": "A bounded declared list of required integrity obligations, not a second source census or per-field campaign."
+    },
+    {
+      "family": "JAVA.ANNOTATION",
+      "dimension": "NOT_APPLICABLE",
+      "universe_kind": "NOT_APPLICABLE",
+      "obligation": "No candidates in the ordinary-JavaScript profile; explicit applicability record required. Decorator syntax requires a separately admitted native profile."
+    }
+  ],
+  "candidate_key_rule": "kind equals the registered family; dimension is the listed dimension; source_key is the canonical source/input/obligation key. NOT_APPLICABLE emits no fabricated candidate.",
+  "observation_basis_rules": {
+    "INVENTORY": "REGION_INVENTORY (includes file/root inventory)",
+    "SOURCE": "INDEPENDENT_SOURCE_TRAVERSAL",
+    "DERIVED_SEMANTIC": "LANGUAGE_RULE based on independent source/scope evidence",
+    "SOURCE_AND_LANGUAGE_RULE": "INDEPENDENT_SOURCE_TRAVERSAL for authored candidates, LANGUAGE_RULE for implicit candidates",
+    "PROCESS_OBLIGATION": "CONTRACT_OBLIGATION declared from profile/input before output",
+    "NOT_APPLICABLE": "No candidate; explicit family policy"
+  },
+  "closure_rule": "Exact identity/multiplicity/owner/span/terminal joins within each independently declared universe; do not derive candidate lists from emitted facts or terminal events."
+}

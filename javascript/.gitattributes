@@ -1,0 +1,2 @@
+# Preserve byte-bound fixture hashes, including BOM and CRLF controls.
+/src/test/resources/** -text

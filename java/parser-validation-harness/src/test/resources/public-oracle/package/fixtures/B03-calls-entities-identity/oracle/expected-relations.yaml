@@ -1,0 +1,284 @@
+oracle_version: '2.1'
+authoring_status: AUTHORING_COMPLETE
+closed_world: true
+expectation_unit:
+  fixture_id: B03
+  variant_id: degraded
+authoring_required_fields:
+- invocation_occurrence
+- occurrence_multiplicity
+- exact_utf8_span
+- exact_source_slice
+- declared_target_status
+- resolution_evidence
+facts:
+  invocation_sites:
+  - id: site:3dba71d27c3ea28ef950e7f69ddc7345916fb9ec59ff76453d05d48da4aee32b
+    semantic_key: m2m-id-v1|kind=4:site|containing=322:m2m-id-v1|kind=4:exec|name=3:run|owner=224:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=136:m2m-id-v1|kind=4:file|path=28:project/src/main/java/A.java|root=69:root:7744b9bb1a3b2c34e21e7da0e7bf3ec16b38256103bfbb604bebb555e8e28a62|name=1:A|package=0:|parameters=2:[]|typeParameterCount=1:0|varargs=5:false|endUtf8=3:186|file=136:m2m-id-v1|kind=4:file|path=28:project/src/main/java/A.java|root=69:root:7744b9bb1a3b2c34e21e7da0e7bf3ec16b38256103bfbb604bebb555e8e28a62|kind=11:METHOD_CALL|ordinal=1:0|startUtf8=3:177
+    caller_id: exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2
+    file_id: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+    kind: METHOD_CALL
+    lexical_name: missing
+    lexical_descriptor: missing()
+    span:
+      file_id: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+      start_utf8_byte: 177
+      end_utf8_byte: 186
+      start_original_byte: 177
+      end_original_byte: 186
+      start_position:
+        line: 13
+        column: 4
+      end_position:
+        line: 13
+        column: 13
+    exact_source_slice: missing()
+    argument_count: 0
+    declared_target:
+      requested: true
+      attempted: true
+      status: UNRESOLVED
+      candidates: []
+      descriptor: missing()
+      diagnostic_ids:
+      - diagnostic:da1eb487ae2f40a47102d002783f7b1e3e1c680590240011e33a8e0062b6ed13
+      cause_code: DECLARATION_NOT_FOUND
+    requirement_refs:
+    - JPR-LEX-001
+    - JPR-REL-002
+    - JPR-RES-001
+    - JPR-RES-002
+  - id: site:7079b5b1a144963d113a7b982a289bb2d00df5fef91d3396f87689c0e3a6a4b4
+    semantic_key: m2m-id-v1|kind=4:site|containing=322:m2m-id-v1|kind=4:exec|name=3:run|owner=224:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=136:m2m-id-v1|kind=4:file|path=28:project/src/main/java/A.java|root=69:root:7744b9bb1a3b2c34e21e7da0e7bf3ec16b38256103bfbb604bebb555e8e28a62|name=1:A|package=0:|parameters=2:[]|typeParameterCount=1:0|varargs=5:false|endUtf8=3:171|file=136:m2m-id-v1|kind=4:file|path=28:project/src/main/java/A.java|root=69:root:7744b9bb1a3b2c34e21e7da0e7bf3ec16b38256103bfbb604bebb555e8e28a62|kind=16:CONSTRUCTOR_CALL|ordinal=1:0|startUtf8=3:156
+    caller_id: exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2
+    file_id: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+    kind: CONSTRUCTOR_CALL
+    lexical_name: Object
+    lexical_descriptor: new Object()
+    span:
+      file_id: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+      start_utf8_byte: 156
+      end_utf8_byte: 171
+      start_original_byte: 156
+      end_original_byte: 171
+      start_position:
+        line: 12
+        column: 23
+      end_position:
+        line: 12
+        column: 38
+    exact_source_slice: new Object() {}
+    argument_count: 0
+    declared_target:
+      requested: true
+      attempted: true
+      status: RESOLVED_EXTERNAL
+      target:
+        reference_kind: EXTERNAL
+        descriptor: java.lang.Object.<init>()
+        origin: java.base
+        external_id: external:0d6c1b8d8b5917b0198838d278d51c2b30dc0ad4f9b3fa2563f5ab0c496b02b7
+      candidates: []
+      descriptor: java.lang.Object.<init>()
+      diagnostic_ids: []
+    requirement_refs:
+    - JPR-LEX-001
+    - JPR-REL-002
+    - JPR-RES-001
+    - JPR-RES-002
+  relations:
+  - id: relation:09e3568a56b72de15dfe1f9901230b3c91fc1687a3dc89b6505fe0c4384b44da
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044|target=69:type:7e17a94ec71a140bd89d2f0ffe299744ba1841be8ea0fa6d8dd3b2e46857a14d
+    kind: DECLARES_TYPE
+    source_id: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:7e17a94ec71a140bd89d2f0ffe299744ba1841be8ea0fa6d8dd3b2e46857a14d
+      descriptor: A
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:16a02adebd0b819dda02621524bd5dc634373f673c9d2e28ca402b5a521c655c
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2|target=69:type:418120d5a353ee8448abe5fc9a85efa9b114c8217af7c1b7bc198eaa1fd294d0
+    kind: DECLARES_TYPE
+    source_id: exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:418120d5a353ee8448abe5fc9a85efa9b114c8217af7c1b7bc198eaa1fd294d0
+      descriptor: Object
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:20325026672b527b5146cceff1bc118d10b20000623a80d07605e2f78b5bd18b
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:7e17a94ec71a140bd89d2f0ffe299744ba1841be8ea0fa6d8dd3b2e46857a14d|target=69:exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2
+    kind: DECLARES_EXECUTABLE
+    source_id: type:7e17a94ec71a140bd89d2f0ffe299744ba1841be8ea0fa6d8dd3b2e46857a14d
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2
+      descriptor: run()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:3cddd6e812f3c49a868730930176591d4ea7262dcc64b6fa4dee8b71d44316b7
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:fb69c22ca8d70cf37b4e2f9033953122bd73fcb0282055d53a8fff13c49dc016|target=69:exec:0884a18eb0683209a36db96f1af2c572c0fd7f3d5ddf58c46dfff1cf1c8b2add
+    kind: DECLARES_EXECUTABLE
+    source_id: type:fb69c22ca8d70cf37b4e2f9033953122bd73fcb0282055d53a8fff13c49dc016
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:0884a18eb0683209a36db96f1af2c572c0fd7f3d5ddf58c46dfff1cf1c8b2add
+      descriptor: <init>()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:4747718095d1edd14dde27091f11edb2a61f6cdd68332222b3b2a99411282066
+    semantic_key: m2m-id-v1|kind=8:relation|kind=16:INVOKES_DECLARED|site=69:site:7079b5b1a144963d113a7b982a289bb2d00df5fef91d3396f87689c0e3a6a4b4|source=69:exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2|target=25:java.lang.Object.<init>()
+    kind: INVOKES_DECLARED
+    source_id: exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2
+    target_reference:
+      reference_kind: EXTERNAL
+      descriptor: java.lang.Object.<init>()
+      origin: java.base
+      external_id: external:0d6c1b8d8b5917b0198838d278d51c2b30dc0ad4f9b3fa2563f5ab0c496b02b7
+    site_id: site:7079b5b1a144963d113a7b982a289bb2d00df5fef91d3396f87689c0e3a6a4b4
+    occurrence_index: 0
+    evidence_channel: JAVA_DECLARED_TARGET
+    declared_target:
+      requested: true
+      attempted: true
+      status: RESOLVED_EXTERNAL
+      target:
+        reference_kind: EXTERNAL
+        descriptor: java.lang.Object.<init>()
+        origin: java.base
+        external_id: external:0d6c1b8d8b5917b0198838d278d51c2b30dc0ad4f9b3fa2563f5ab0c496b02b7
+      candidates: []
+      descriptor: java.lang.Object.<init>()
+      diagnostic_ids: []
+    requirement_refs:
+    - JPR-REL-002
+    - JPR-RES-001
+    - JPR-RES-002
+  - id: relation:5764340906a097159d9f95f48236bf9e1b97878485521df7cacc9bdd411d2a89
+    semantic_key: m2m-id-v1|kind=8:relation|kind=16:INVOKES_DECLARED|site=69:site:3dba71d27c3ea28ef950e7f69ddc7345916fb9ec59ff76453d05d48da4aee32b|source=69:exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2|target=9:missing()
+    kind: INVOKES_DECLARED
+    source_id: exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2
+    target_reference:
+      reference_kind: UNRESOLVED
+      descriptor: missing()
+      expected_kind: EXECUTABLE
+    site_id: site:3dba71d27c3ea28ef950e7f69ddc7345916fb9ec59ff76453d05d48da4aee32b
+    occurrence_index: 0
+    evidence_channel: JAVA_DECLARED_TARGET
+    declared_target:
+      requested: true
+      attempted: true
+      status: UNRESOLVED
+      candidates: []
+      descriptor: missing()
+      diagnostic_ids:
+      - diagnostic:da1eb487ae2f40a47102d002783f7b1e3e1c680590240011e33a8e0062b6ed13
+      cause_code: DECLARATION_NOT_FOUND
+    requirement_refs:
+    - JPR-REL-002
+    - JPR-RES-001
+    - JPR-RES-002
+  - id: relation:6fb1e8fc5446e36faf8a5e702159f059fc1e218b104123764c711d4b18bf3f7d
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:7e17a94ec71a140bd89d2f0ffe299744ba1841be8ea0fa6d8dd3b2e46857a14d|target=69:exec:8f61d8da73f8d35a27e263b8c240929106d9183a1f1fd98357645c18892e4729
+    kind: DECLARES_EXECUTABLE
+    source_id: type:7e17a94ec71a140bd89d2f0ffe299744ba1841be8ea0fa6d8dd3b2e46857a14d
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:8f61d8da73f8d35a27e263b8c240929106d9183a1f1fd98357645c18892e4729
+      descriptor: <init>()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:78231a21b94cc8d3cbd4dcf85fddc6dee473a4de5184612939b02fede91fa6f9
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044|target=69:type:2ce5d790ea18ef0c14386cea6cf406fe83f311cb4ee373de62e38506eb1d9c0f
+    kind: DECLARES_TYPE
+    source_id: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:2ce5d790ea18ef0c14386cea6cf406fe83f311cb4ee373de62e38506eb1d9c0f
+      descriptor: Pair
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:78570a3a126193dc7c8909e95e092b1ab9a0b12020e2dad31f7ed5d4f531a683
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2|target=69:type:f9a907d7ce9356cdd29b83bf5afa30443deb98c9c917fcb3110b1916585449ca
+    kind: DECLARES_TYPE
+    source_id: exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:f9a907d7ce9356cdd29b83bf5afa30443deb98c9c917fcb3110b1916585449ca
+      descriptor: Local
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:83e0dd413c32361ef2c2cbf7b870ee7650ffecc92f34ad7a3c888cd884c7a3e4
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044|target=69:type:a3284c569214d0c4a9eec71f464eca031de1eaa322944bbe6c1f389674a40c67
+    kind: DECLARES_TYPE
+    source_id: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:a3284c569214d0c4a9eec71f464eca031de1eaa322944bbe6c1f389674a40c67
+      descriptor: Marker
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:a79d7d9ba1006ffa89121b3c161db30273752be3963e564baffd29ec79e27986
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:type:7e17a94ec71a140bd89d2f0ffe299744ba1841be8ea0fa6d8dd3b2e46857a14d|target=69:type:28516ad3fb39bb201e1394aa13b818c74f3cf5b334a93586686abf8d00a58826
+    kind: DECLARES_TYPE
+    source_id: type:7e17a94ec71a140bd89d2f0ffe299744ba1841be8ea0fa6d8dd3b2e46857a14d
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:28516ad3fb39bb201e1394aa13b818c74f3cf5b334a93586686abf8d00a58826
+      descriptor: A.Member
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:bb4229ed8ea2ae70dbdd3676eb7d7d097d0a81fef174c1217e1e036e2b0178f8
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:2ce5d790ea18ef0c14386cea6cf406fe83f311cb4ee373de62e38506eb1d9c0f|target=69:exec:4aaadba43755835bf0b21669d1795974d2af12ff8838686d692606e6e678bd6e
+    kind: DECLARES_EXECUTABLE
+    source_id: type:2ce5d790ea18ef0c14386cea6cf406fe83f311cb4ee373de62e38506eb1d9c0f
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:4aaadba43755835bf0b21669d1795974d2af12ff8838686d692606e6e678bd6e
+      descriptor: <init>(int)
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:d77ee4932edf9e585d82ae32df8afa9ef18284f8099705ea39621afb85517a14
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044|target=69:type:fb69c22ca8d70cf37b4e2f9033953122bd73fcb0282055d53a8fff13c49dc016
+    kind: DECLARES_TYPE
+    source_id: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:fb69c22ca8d70cf37b4e2f9033953122bd73fcb0282055d53a8fff13c49dc016
+      descriptor: Choice
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:e50014f209aef5234a063a1c91170d65083355066190d70b6cc99de5fe4e6ae7
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:f9a907d7ce9356cdd29b83bf5afa30443deb98c9c917fcb3110b1916585449ca|target=69:exec:5f1c11d2f950b89f42d7f2afd37f4ed59bba0821964ebd6c50962b3689b56273
+    kind: DECLARES_EXECUTABLE
+    source_id: type:f9a907d7ce9356cdd29b83bf5afa30443deb98c9c917fcb3110b1916585449ca
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:5f1c11d2f950b89f42d7f2afd37f4ed59bba0821964ebd6c50962b3689b56273
+      descriptor: <init>()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:fd82c4d125153ba118621ac1689ad59f4a0b25b8989a41383823e1bfddd2e912
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:28516ad3fb39bb201e1394aa13b818c74f3cf5b334a93586686abf8d00a58826|target=69:exec:362d07490497df5e41738e546814c9dc93922a3bc6048b7033d77bd57bb6b8ce
+    kind: DECLARES_EXECUTABLE
+    source_id: type:28516ad3fb39bb201e1394aa13b818c74f3cf5b334a93586686abf8d00a58826
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:362d07490497df5e41738e546814c9dc93922a3bc6048b7033d77bd57bb6b8ce
+      descriptor: <init>()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001

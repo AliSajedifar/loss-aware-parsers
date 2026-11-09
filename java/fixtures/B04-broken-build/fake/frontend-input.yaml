@@ -1,0 +1,14 @@
+input_version: "2.1"
+package_name: b04
+source: project/src/main/java/b04/StillParsable.java
+encoding: UTF-8
+source_end_utf8: 72
+parse_status: PARSED_FULL
+native_candidate_counts: { declaration: 2, invocation: 0, annotation: 0, comment: 0 }
+declarations:
+  - { token: 1, kind: CLASS, name: StillParsable, owner: absent, nesting: TOP_LEVEL, start_utf8: 14, end_utf8: 71 }
+  - { token: 2, kind: METHOD, name: value, owner: 1, nesting: NOT_APPLICABLE, start_utf8: 44, end_utf8: 69, body_start_utf8: 56, body_end_utf8: 69 }
+invocations: []
+annotations: []
+comments: []
+resolutions: []

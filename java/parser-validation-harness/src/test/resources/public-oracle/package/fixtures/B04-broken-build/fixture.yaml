@@ -1,0 +1,27 @@
+fixture_version: "1.0"
+id: B04
+status: TECHNICALLY_PREPARED_FOR_ORACLE_AUTHORING
+language_level: 21
+scenario: discovery, build-model, and semantic stages fail independently
+required_variants: [normal, broken-non-source-build, manual-model]
+default_variant: normal
+requested_mode: FULL
+active_profiles: []
+root_role: PRODUCTION
+root_origin: MANIFEST
+root_inclusion: INCLUDED
+source_roots: [project/src/main/java]
+build_units:
+  - path: project
+    build_system: MAVEN
+    source_roots: [project/src/main/java]
+    frontend_inputs: [fake/frontend-input.yaml]
+technical_environment:
+  jdk_descriptor: fixture-jdk-21
+  jdk_distribution: fixture-jdk
+  jdk_version: "21"
+  build_tool_version: "Maven 3.9.12"
+  frontend_artifact: "frontend-fixture:2.0.0"
+active_requirements: [JPR-SCOPE-001, JPR-SCOPE-002, JPR-BUILD-001, JPR-BUILD-002, JPR-BUILD-003, JPR-ENT-001, JPR-ENT-002, JPR-ID-001, JPR-LEX-001, JPR-REL-001, JPR-CONF-001, JPR-DIAG-001, JPR-COV-001, JPR-REP-001, JPR-REP-002, JPR-REP-003, JPR-DET-001, JPR-VAL-001]
+input_manifest: input-manifest.yaml
+oracle_status: PENDING_INDEPENDENT_AUTHORING

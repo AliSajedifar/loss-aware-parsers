@@ -1,0 +1,13 @@
+{
+  "package": "example.invalid/tiny",
+  "declarations": {
+    "Runner": {"kind": "DEFINED_TYPE", "path": "decl.go", "span": [14, 45], "owner": "example.invalid/tiny"},
+    "Run": {"kind": "INTERFACE_METHOD", "path": "decl.go", "span": [38, 43], "owner": "Runner"},
+    "Local": {"kind": "FUNCTION", "path": "decl.go", "span": [46, 61], "owner": "example.invalid/tiny"},
+    "Use": {"kind": "FUNCTION", "path": "use.go", "span": [14, 54], "owner": "example.invalid/tiny"}
+  },
+  "calls": [
+    {"path": "use.go", "span": [36, 43], "owner": "Use", "target": "Local", "dispatch": {"kind": "DIRECT", "status": "STATIC_DECLARATION"}},
+    {"path": "use.go", "span": [45, 52], "owner": "Use", "target": "Run", "dispatch": {"kind": "INTERFACE", "status": "UNKNOWN"}}
+  ]
+}

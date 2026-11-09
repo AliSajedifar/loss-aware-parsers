@@ -1,0 +1,9 @@
+variant_version: "1.0"
+id: broken-non-source-build
+descriptor: project/pom.xml
+source_discovery_must_continue: true
+resolution_environment: INCOMPLETE
+build_execution:
+  kind: JAVAC_CONFIGURATION_PROBE
+  source: project/src/main/java/b04/StillParsable.java
+  release: "999"

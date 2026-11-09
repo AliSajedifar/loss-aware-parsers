@@ -1,0 +1,4 @@
+dependencies {
+    implementation project(':module-a')
+    implementation project(':module-b')
+}

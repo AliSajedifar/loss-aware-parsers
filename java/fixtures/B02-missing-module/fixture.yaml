@@ -1,0 +1,42 @@
+fixture_version: "1.0"
+id: B02
+status: TECHNICALLY_PREPARED_FOR_ORACLE_AUTHORING
+language_level: 21
+scenario: multi-module project with duplicate FQNs and one missing or excluded module
+required_variants: [complete, missing-module, excluded-module]
+default_variant: complete
+requested_mode: FULL
+active_profiles: []
+root_role: PRODUCTION
+root_origin: MANIFEST
+root_inclusion: INCLUDED
+build_units:
+  - path: modules/altlib
+    build_system: MANUAL
+    source_roots: [modules/altlib/src/main/java]
+    frontend_inputs: [fake/altlib-dup-Shared.yaml]
+  - path: modules/app
+    build_system: MANUAL
+    source_roots: [modules/app/src/main/java]
+    frontend_inputs: [fake/app-UseShared.yaml]
+  - path: modules/lib
+    build_system: MANUAL
+    source_roots: [modules/lib/src/main/java]
+    frontend_inputs: [fake/lib-Target.yaml, fake/lib-dup-Shared.yaml]
+technical_environment:
+  jdk_descriptor: fixture-jdk-21
+  jdk_distribution: fixture-jdk
+  jdk_version: "21"
+  build_tool_version: "Maven 3.9.12"
+  frontend_artifact: "frontend-fixture:2.0.0"
+active_requirements: [JPR-SCOPE-001, JPR-SCOPE-002, JPR-BUILD-001, JPR-BUILD-002, JPR-BUILD-003, JPR-ENT-001, JPR-ENT-002, JPR-ENT-003, JPR-ID-001, JPR-LEX-001, JPR-REL-001, JPR-REL-002, JPR-RES-001, JPR-RES-002, JPR-DIAG-001, JPR-COV-001, JPR-REP-001, JPR-REP-002, JPR-REP-003, JPR-DET-001, JPR-VAL-001]
+input_manifest: input-manifest.yaml
+oracle_status: PENDING_INDEPENDENT_AUTHORING
+# Technical description of the checked-in input topology. Every entry states where a source file is,
+# not what resolution outcome any variant should produce.
+topology_contract:
+  resolution_subject: api.Target
+  declaring_build_unit: modules/lib
+  duplicate_fqn: dup.Shared
+  duplicate_fqn_build_units: [modules/lib, modules/altlib]
+  forbidden_same_module_declaration: modules/app/src/main/java/api/Target.java

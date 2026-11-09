@@ -1,0 +1,13 @@
+input_version: "2.1"
+package_name: dep
+source: dependency/src/main/java/dep/Missing.java
+encoding: UTF-8
+source_end_utf8: 100
+parse_status: PARSED_FULL
+native_candidate_counts: { declaration: 3, invocation: 0, annotation: 0, comment: 0 }
+declarations:
+  - { token: 1, kind: CLASS, name: Missing, owner: absent, nesting: TOP_LEVEL, start_utf8: 14, end_utf8: 99 }
+  - { token: 2, kind: CONSTRUCTOR, name: Missing, owner: 1, nesting: NOT_APPLICABLE, start_utf8: 45, end_utf8: 65, body_start_utf8: 63, body_end_utf8: 65 }
+  - { token: 3, kind: METHOD, name: call, owner: 1, nesting: NOT_APPLICABLE, start_utf8: 69, end_utf8: 97, body_start_utf8: 95, body_end_utf8: 97 }
+invocations: []
+resolutions: []

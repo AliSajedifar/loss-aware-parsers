@@ -1,0 +1,7 @@
+input_version: "2.0"
+package_name: neutral
+source: project/src/main/java/neutral/Marker.java
+encoding: UTF-8
+source_end_utf8: 58
+parse_status: PARSED_FULL
+native_candidate_counts: {}

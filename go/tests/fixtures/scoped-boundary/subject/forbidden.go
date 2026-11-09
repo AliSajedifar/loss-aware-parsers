@@ -1,0 +1,3 @@
+package boundary
+
+THIS FORBIDDEN COMPANION IS NOT VALID GO

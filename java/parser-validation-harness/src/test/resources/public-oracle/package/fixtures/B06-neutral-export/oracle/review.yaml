@@ -1,0 +1,36 @@
+review_status: FROZEN
+reviewer: Codex (OpenAI AI assistant) /root; reviewer slot 1; session 01a070f4-cc41-7d92-9cd6-947349a47622
+implementation_output_may_update_oracle: false
+scientific_facts_authored: true
+reviewed_expected_hashes:
+  expected-facts.yaml: 893c6f427bb8c4615674999240aa0ebf6136fe043d8e810a18c8ef6e60c45386
+reviewed_input_hashes:
+  fake/frontend-input.yaml: 353e9494c904099096f90e6ee41da58f35d76bc8c64dea3b8a14850826319e3a
+  fixture.yaml: 4f5a74477111d51368b479d14416ed859a6cc99bcb562acf447628ea8ae9d749
+  input-manifest.yaml: 332994f6aea016d01f270ae6d028a9630d7883fbbb6554f34e252d4ae62c92d1
+  mutations/cases.yaml: 544c7963d50334254e2dc86f70aa74db5d36dfc15fae73172abea74c988d7558
+  project/src/main/java/b06/Neutral.java: 04d90970b98b6fb3f0901896943b2abd1e8a1f91d8139c94126d3c149801805e
+  reference-input-v2.json: ce30cce84799feabed7d1c8367b0ac234cccabbf1e6851589b524ff5ea3b8519
+  variants/mutation-suite.yaml: c93179cdfe1f3410bb24df8411f43f7e2bcf539edf3bb37a1613007671434ed8
+  variants/valid.yaml: d9474b3a461c64f5685d77d1cd22f8c7afc82740b1d44ac3e4ad485c1b8b85d0
+required_families:
+  valid:
+  - analysis
+  - repository_snapshots
+  - build_units
+  - source_roots
+  - scope_decisions
+  - source_files
+  - entities
+  - java_types
+  - executables
+  - fields
+  - annotation_facts
+  - lexical_facts
+  - comment_facts
+  - invocation_sites
+  - relations
+  - diagnostics
+  - coverage
+  - extensions
+  mutation-suite: NOT_AN_ANALYSIS_RUN

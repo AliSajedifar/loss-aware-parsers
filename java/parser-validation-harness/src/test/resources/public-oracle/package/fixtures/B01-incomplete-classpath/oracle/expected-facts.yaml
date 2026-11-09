@@ -1,0 +1,1089 @@
+oracle_version: '2.1'
+authoring_status: AUTHORING_COMPLETE
+closed_world: true
+expectation_unit:
+  fixture_id: B01
+  variant_id: baseline
+facts:
+  analysis:
+    analysis_id: analysis:79652066dcffc8667b841f3c92af3645ea9f7f40f190e742e29f3251533d51cf
+    schema_version: '2.1'
+    identity_version: m2m-id-v1
+    requested_mode: FULL
+    achieved_mode: FULL
+    scientific_config_hash: 39044328b2ccd0c04b47e3c367fad5cc01bcd8943cbfcc1859e898dee01f820a
+    implementation_config_hash: '0000000000000000000000000000000000000000000000000000000000000000'
+    scope_manifest_hash: ccdefb75148322797a5d2da11e6e16f2fd3c03e5e6a0cd0f9567fe2783a3e7fd
+    semantic_environment:
+      environment_hash: c4238c3507cea6615085c82795dfc1174d49efb48a00168e08a5375888551ab9
+      jdk_distribution: fixture-jdk
+      jdk_version: '21'
+      build_tool_version: Maven 3.9.12
+      ordered_classpath: []
+      ordered_module_path: []
+      source_hashes:
+      - 045d216811e4e66a0d079987ff15ec5f97684437441a56cfd1076fd68a3faf11
+      - 60a17053a01548406244a193808a124473094d01676ef56b744787bb644cd1d5
+      generated_output_hashes: []
+      frontend_artifacts:
+      - frontend-fixture:2.0.0
+    active_requirements:
+    - JPR-BUILD-001
+    - JPR-BUILD-002
+    - JPR-BUILD-003
+    - JPR-COV-001
+    - JPR-DET-001
+    - JPR-DIAG-001
+    - JPR-ENT-001
+    - JPR-ENT-002
+    - JPR-ENT-003
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    - JPR-REL-002
+    - JPR-REL-003
+    - JPR-REP-001
+    - JPR-REP-002
+    - JPR-REP-003
+    - JPR-RES-001
+    - JPR-RES-002
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+    - JPR-VAL-001
+    active_profiles: []
+  repository_snapshots:
+  - id: snapshot:87145178a3200c02cb72ea94ac6918b5ce7674181fd6d853f88def0fa1d232b4
+    semantic_key: m2m-id-v1|kind=8:snapshot|manifest=64:f6ce3cef3174677a9804063b1316b4640aef3ddc8ae855691c775f9dddf565d4|repository=21:synthetic-fixture:B01|revision=19:fixture-version:1.0|submodules=64:1e2c92b9bd7e9975b001ab206c39b1d45bfc47e543327fd361187ab5e74d8f1d
+    repository_key: synthetic-fixture:B01
+    revision: fixture-version:1.0
+    submodule_state_hash: 1e2c92b9bd7e9975b001ab206c39b1d45bfc47e543327fd361187ab5e74d8f1d
+    content_manifest_hash: f6ce3cef3174677a9804063b1316b4640aef3ddc8ae855691c775f9dddf565d4
+    requirement_refs:
+    - JPR-BUILD-001
+    - JPR-DET-001
+    - JPR-SCOPE-001
+  build_units:
+  - id: unit:1eb0edb8cba6a5f9cebc34aef9e1fdf972ff737e509c637b845cbbf9616f7bd0
+    semantic_key: m2m-id-v1|kind=4:unit|buildSystem=6:MANUAL|modulePath=0:|snapshot=73:snapshot:87145178a3200c02cb72ea94ac6918b5ce7674181fd6d853f88def0fa1d232b4
+    repository_snapshot_id: snapshot:87145178a3200c02cb72ea94ac6918b5ce7674181fd6d853f88def0fa1d232b4
+    build_system: MANUAL
+    module_path: .
+    compiler_level: 21
+    compiler_options: {}
+    ordered_classpath: []
+    ordered_module_path: []
+    dependency_edges: []
+    environment_hash: 781f398cfa70570c74fccd91bddf25bf31df0949c39d66fdb06f29927806d357
+    completeness_status: COMPLETE
+    diagnostic_ids: []
+    requirement_refs:
+    - JPR-BUILD-001
+    - JPR-BUILD-002
+    - JPR-BUILD-003
+  source_roots:
+  - id: root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59
+    semantic_key: m2m-id-v1|kind=4:root|origin=8:MANIFEST|path=21:project/src/main/java|role=10:PRODUCTION|unit=69:unit:1eb0edb8cba6a5f9cebc34aef9e1fdf972ff737e509c637b845cbbf9616f7bd0
+    build_unit_id: unit:1eb0edb8cba6a5f9cebc34aef9e1fdf972ff737e509c637b845cbbf9616f7bd0
+    path: project/src/main/java
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-BUILD-002
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+  - id: root:c0ccbc399809575ac2ee10ceb3d20469de8933dbe2b4482621d3be63b9fbec24
+    semantic_key: m2m-id-v1|kind=4:root|origin=8:MANIFEST|path=24:dependency/src/main/java|role=10:PRODUCTION|unit=69:unit:1eb0edb8cba6a5f9cebc34aef9e1fdf972ff737e509c637b845cbbf9616f7bd0
+    build_unit_id: unit:1eb0edb8cba6a5f9cebc34aef9e1fdf972ff737e509c637b845cbbf9616f7bd0
+    path: dependency/src/main/java
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-BUILD-002
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+  scope_decisions:
+  - id: scope-decision:1a13a155dd30114515b208b9499c4007ee1240662590296988412577a44cc613
+    semantic_key: m2m-id-v1|kind=14:scope-decision|inclusion=8:INCLUDED|manifest=64:ccdefb75148322797a5d2da11e6e16f2fd3c03e5e6a0cd0f9567fe2783a3e7fd|subject=69:root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59
+    subject_id: root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59
+    subject_kind: SOURCE_ROOT
+    path: project/src/main/java
+    inclusion_state: INCLUDED
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    component_role: APPLICATION
+    reason: CONTROLLED_SYNTHETIC_FIXTURE
+    evidence_refs:
+    - fixture:B01:variant:baseline
+    requirement_refs:
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+  - id: scope-decision:b677f7c1bf466cc9527a29974593fd8a05d46b4b32221e50923d09ae83ff6109
+    semantic_key: m2m-id-v1|kind=14:scope-decision|inclusion=8:INCLUDED|manifest=64:ccdefb75148322797a5d2da11e6e16f2fd3c03e5e6a0cd0f9567fe2783a3e7fd|subject=69:root:c0ccbc399809575ac2ee10ceb3d20469de8933dbe2b4482621d3be63b9fbec24
+    subject_id: root:c0ccbc399809575ac2ee10ceb3d20469de8933dbe2b4482621d3be63b9fbec24
+    subject_kind: SOURCE_ROOT
+    path: dependency/src/main/java
+    inclusion_state: INCLUDED
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    component_role: SHARED_LIBRARY
+    reason: CONTROLLED_SYNTHETIC_FIXTURE
+    evidence_refs:
+    - fixture:B01:variant:baseline
+    requirement_refs:
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+  - id: scope-decision:d926fef6d7e6510508f9b6c5654a8702068e2f108263a34739cf14af632980c3
+    semantic_key: m2m-id-v1|kind=14:scope-decision|inclusion=8:INCLUDED|manifest=64:ccdefb75148322797a5d2da11e6e16f2fd3c03e5e6a0cd0f9567fe2783a3e7fd|subject=69:file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+    subject_id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+    subject_kind: SOURCE_FILE
+    path: dependency/src/main/java/dep/Missing.java
+    inclusion_state: INCLUDED
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    component_role: SHARED_LIBRARY
+    reason: CONTROLLED_SYNTHETIC_FIXTURE
+    evidence_refs:
+    - scope-manifest:ccdefb75148322797a5d2da11e6e16f2fd3c03e5e6a0cd0f9567fe2783a3e7fd
+    requirement_refs:
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+  - id: scope-decision:e924cfeaea9a9c1c0aa74e5c0eaf8191584ec33d5f6e7dd34e484d7de60eb4a3
+    semantic_key: m2m-id-v1|kind=14:scope-decision|inclusion=8:INCLUDED|manifest=64:ccdefb75148322797a5d2da11e6e16f2fd3c03e5e6a0cd0f9567fe2783a3e7fd|subject=69:file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+    subject_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+    subject_kind: SOURCE_FILE
+    path: project/src/main/java/app/UsesMissing.java
+    inclusion_state: INCLUDED
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    component_role: APPLICATION
+    reason: CONTROLLED_SYNTHETIC_FIXTURE
+    evidence_refs:
+    - scope-manifest:ccdefb75148322797a5d2da11e6e16f2fd3c03e5e6a0cd0f9567fe2783a3e7fd
+    requirement_refs:
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+  source_files:
+  - id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+    semantic_key: m2m-id-v1|kind=4:file|path=41:dependency/src/main/java/dep/Missing.java|root=69:root:c0ccbc399809575ac2ee10ceb3d20469de8933dbe2b4482621d3be63b9fbec24
+    source_root_id: root:c0ccbc399809575ac2ee10ceb3d20469de8933dbe2b4482621d3be63b9fbec24
+    path: dependency/src/main/java/dep/Missing.java
+    original_hash: 60a17053a01548406244a193808a124473094d01676ef56b744787bb644cd1d5
+    original_byte_length: 100
+    encoding: UTF-8
+    original_content_base64: cGFja2FnZSBkZXA7CgpwdWJsaWMgZmluYWwgY2xhc3MgTWlzc2luZyB7CiAgcHJpdmF0ZSBNaXNzaW5nKCkge30KCiAgcHVibGljIHN0YXRpYyB2b2lkIGNhbGwoKSB7fQp9Cg==
+    canonical_utf8_length: 100
+    canonical_utf8_text: "package dep;\n\npublic final class Missing {\n  private Missing() {}\n\n  public static void call() {}\n}\n"
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    component_role: SHARED_LIBRARY
+    inclusion_state: INCLUDED
+    parse_status: PARSED_FULL
+    diagnostic_ids: []
+    requirement_refs:
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-SCOPE-002
+  - id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+    semantic_key: m2m-id-v1|kind=4:file|path=42:project/src/main/java/app/UsesMissing.java|root=69:root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59
+    source_root_id: root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59
+    path: project/src/main/java/app/UsesMissing.java
+    original_hash: 045d216811e4e66a0d079987ff15ec5f97684437441a56cfd1076fd68a3faf11
+    original_byte_length: 146
+    encoding: UTF-8
+    original_content_base64: cGFja2FnZSBhcHA7CgppbXBvcnQgZGVwLk1pc3Npbmc7CgpjbGFzcyBVc2VzTWlzc2luZyB7CiAgTWlzc2luZyBmaWVsZDsKCiAgdm9pZCBydW4oKSB7CiAgICBNaXNzaW5nLmNhbGwoKTsKICAgIGxvY2FsKCk7CiAgfQoKICB2b2lkIGxvY2FsKCkge30KfQo=
+    canonical_utf8_length: 146
+    canonical_utf8_text: "package app;\n\nimport dep.Missing;\n\nclass UsesMissing {\n  Missing field;\n\n  void run() {\n    Missing.call();\n\
+      \    local();\n  }\n\n  void local() {}\n}\n"
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    component_role: APPLICATION
+    inclusion_state: INCLUDED
+    parse_status: PARSED_FULL
+    diagnostic_ids: []
+    requirement_refs:
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-SCOPE-002
+  entities:
+  - id: exec:050f2e6707346e9238793c87d7bdf736b8a0fa39b36864d1a91fa9e1d0b5e542
+    semantic_key: m2m-id-v1|kind=4:exec|name=4:call|owner=246:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=149:m2m-id-v1|kind=4:file|path=41:dependency/src/main/java/dep/Missing.java|root=69:root:c0ccbc399809575ac2ee10ceb3d20469de8933dbe2b4482621d3be63b9fbec24|name=7:Missing|package=3:dep|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: call
+    signature: call()
+    owner_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+    file_id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+    span:
+      file_id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+      start_utf8_byte: 69
+      end_utf8_byte: 97
+      start_original_byte: 69
+      end_original_byte: 97
+      start_position:
+        line: 6
+        column: 2
+      end_position:
+        line: 6
+        column: 30
+    exact_source_slice: public static void call() {}
+  - id: exec:310bdf73c7e4957e0da611dd3ae5858acd3bd79b86da971c08f8690f84b95186
+    semantic_key: m2m-id-v1|kind=4:exec|name=3:run|owner=252:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=150:m2m-id-v1|kind=4:file|path=42:project/src/main/java/app/UsesMissing.java|root=69:root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59|name=11:UsesMissing|package=3:app|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: run
+    signature: run()
+    owner_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+    span:
+      file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      start_utf8_byte: 75
+      end_utf8_byte: 124
+      start_original_byte: 75
+      end_original_byte: 124
+      start_position:
+        line: 8
+        column: 2
+      end_position:
+        line: 11
+        column: 3
+    exact_source_slice: "void run() {\n    Missing.call();\n    local();\n  }"
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: exec:3206b2d7d4c2d2a4162b69209f2ad7982921da8115a560a35b6687f67b34837c
+    semantic_key: m2m-id-v1|kind=4:exec|name=5:local|owner=252:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=150:m2m-id-v1|kind=4:file|path=42:project/src/main/java/app/UsesMissing.java|root=69:root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59|name=11:UsesMissing|package=3:app|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: local
+    signature: local()
+    owner_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+    span:
+      file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      start_utf8_byte: 128
+      end_utf8_byte: 143
+      start_original_byte: 128
+      end_original_byte: 143
+      start_position:
+        line: 13
+        column: 2
+      end_position:
+        line: 13
+        column: 17
+    exact_source_slice: void local() {}
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: exec:965392ceae17e38c66e93e73ca3a58da0ef167d5041c721bbab273104d63a117
+    semantic_key: m2m-id-v1|kind=4:exec|name=6:<init>|owner=252:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=150:m2m-id-v1|kind=4:file|path=42:project/src/main/java/app/UsesMissing.java|root=69:root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59|name=11:UsesMissing|package=3:app|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: <init>
+    signature: <init>()
+    owner_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+    origin: LANGUAGE_IMPLICIT
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: exec:d929de9fb66cde219fa6cfb76a148faf23b3cc60939f1da880b95c4ab1e66f16
+    semantic_key: m2m-id-v1|kind=4:exec|name=6:<init>|owner=246:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=149:m2m-id-v1|kind=4:file|path=41:dependency/src/main/java/dep/Missing.java|root=69:root:c0ccbc399809575ac2ee10ceb3d20469de8933dbe2b4482621d3be63b9fbec24|name=7:Missing|package=3:dep|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: <init>
+    signature: <init>()
+    owner_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+    file_id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+    span:
+      file_id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+      start_utf8_byte: 45
+      end_utf8_byte: 65
+      start_original_byte: 45
+      end_original_byte: 65
+      start_position:
+        line: 4
+        column: 2
+      end_position:
+        line: 4
+        column: 22
+    exact_source_slice: private Missing() {}
+  - id: field:5e0742a03614d7b680a4703ff81618979a92cfaf90fbb47fe60b4a55417f784f
+    semantic_key: m2m-id-v1|kind=5:field|name=5:field|owner=252:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=150:m2m-id-v1|kind=4:file|path=42:project/src/main/java/app/UsesMissing.java|root=69:root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59|name=11:UsesMissing|package=3:app
+    kind: FIELD
+    name: field
+    owner_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+    span:
+      file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      start_utf8_byte: 57
+      end_utf8_byte: 71
+      start_original_byte: 57
+      end_original_byte: 71
+      start_position:
+        line: 6
+        column: 2
+      end_position:
+        line: 6
+        column: 16
+    exact_source_slice: Missing field;
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-003
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    semantic_key: m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=150:m2m-id-v1|kind=4:file|path=42:project/src/main/java/app/UsesMissing.java|root=69:root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59|name=11:UsesMissing|package=3:app
+    kind: TYPE
+    name: UsesMissing
+    qualified_name: app.UsesMissing
+    file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+    span:
+      file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      start_utf8_byte: 35
+      end_utf8_byte: 145
+      start_original_byte: 35
+      end_original_byte: 145
+      start_position:
+        line: 5
+        column: 0
+      end_position:
+        line: 14
+        column: 1
+    exact_source_slice: "class UsesMissing {\n  Missing field;\n\n  void run() {\n    Missing.call();\n    local();\n  }\n\n  void local() {}\n\
+      }"
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+    semantic_key: m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=149:m2m-id-v1|kind=4:file|path=41:dependency/src/main/java/dep/Missing.java|root=69:root:c0ccbc399809575ac2ee10ceb3d20469de8933dbe2b4482621d3be63b9fbec24|name=7:Missing|package=3:dep
+    kind: TYPE
+    name: Missing
+    qualified_name: dep.Missing
+    file_id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+    span:
+      file_id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+      start_utf8_byte: 14
+      end_utf8_byte: 99
+      start_original_byte: 14
+      end_original_byte: 99
+      start_position:
+        line: 3
+        column: 0
+      end_position:
+        line: 7
+        column: 1
+    exact_source_slice: "public final class Missing {\n  private Missing() {}\n\n  public static void call() {}\n}"
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  java_types:
+  - entity_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    declaration_kind: CLASS
+    nesting_kind: TOP_LEVEL
+    modifiers: []
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-REL-001
+  - entity_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+    declaration_kind: CLASS
+    nesting_kind: TOP_LEVEL
+    modifiers:
+    - public
+    - final
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-REL-001
+  executables:
+  - entity_id: exec:050f2e6707346e9238793c87d7bdf736b8a0fa39b36864d1a91fa9e1d0b5e542
+    owner_type_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+    executable_kind: METHOD
+    declaration_signature: call()
+    syntactic_signature: call()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: HANDWRITTEN
+    implicit: false
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    declaration_span:
+      file_id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+      start_utf8_byte: 69
+      end_utf8_byte: 97
+      start_original_byte: 69
+      end_original_byte: 97
+      start_position:
+        line: 6
+        column: 2
+      end_position:
+        line: 6
+        column: 30
+    exact_source_slice: public static void call() {}
+    body_span:
+      file_id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+      start_utf8_byte: 95
+      end_utf8_byte: 97
+      start_original_byte: 95
+      end_original_byte: 97
+      start_position:
+        line: 6
+        column: 28
+      end_position:
+        line: 6
+        column: 30
+  - entity_id: exec:310bdf73c7e4957e0da611dd3ae5858acd3bd79b86da971c08f8690f84b95186
+    owner_type_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    executable_kind: METHOD
+    declaration_signature: run()
+    syntactic_signature: run()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: HANDWRITTEN
+    implicit: false
+    declaration_span:
+      file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      start_utf8_byte: 75
+      end_utf8_byte: 124
+      start_original_byte: 75
+      end_original_byte: 124
+      start_position:
+        line: 8
+        column: 2
+      end_position:
+        line: 11
+        column: 3
+    body_span:
+      file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      start_utf8_byte: 86
+      end_utf8_byte: 124
+      start_original_byte: 86
+      end_original_byte: 124
+      start_position:
+        line: 8
+        column: 13
+      end_position:
+        line: 11
+        column: 3
+    exact_source_slice: "void run() {\n    Missing.call();\n    local();\n  }"
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  - entity_id: exec:3206b2d7d4c2d2a4162b69209f2ad7982921da8115a560a35b6687f67b34837c
+    owner_type_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    executable_kind: METHOD
+    declaration_signature: local()
+    syntactic_signature: local()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: HANDWRITTEN
+    implicit: false
+    declaration_span:
+      file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      start_utf8_byte: 128
+      end_utf8_byte: 143
+      start_original_byte: 128
+      end_original_byte: 143
+      start_position:
+        line: 13
+        column: 2
+      end_position:
+        line: 13
+        column: 17
+    body_span:
+      file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      start_utf8_byte: 141
+      end_utf8_byte: 143
+      start_original_byte: 141
+      end_original_byte: 143
+      start_position:
+        line: 13
+        column: 15
+      end_position:
+        line: 13
+        column: 17
+    exact_source_slice: void local() {}
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  - entity_id: exec:965392ceae17e38c66e93e73ca3a58da0ef167d5041c721bbab273104d63a117
+    owner_type_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    executable_kind: CONSTRUCTOR
+    declaration_signature: <init>()
+    syntactic_signature: <init>()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: LANGUAGE_IMPLICIT
+    implicit: true
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  - entity_id: exec:d929de9fb66cde219fa6cfb76a148faf23b3cc60939f1da880b95c4ab1e66f16
+    owner_type_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+    executable_kind: CONSTRUCTOR
+    declaration_signature: <init>()
+    syntactic_signature: <init>()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: HANDWRITTEN
+    implicit: false
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    declaration_span:
+      file_id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+      start_utf8_byte: 45
+      end_utf8_byte: 65
+      start_original_byte: 45
+      end_original_byte: 65
+      start_position:
+        line: 4
+        column: 2
+      end_position:
+        line: 4
+        column: 22
+    exact_source_slice: private Missing() {}
+    body_span:
+      file_id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+      start_utf8_byte: 63
+      end_utf8_byte: 65
+      start_original_byte: 63
+      end_original_byte: 65
+      start_position:
+        line: 4
+        column: 20
+      end_position:
+        line: 4
+        column: 22
+  fields:
+  - entity_id: field:5e0742a03614d7b680a4703ff81618979a92cfaf90fbb47fe60b4a55417f784f
+    owner_type_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    source_order_ordinal: 0
+    declared_type_syntax: Missing
+    declared_type:
+      requested: true
+      attempted: true
+      status: RESOLVED_LOCAL
+      target:
+        reference_kind: LOCAL
+        stable_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+        descriptor: dep.Missing
+      candidates: []
+      descriptor: dep.Missing
+      diagnostic_ids: []
+    declaration_span:
+      file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      start_utf8_byte: 57
+      end_utf8_byte: 71
+      start_original_byte: 57
+      end_original_byte: 71
+      start_position:
+        line: 6
+        column: 2
+      end_position:
+        line: 6
+        column: 16
+    exact_source_slice: Missing field;
+    origin: HANDWRITTEN
+    requirement_refs:
+    - JPR-ENT-003
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-RES-001
+  annotation_facts: []
+  lexical_facts: []
+  comment_facts: []
+  invocation_sites:
+  - id: site:9960f673bf7a8d702e99d79c4389055b167ef95f63d87a205fa0580777dbf8ad
+    semantic_key: m2m-id-v1|kind=4:site|containing=350:m2m-id-v1|kind=4:exec|name=3:run|owner=252:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=150:m2m-id-v1|kind=4:file|path=42:project/src/main/java/app/UsesMissing.java|root=69:root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59|name=11:UsesMissing|package=3:app|parameters=2:[]|typeParameterCount=1:0|varargs=5:false|endUtf8=3:106|file=150:m2m-id-v1|kind=4:file|path=42:project/src/main/java/app/UsesMissing.java|root=69:root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59|kind=11:METHOD_CALL|ordinal=1:0|startUtf8=2:92
+    caller_id: exec:310bdf73c7e4957e0da611dd3ae5858acd3bd79b86da971c08f8690f84b95186
+    file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+    kind: METHOD_CALL
+    lexical_name: call
+    lexical_descriptor: Missing.call()
+    span:
+      file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      start_utf8_byte: 92
+      end_utf8_byte: 106
+      start_original_byte: 92
+      end_original_byte: 106
+      start_position:
+        line: 9
+        column: 4
+      end_position:
+        line: 9
+        column: 18
+    exact_source_slice: Missing.call()
+    argument_count: 0
+    receiver_static_type_reference:
+      reference_kind: LOCAL
+      stable_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+      descriptor: dep.Missing
+    declared_target:
+      requested: true
+      attempted: true
+      status: RESOLVED_LOCAL
+      target:
+        reference_kind: LOCAL
+        stable_id: exec:050f2e6707346e9238793c87d7bdf736b8a0fa39b36864d1a91fa9e1d0b5e542
+        descriptor: call()
+      candidates: []
+      descriptor: dep.Missing.call()
+      declaring_type_reference:
+        reference_kind: LOCAL
+        stable_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+        descriptor: dep.Missing
+      receiver_type_reference:
+        reference_kind: LOCAL
+        stable_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+        descriptor: dep.Missing
+      diagnostic_ids: []
+    receiver_source_slice: Missing
+    requirement_refs:
+    - JPR-LEX-001
+    - JPR-REL-002
+    - JPR-RES-001
+    - JPR-RES-002
+  - id: site:efe0e038e0054958a782220a5525d7341dccd5eb6859eed30a52cf40a390501d
+    semantic_key: m2m-id-v1|kind=4:site|containing=350:m2m-id-v1|kind=4:exec|name=3:run|owner=252:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=150:m2m-id-v1|kind=4:file|path=42:project/src/main/java/app/UsesMissing.java|root=69:root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59|name=11:UsesMissing|package=3:app|parameters=2:[]|typeParameterCount=1:0|varargs=5:false|endUtf8=3:119|file=150:m2m-id-v1|kind=4:file|path=42:project/src/main/java/app/UsesMissing.java|root=69:root:4637f1fbb005ba77b5f1c723321f7cfa73a44e3d566af20330aa123f61b69b59|kind=11:METHOD_CALL|ordinal=1:0|startUtf8=3:112
+    caller_id: exec:310bdf73c7e4957e0da611dd3ae5858acd3bd79b86da971c08f8690f84b95186
+    file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+    kind: METHOD_CALL
+    lexical_name: local
+    lexical_descriptor: local()
+    span:
+      file_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      start_utf8_byte: 112
+      end_utf8_byte: 119
+      start_original_byte: 112
+      end_original_byte: 119
+      start_position:
+        line: 10
+        column: 4
+      end_position:
+        line: 10
+        column: 11
+    exact_source_slice: local()
+    argument_count: 0
+    receiver_static_type_reference:
+      reference_kind: LOCAL
+      stable_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+      descriptor: app.UsesMissing
+    declared_target:
+      requested: true
+      attempted: true
+      status: RESOLVED_LOCAL
+      target:
+        reference_kind: LOCAL
+        stable_id: exec:3206b2d7d4c2d2a4162b69209f2ad7982921da8115a560a35b6687f67b34837c
+        descriptor: local()
+      candidates: []
+      descriptor: local()
+      declaring_type_reference:
+        reference_kind: LOCAL
+        stable_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+        descriptor: app.UsesMissing
+      receiver_type_reference:
+        reference_kind: LOCAL
+        stable_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+        descriptor: app.UsesMissing
+      diagnostic_ids: []
+    requirement_refs:
+    - JPR-LEX-001
+    - JPR-REL-002
+    - JPR-RES-001
+    - JPR-RES-002
+  relations:
+  - id: relation:04c3bfd746234f8c9996f57e4634afff4cb7b129d27840b791a6608c44891b9f
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97|target=69:exec:050f2e6707346e9238793c87d7bdf736b8a0fa39b36864d1a91fa9e1d0b5e542
+    kind: DECLARES_EXECUTABLE
+    source_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:050f2e6707346e9238793c87d7bdf736b8a0fa39b36864d1a91fa9e1d0b5e542
+      descriptor: call()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:0738220b878a1ab43a32e9a9efaea54c86b52166138dae89683222678623bdd4
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34|target=69:type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    kind: DECLARES_TYPE
+    source_id: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+      descriptor: app.UsesMissing
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:47bfa6172941b259eed0dde85731fc9fc502db5057fe427dcbcfd2f8928ac398
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275|target=69:exec:965392ceae17e38c66e93e73ca3a58da0ef167d5041c721bbab273104d63a117
+    kind: DECLARES_EXECUTABLE
+    source_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:965392ceae17e38c66e93e73ca3a58da0ef167d5041c721bbab273104d63a117
+      descriptor: <init>()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:7333fa88fd53411b74f1a322589c663ee5523c24d4d25415feb6e2993f0a0c2a
+    semantic_key: m2m-id-v1|kind=8:relation|kind=16:INVOKES_DECLARED|site=69:site:efe0e038e0054958a782220a5525d7341dccd5eb6859eed30a52cf40a390501d|source=69:exec:310bdf73c7e4957e0da611dd3ae5858acd3bd79b86da971c08f8690f84b95186|target=69:exec:3206b2d7d4c2d2a4162b69209f2ad7982921da8115a560a35b6687f67b34837c
+    kind: INVOKES_DECLARED
+    source_id: exec:310bdf73c7e4957e0da611dd3ae5858acd3bd79b86da971c08f8690f84b95186
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:3206b2d7d4c2d2a4162b69209f2ad7982921da8115a560a35b6687f67b34837c
+      descriptor: local()
+    site_id: site:efe0e038e0054958a782220a5525d7341dccd5eb6859eed30a52cf40a390501d
+    occurrence_index: 0
+    evidence_channel: JAVA_DECLARED_TARGET
+    declared_target:
+      requested: true
+      attempted: true
+      status: RESOLVED_LOCAL
+      target:
+        reference_kind: LOCAL
+        stable_id: exec:3206b2d7d4c2d2a4162b69209f2ad7982921da8115a560a35b6687f67b34837c
+        descriptor: local()
+      candidates: []
+      descriptor: local()
+      declaring_type_reference:
+        reference_kind: LOCAL
+        stable_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+        descriptor: app.UsesMissing
+      receiver_type_reference:
+        reference_kind: LOCAL
+        stable_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+        descriptor: app.UsesMissing
+      diagnostic_ids: []
+    requirement_refs:
+    - JPR-REL-002
+    - JPR-RES-001
+    - JPR-RES-002
+  - id: relation:79c7ea0cdd068895e3c0fe7645a668c9b7fb4cfd2b01ea5e5efd9f1c3b070fa5
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275|target=69:exec:310bdf73c7e4957e0da611dd3ae5858acd3bd79b86da971c08f8690f84b95186
+    kind: DECLARES_EXECUTABLE
+    source_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:310bdf73c7e4957e0da611dd3ae5858acd3bd79b86da971c08f8690f84b95186
+      descriptor: run()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:8b9da7b6da33ba560ae99ea077fc967bcfce2fbb844e20cb484e23dac629cd3f
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e|target=69:type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+    kind: DECLARES_TYPE
+    source_id: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+      descriptor: dep.Missing
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:8e8f4dd0a6de6656bab813ae877cdb7be4763f159b9b58095e7991cf37ae2d5e
+    semantic_key: m2m-id-v1|kind=8:relation|kind=14:DECLARES_FIELD|source=69:type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275|target=70:field:5e0742a03614d7b680a4703ff81618979a92cfaf90fbb47fe60b4a55417f784f
+    kind: DECLARES_FIELD
+    source_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: field:5e0742a03614d7b680a4703ff81618979a92cfaf90fbb47fe60b4a55417f784f
+      descriptor: field
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:9bbce54e0f3fd7cfb5830063d7cf37abe2c8311875b097d24a054d8ef86abe17
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275|target=69:exec:3206b2d7d4c2d2a4162b69209f2ad7982921da8115a560a35b6687f67b34837c
+    kind: DECLARES_EXECUTABLE
+    source_id: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:3206b2d7d4c2d2a4162b69209f2ad7982921da8115a560a35b6687f67b34837c
+      descriptor: local()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:a6d3a799e4ce22af2338439d455330232e6f7197817c89125e8eb2750bbf6744
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97|target=69:exec:d929de9fb66cde219fa6cfb76a148faf23b3cc60939f1da880b95c4ab1e66f16
+    kind: DECLARES_EXECUTABLE
+    source_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:d929de9fb66cde219fa6cfb76a148faf23b3cc60939f1da880b95c4ab1e66f16
+      descriptor: <init>()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:d81c768494d6ed746e78e54149d8c016a874d98a003d82ee0ad0f51741a5af3f
+    semantic_key: m2m-id-v1|kind=8:relation|kind=16:INVOKES_DECLARED|site=69:site:9960f673bf7a8d702e99d79c4389055b167ef95f63d87a205fa0580777dbf8ad|source=69:exec:310bdf73c7e4957e0da611dd3ae5858acd3bd79b86da971c08f8690f84b95186|target=69:exec:050f2e6707346e9238793c87d7bdf736b8a0fa39b36864d1a91fa9e1d0b5e542
+    kind: INVOKES_DECLARED
+    source_id: exec:310bdf73c7e4957e0da611dd3ae5858acd3bd79b86da971c08f8690f84b95186
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:050f2e6707346e9238793c87d7bdf736b8a0fa39b36864d1a91fa9e1d0b5e542
+      descriptor: call()
+    site_id: site:9960f673bf7a8d702e99d79c4389055b167ef95f63d87a205fa0580777dbf8ad
+    occurrence_index: 0
+    evidence_channel: JAVA_DECLARED_TARGET
+    declared_target:
+      requested: true
+      attempted: true
+      status: RESOLVED_LOCAL
+      target:
+        reference_kind: LOCAL
+        stable_id: exec:050f2e6707346e9238793c87d7bdf736b8a0fa39b36864d1a91fa9e1d0b5e542
+        descriptor: call()
+      candidates: []
+      descriptor: dep.Missing.call()
+      declaring_type_reference:
+        reference_kind: LOCAL
+        stable_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+        descriptor: dep.Missing
+      receiver_type_reference:
+        reference_kind: LOCAL
+        stable_id: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+        descriptor: dep.Missing
+      diagnostic_ids: []
+    requirement_refs:
+    - JPR-REL-002
+    - JPR-RES-001
+    - JPR-RES-002
+  diagnostics: []
+  coverage:
+    contract_version: 2.0.0
+    observed_candidates: 25
+    terminal_candidates: 25
+    terminal_buckets:
+      ENTITY/entity.declaration/EMITTED: 8
+      FILE/file.parse/EMITTED: 2
+      RELATION/relation.declaration/EMITTED: 8
+      RELATION/relation.invocation/EMITTED: 2
+      RESOLUTION/resolution.candidate/EMITTED: 3
+      SCOPE/scope.file/EMITTED: 2
+    unobservable_denominators: 0
+    conserved: true
+    events:
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:050f2e6707346e9238793c87d7bdf736b8a0fa39b36864d1a91fa9e1d0b5e542
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:310bdf73c7e4957e0da611dd3ae5858acd3bd79b86da971c08f8690f84b95186
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:3206b2d7d4c2d2a4162b69209f2ad7982921da8115a560a35b6687f67b34837c
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:965392ceae17e38c66e93e73ca3a58da0ef167d5041c721bbab273104d63a117
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:d929de9fb66cde219fa6cfb76a148faf23b3cc60939f1da880b95c4ab1e66f16
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: field:5e0742a03614d7b680a4703ff81618979a92cfaf90fbb47fe60b4a55417f784f
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:260b928c81bca5580da762fddad3ba72d6bc2dd21580818775f9483824383275
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:f73a143380de2f1996c733384cb067f8cfe2922e4f1d02e193cfa40066d83a97
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: FILE
+        kind: file.parse
+        source_key: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: FILE
+        kind: file.parse
+        source_key: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:04c3bfd746234f8c9996f57e4634afff4cb7b129d27840b791a6608c44891b9f
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:0738220b878a1ab43a32e9a9efaea54c86b52166138dae89683222678623bdd4
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:47bfa6172941b259eed0dde85731fc9fc502db5057fe427dcbcfd2f8928ac398
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:79c7ea0cdd068895e3c0fe7645a668c9b7fb4cfd2b01ea5e5efd9f1c3b070fa5
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:8b9da7b6da33ba560ae99ea077fc967bcfce2fbb844e20cb484e23dac629cd3f
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:8e8f4dd0a6de6656bab813ae877cdb7be4763f159b9b58095e7991cf37ae2d5e
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:9bbce54e0f3fd7cfb5830063d7cf37abe2c8311875b097d24a054d8ef86abe17
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:a6d3a799e4ce22af2338439d455330232e6f7197817c89125e8eb2750bbf6744
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.invocation
+        source_key: relation:7333fa88fd53411b74f1a322589c663ee5523c24d4d25415feb6e2993f0a0c2a
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.invocation
+        source_key: relation:d81c768494d6ed746e78e54149d8c016a874d98a003d82ee0ad0f51741a5af3f
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: field:5e0742a03614d7b680a4703ff81618979a92cfaf90fbb47fe60b4a55417f784f#declaredType
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: site:9960f673bf7a8d702e99d79c4389055b167ef95f63d87a205fa0580777dbf8ad#declaredTarget
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: site:efe0e038e0054958a782220a5525d7341dccd5eb6859eed30a52cf40a390501d#declaredTarget
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: SCOPE
+        kind: scope.file
+        source_key: file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: SCOPE
+        kind: scope.file
+        source_key: file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    denominator_definitions:
+      entity.declaration: every activated declaration candidate including explicit implicit-member policy outcomes
+      file.parse: every included source file whose parse is attempted
+      relation.declaration: one containment relation per emitted declaration
+      relation.invocation: one relation candidate per source invocation occurrence
+      resolution.candidate: every activated declared-type or declared-target resolution position
+      scope.file: every controlled source file represented in variant scope evidence
+    conservation_checks:
+      entity.declaration: true
+      file.parse: true
+      relation.declaration: true
+      relation.invocation: true
+      resolution.candidate: true
+      scope.file: true
+    silent_loss_count: 0
+    invariant_status: SATISFIED
+    requirement_refs:
+    - JPR-COV-001
+    - JPR-DIAG-001
+    - JPR-VAL-001
+  extensions: []

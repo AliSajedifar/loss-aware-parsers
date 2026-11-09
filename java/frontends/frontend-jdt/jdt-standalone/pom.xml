@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.mono2micro</groupId><artifactId>mono2micro-java-parser</artifactId><version>0.1.0-SNAPSHOT</version>
+    <relativePath>../../../pom.xml</relativePath>
+  </parent>
+  <artifactId>parser-jdt-standalone</artifactId>
+  <name>JDT 3.46 Standalone Compatibility</name>
+  <description>One source-built ASTParser patch with the otherwise unchanged JDT core and ECJ classes.</description>
+  <licenses><license><name>Eclipse Public License 2.0</name><url>https://www.eclipse.org/legal/epl-2.0/</url><distribution>repo</distribution></license></licenses>
+  <dependencies>
+    <dependency><groupId>org.eclipse.platform</groupId><artifactId>org.eclipse.core.resources</artifactId><version>3.24.0</version></dependency>
+    <dependency><groupId>org.eclipse.platform</groupId><artifactId>org.eclipse.core.runtime</artifactId><version>3.34.200</version></dependency>
+    <dependency><groupId>org.eclipse.platform</groupId><artifactId>org.eclipse.core.filesystem</artifactId><version>1.11.400</version></dependency>
+    <dependency><groupId>org.eclipse.platform</groupId><artifactId>org.eclipse.text</artifactId><version>3.14.700</version></dependency>
+  </dependencies>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId><artifactId>maven-dependency-plugin</artifactId><version>3.9.0</version>
+        <executions><execution>
+          <id>unpack-pinned-jdt-core</id><phase>generate-resources</phase><goals><goal>unpack</goal></goals>
+          <configuration>
+            <artifactItems><artifactItem>
+              <groupId>org.eclipse.jdt</groupId><artifactId>org.eclipse.jdt.core</artifactId><version>${eclipse-jdt.version}</version>
+              <outputDirectory>${project.build.outputDirectory}</outputDirectory>
+              <excludes>org/eclipse/jdt/core/dom/ASTParser.class,org/eclipse/jdt/core/dom/ASTParser$*.class,META-INF/MANIFEST.MF,META-INF/*.SF,META-INF/*.RSA,META-INF/*.DSA</excludes>
+            </artifactItem><artifactItem>
+              <groupId>org.eclipse.jdt</groupId><artifactId>ecj</artifactId><version>${eclipse-jdt.version}</version>
+              <outputDirectory>${project.build.outputDirectory}</outputDirectory>
+              <excludes>META-INF/MANIFEST.MF,META-INF/*.SF,META-INF/*.RSA,META-INF/*.DSA,about.html,.api_description,META-INF/eclipse.inf</excludes>
+            </artifactItem></artifactItems>
+          </configuration>
+        </execution></executions>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId><artifactId>maven-jar-plugin</artifactId>
+        <!-- The frontend descriptor seals dependency JARs even in a reactor test build. -->
+        <executions><execution><id>default-jar</id><phase>process-classes</phase>
+          <goals><goal>jar</goal></goals>
+        </execution></executions>
+        <configuration><archive><manifestEntries>
+          <JDT-Upstream-Version>${eclipse-jdt.version}</JDT-Upstream-Version>
+          <JDT-Compatibility-Patch>standalone-binary-system-library-v1</JDT-Compatibility-Patch>
+        </manifestEntries></archive></configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>

@@ -1,0 +1,1 @@
+{"name":"@control/map","type":"commonjs","main":"./fallback.js","exports":{"./bad":"./missing","./good":"./good.js","./escape":"./../neighbor.js"}}

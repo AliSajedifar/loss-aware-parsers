@@ -1,0 +1,9 @@
+variant_version: "1.0"
+id: manual-model
+descriptor: project/pom.xml
+project_model_origin: CONTROLLED_MANIFEST
+resolution_environment: COMPLETE
+build_execution_attempted: false
+manual_model:
+  language_level: 21
+  source_roots: [project/src/main/java]

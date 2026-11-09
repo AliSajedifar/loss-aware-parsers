@@ -1,0 +1,62 @@
+{
+  "route": "PROJECT_ROOTS_R9",
+  "repository_key": "bounded-collection:r12-controls",
+  "revision": "source-defined-r12",
+  "input_root": "src/test/resources/r12/project",
+  "roots": [
+    "."
+  ],
+  "content_manifest_sha256": "1c73d4e9199ae75003b7499ccee7bfa86326b9c79952e31e8f189b04e3e8746e",
+  "profiles": [
+    {
+      "root": ".",
+      "goal": "MODULE",
+      "jsx": true,
+      "realm": "BROWSER",
+      "purpose": "PRODUCTION",
+      "extensions": [
+        ".js",
+        ".vue",
+        ".jsx",
+        ".json"
+      ],
+      "directory_index": true,
+      "aliases": [],
+      "adopt_jsconfig": false,
+      "configuration_evidence": []
+    }
+  ],
+  "memberships": [
+    {
+      "pattern": "regions.vue",
+      "profile": {
+        "root": ".",
+        "goal": "MODULE",
+        "jsx": true,
+        "realm": "BROWSER",
+        "purpose": "TEST",
+        "extensions": [
+          ".js",
+          ".vue",
+          ".jsx",
+          ".json"
+        ],
+        "directory_index": true,
+        "aliases": [],
+        "adopt_jsconfig": false,
+        "configuration_evidence": []
+      }
+    }
+  ],
+  "exclude": [],
+  "upstream": [],
+  "boundary": "Parser-owned source controls only; subject/configuration execution forbidden",
+  "source_provenance": [
+    {
+      "pattern": "**",
+      "origin": "HANDWRITTEN",
+      "ownership": "FIRST_PARTY",
+      "reason": "R12 source-defined parser inputs"
+    }
+  ]
+}

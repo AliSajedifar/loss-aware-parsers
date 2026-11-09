@@ -1,0 +1,13 @@
+variant_version: "1.0"
+id: excluded-module
+# Input condition: modules/lib exists and is known, but is deliberately taken out of the analysis
+# universe by scope. This differs from missing-module, where the region is unknown.
+active_build_units: [modules/altlib, modules/app]
+excluded_build_units: [modules/lib]
+scope_state: CLOSED
+# Execution policy: declared-target resolution is requested. No expected resolution state is
+# declared here.
+resolution_requested: true
+resolution_profile: DECLARED_TARGETS
+resolution_environment: COMPLETE
+requested_mode: FULL

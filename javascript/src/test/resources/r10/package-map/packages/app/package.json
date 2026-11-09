@@ -1,0 +1,1 @@
+{"name":"map-app","type":"commonjs","dependencies":{"@control/map":"workspace:*"},"imports":{"#bad":"./missing","#good":"./good.js"}}

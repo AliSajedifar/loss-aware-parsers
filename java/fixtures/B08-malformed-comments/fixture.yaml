@@ -1,0 +1,6 @@
+fixture_version: "1.0"
+id: B08
+status: DEFINITION_SCAFFOLD
+scenario: malformed syntax with comments and exact pre-error spans
+required_variants: [valid, first-malformation, second-malformation]
+oracle_status: PENDING_INDEPENDENT_AUTHORING

@@ -1,0 +1,37 @@
+input_version: "2.0"
+package_name: app
+source: project/src/main/java/app/UsesMissing.java
+encoding: UTF-8
+source_end_utf8: 146
+parse_status: PARSED_FULL
+native_candidate_counts: { declaration: 5, invocation: 2, annotation: 0, comment: 0 }
+declarations:
+  - { token: 1, kind: CLASS, name: UsesMissing, owner: absent, nesting: TOP_LEVEL, start_utf8: 35, end_utf8: 145 }
+  - { token: 2, kind: FIELD, name: field, owner: 1, nesting: NOT_APPLICABLE, source_order_ordinal: 0, declared_type_syntax: Missing, start_utf8: 57, end_utf8: 71 }
+  - { token: 3, kind: METHOD, name: run, owner: 1, nesting: NOT_APPLICABLE, start_utf8: 75, end_utf8: 124, body_start_utf8: 86, body_end_utf8: 124 }
+  - { token: 4, kind: METHOD, name: local, owner: 1, nesting: NOT_APPLICABLE, start_utf8: 128, end_utf8: 143, body_start_utf8: 141, body_end_utf8: 143 }
+  - { token: 5, kind: CONSTRUCTOR, name: UsesMissing, owner: 1, nesting: NOT_APPLICABLE, implicit: true, provenance: LANGUAGE_IMPLICIT }
+invocations:
+  - { token: 20, kind: METHOD_CALL, caller: 3, lexical_name: call, lexical_descriptor: "Missing.call()", receiver_start_utf8: 92, receiver_end_utf8: 99, argument_count: 0, start_utf8: 92, end_utf8: 106 }
+  - { token: 21, kind: METHOD_CALL, caller: 3, lexical_name: local, lexical_descriptor: "local()", argument_count: 0, start_utf8: 112, end_utf8: 119 }
+resolutions:
+  - token: 2
+    status: RESOLVED_EXTERNAL
+    external_id: "external:567c53cba98b8ac044e8b0d632fe0fde3cd73308e23e5147d4e3452c1168f265"
+    descriptor: dep.Missing
+    origin: "fixture:dependency"
+    external_identity: { environment_key: "8291dadf2e05371a3b4f16e38cc783ca323bb59b6afb51c15eb4c202859c7865", origin: "fixture:dependency", binary_name: dep.Missing, signature: "" }
+  - token: 20
+    status: RESOLVED_EXTERNAL
+    external_id: "external:4668d7f112ca171894a6d9da510b2fd71ab714d72de11d597f8addee7bdb9b5e"
+    descriptor: "dep.Missing#call()"
+    origin: "fixture:dependency"
+    external_identity: { environment_key: "8291dadf2e05371a3b4f16e38cc783ca323bb59b6afb51c15eb4c202859c7865", origin: "fixture:dependency", binary_name: dep.Missing, signature: "call()" }
+    declaring_type: { reference_kind: EXTERNAL, external_id: "external:567c53cba98b8ac044e8b0d632fe0fde3cd73308e23e5147d4e3452c1168f265", descriptor: dep.Missing, origin: "fixture:dependency" }
+    receiver_type: { reference_kind: EXTERNAL, external_id: "external:567c53cba98b8ac044e8b0d632fe0fde3cd73308e23e5147d4e3452c1168f265", descriptor: dep.Missing, origin: "fixture:dependency" }
+  - token: 21
+    status: RESOLVED_LOCAL
+    stable_id: "exec:d8efeed2e870aa22c4c40ca123c411524d0725de83001daf3e1876bc2b6633c7"
+    descriptor: "app.UsesMissing#local()"
+    declaring_type: { reference_kind: LOCAL, stable_id: "type:2050e5e8ea428c60aebc1f709b968d9bd1b948bdfd4c7b909640b2c022a48c58", descriptor: app.UsesMissing }
+    receiver_type: { reference_kind: LOCAL, stable_id: "type:2050e5e8ea428c60aebc1f709b968d9bd1b948bdfd4c7b909640b2c022a48c58", descriptor: app.UsesMissing }

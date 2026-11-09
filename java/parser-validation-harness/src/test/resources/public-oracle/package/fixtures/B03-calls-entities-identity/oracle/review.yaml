@@ -1,0 +1,36 @@
+review_status: FROZEN
+reviewer: Codex (OpenAI AI assistant) /root; reviewer slot 1; session 01a070f4-cc41-7d92-9cd6-947349a47622
+implementation_output_may_update_oracle: false
+scientific_facts_authored: true
+reviewed_expected_hashes:
+  expected-coverage.yaml: 6c7ca5081f5c4b4e687ce4303d30eba50ce026555499231541a67666bc986531
+  expected-entities.yaml: dbc969653073a8f262e0a27399bff0c4da094cec9c09684d2360aa9877e685dd
+  expected-mode.yaml: 2602ab2b1a13db84981e58d0ee98df8dc277df2fb5bc1a517ee09c0828198319
+  expected-relations.yaml: e11947733f7be781bc62f4ca7e3d7368b98bf2d873e98a55011a032d02d8c0b0
+reviewed_input_hashes:
+  fake/frontend-input.yaml: 69882da91991851e8791fa1b4dd1f09442c6c82a6a5318ce9ff7eee41d844e84
+  fixture.yaml: de2fc9aba98a4c086a77c3684ce66043f050eb8a78d488c6bdaeff5aab99a3c0
+  input-manifest.yaml: d732f9f9e9902dd720899ec871076d0d6cc19590f7326a59210a0bd439a9186b
+  project/src/main/java/A.java: 65c61e2ad5a9727b12c65a680a3105daae688d7370b0ec5a3a5d7cb8d186dced
+  reference-input-v2.json: 04b42a4769d22a660206ea1fba88190337ad4b89a2150eac73e27f9f0bb43f13
+  variants/degraded.yaml: 9aece3ed531a96a13fdacdbffd337084f38d0af53a0108dbe7b94617be4dd5aa
+required_families:
+  degraded:
+  - analysis
+  - repository_snapshots
+  - build_units
+  - source_roots
+  - scope_decisions
+  - source_files
+  - entities
+  - java_types
+  - executables
+  - fields
+  - annotation_facts
+  - lexical_facts
+  - comment_facts
+  - invocation_sites
+  - relations
+  - diagnostics
+  - coverage
+  - extensions

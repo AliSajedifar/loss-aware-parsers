@@ -1,0 +1,13 @@
+{
+  "input_version": "neutral-reference-input-v2",
+  "package_id": "java-parser-v2-oracle-successors-v2",
+  "fixture_id": "B03",
+  "source_fixture_version": "1.0",
+  "review_status": "PENDING_INDEPENDENT_REVIEW",
+  "reviewer": "unassigned",
+  "reviewed_hashes": {},
+  "registration": "PREPARED_AFTER_OBSERVED_FAILURES",
+  "bindings": [],
+  "topology_amendments": [],
+  "jdt_policy": "REAL_JDT_PROVIDER_WITH_TOPOLOGY_ONLY_NO_SYNTHETIC_RESOLUTION_BINDINGS"
+}

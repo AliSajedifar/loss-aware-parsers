@@ -1,0 +1,56 @@
+review_status: FROZEN
+reviewer: independent-stage3-oracle-review
+implementation_output_may_update_oracle: false
+scientific_facts_authored: true
+reviewed_expected_hashes:
+  expected-facts-removed-dependency.yaml: 1e7e8b00a220e5ed1439490047aa6044caec09b6a697849e482ce3df5aae8429
+  expected-facts.yaml: 628301d7cc9795e9a8860a23f973109079cdc635b5d0d81be67217200a36d55c
+reviewed_input_hashes:
+  dependency/src/main/java/dep/Missing.java: 60a17053a01548406244a193808a124473094d01676ef56b744787bb644cd1d5
+  fake/dependency-Missing.yaml: 539995b8dddc9ad44248cf57b9d3ecaf85c8d2344be2382968cd17d1c122cbe7
+  fake/frontend-input-baseline.yaml: 2c02be566b8fc7c5489d38587114b53ce7d869956fc4654ce80fa28c42165b68
+  fake/frontend-input-removed-dependency.yaml: 2e1ae93d2fe4505e553f9406ed518e98ffcdb8bf6a9d0930e77da7db7d93090f
+  fixture.yaml: 2e5bbcb665c01502c8f9c25822cf1bcc193867e22679c32b9093d38e63b74087
+  input-manifest.yaml: 0993820ee9efa9791c377032b3f10f314e4a6be947c01c45504d2886fc41793a
+  project/src/main/java/app/UsesMissing.java: 045d216811e4e66a0d079987ff15ec5f97684437441a56cfd1076fd68a3faf11
+  variants/baseline.yaml: eb984747d0101d4c7b332e755f7c6d28d61e2d7562989d8d9fcea7e3c0be68b7
+  variants/removed-dependency.yaml: 524245e45199a162b4669549a48d78b1bd74572f1b70069aa7e9ffef8b20eb16
+required_families:
+  baseline:
+  - analysis
+  - repository_snapshots
+  - build_units
+  - source_roots
+  - scope_decisions
+  - source_files
+  - entities
+  - java_types
+  - executables
+  - fields
+  - annotation_facts
+  - lexical_facts
+  - comment_facts
+  - invocation_sites
+  - relations
+  - diagnostics
+  - coverage
+  - extensions
+  removed-dependency:
+  - analysis
+  - repository_snapshots
+  - build_units
+  - source_roots
+  - scope_decisions
+  - source_files
+  - entities
+  - java_types
+  - executables
+  - fields
+  - annotation_facts
+  - lexical_facts
+  - comment_facts
+  - invocation_sites
+  - relations
+  - diagnostics
+  - coverage
+  - extensions

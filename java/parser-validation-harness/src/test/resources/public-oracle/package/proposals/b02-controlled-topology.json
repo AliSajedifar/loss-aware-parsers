@@ -1,0 +1,27 @@
+{
+  "proposal_version": "b02-controlled-topology-v2",
+  "package_id": "java-parser-v2-oracle-successors-v2",
+  "review_status": "PENDING_INDEPENDENT_REVIEW",
+  "reviewer": "unassigned",
+  "reviewed_hashes": {},
+  "registration": "PREPARED_AFTER_OBSERVED_FAILURES",
+  "definition": "Proposed synthetic topology; source usage does not establish a real build dependency.",
+  "ratification_required": [
+    "INDEPENDENT_INPUT_OWNER",
+    "INDEPENDENT_REVIEWER"
+  ],
+  "cell": "B02/complete",
+  "expected_document": "fixtures/B02-missing-module/oracle/expected-facts.yaml",
+  "owner_unit_id": "unit:25f7ddcfaf1d9c1a4e42737af2b69dfcf43abdf3fe63721f1a1e40f3e3185d2c",
+  "owner_module_path": "modules/app",
+  "field": "dependency_edges",
+  "before": [],
+  "after": [
+    "modules/app->modules/lib"
+  ],
+  "before_build_units_sha256": "3fe15d8532f2bdc3b6ea6c827f5fb72c05e1880141b7a54f651b3175100ea25a",
+  "after_build_units_sha256": "e3ea4c039ccf29c90e538a5e5789ae20b01bd3b371c28928aa64d00ece1d2888",
+  "approval_status": "PENDING_INDEPENDENT_REVIEW",
+  "scope_only_document_sha256": "d468f9291bc17d354d915a17be2a1829bc8f3318781472b04ae1eb82fc8b5559",
+  "merged_document_sha256": "91befe7b207f181d29348e701b04189214647101b929e3fba5c5bbcae49f825d"
+}

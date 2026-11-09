@@ -1,0 +1,5 @@
+variant_version: "1.0"
+id: semantically-resolved
+resolution_profile: DECLARED_TARGETS
+preserve_raw_expressions: true
+preserve_default_origin: true

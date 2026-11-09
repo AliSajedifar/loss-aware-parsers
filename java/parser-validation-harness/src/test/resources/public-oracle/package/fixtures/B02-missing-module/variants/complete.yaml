@@ -1,0 +1,12 @@
+variant_version: "1.0"
+id: complete
+# Input condition: every declared build unit is present in the project model.
+active_build_units: [modules/altlib, modules/app, modules/lib]
+scope_state: CLOSED
+# Execution policy: declared-target resolution is requested. This says resolution is ATTEMPTED, not
+# what outcome it must produce; the expected resolution facts are the independent oracle author's
+# adjudication and are deliberately absent here.
+resolution_requested: true
+resolution_profile: DECLARED_TARGETS
+resolution_environment: COMPLETE
+requested_mode: FULL

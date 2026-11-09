@@ -1,0 +1,62 @@
+{
+  "artifact_kind": "DOCUMENT_DEFINED_SOURCE_DATA_NOT_PROGRAM_EXECUTION",
+  "format_version": "javascript-independent-oracle-sources-r2",
+  "status": "PROPOSED_EXPECTATION_ONLY",
+  "repository_key": "document-example:javascript-composed-oracle-r2",
+  "revision": "document-defined-input-r2",
+  "files": [
+    {
+      "logical_path": "lib.js",
+      "original_encoding": "UTF-8",
+      "bom": "ABSENT",
+      "line_endings": "LF",
+      "original_text": "export function identity(value) {\n  return value;\n}\nexport function makeBox(Base, seed) {\n  return class extends Base {\n    read() { return seed; }\n  };\n}\n",
+      "original_byte_length": 155,
+      "original_sha256": "7f375aee8fd6870338cd4ea56075b695a1eb11bb55c1b828c67392789be0f53d",
+      "original_content_base64": "ZXhwb3J0IGZ1bmN0aW9uIGlkZW50aXR5KHZhbHVlKSB7CiAgcmV0dXJuIHZhbHVlOwp9CmV4cG9ydCBmdW5jdGlvbiBtYWtlQm94KEJhc2UsIHNlZWQpIHsKICByZXR1cm4gY2xhc3MgZXh0ZW5kcyBCYXNlIHsKICAgIHJlYWQoKSB7IHJldHVybiBzZWVkOyB9CiAgfTsKfQo=",
+      "proposed_parse_context": "BROWSER_MODULE",
+      "scope_status": "DOCUMENT_DEFINED_HAND_AUTHORED_INPUT_NOT_A_SUBJECT_OBSERVATION"
+    },
+    {
+      "logical_path": "main.js",
+      "original_encoding": "UTF-8",
+      "bom": "ABSENT",
+      "line_endings": "LF",
+      "original_text": "import { identity, makeBox } from './lib.js';\nexport function apply(callback, value) {\n  return callback(value);\n}\nidentity(2);\n",
+      "original_byte_length": 128,
+      "original_sha256": "17d804d45dffe4dd414f384d9e04d21deb92eedf251480249bd267cc6f36208f",
+      "original_content_base64": "aW1wb3J0IHsgaWRlbnRpdHksIG1ha2VCb3ggfSBmcm9tICcuL2xpYi5qcyc7CmV4cG9ydCBmdW5jdGlvbiBhcHBseShjYWxsYmFjaywgdmFsdWUpIHsKICByZXR1cm4gY2FsbGJhY2sodmFsdWUpOwp9CmlkZW50aXR5KDIpOwo=",
+      "proposed_parse_context": "BROWSER_MODULE",
+      "scope_status": "DOCUMENT_DEFINED_HAND_AUTHORED_INPUT_NOT_A_SUBJECT_OBSERVATION"
+    },
+    {
+      "logical_path": "legacy.cjs",
+      "original_encoding": "UTF-8",
+      "bom": "ABSENT",
+      "line_endings": "LF",
+      "original_text": "function keep(value) { return value; }\nmodule.exports = keep;\nreturn;\n",
+      "original_byte_length": 70,
+      "original_sha256": "1db45fb90a34a9d28c7bdd95bcfb86daa11f494228bc7b14ab1ba342a9929b0e",
+      "original_content_base64": "ZnVuY3Rpb24ga2VlcCh2YWx1ZSkgeyByZXR1cm4gdmFsdWU7IH0KbW9kdWxlLmV4cG9ydHMgPSBrZWVwOwpyZXR1cm47Cg==",
+      "proposed_parse_context": "SERVER_COMMONJS",
+      "scope_status": "DOCUMENT_DEFINED_HAND_AUTHORED_INPUT_NOT_A_SUBJECT_OBSERVATION"
+    },
+    {
+      "logical_path": "Widget.vue",
+      "original_encoding": "UTF-8",
+      "bom": "UTF8_PRESENT",
+      "line_endings": "CRLF",
+      "original_text": "\ufeff<template><span>\ud83d\ude42</span></template>\r\n<script>\r\nimport { identity } from './lib.js';\r\nexport default { methods: { echo(value) { return identity(value); } } };\r\n</script>\r\n<style>span { display: block; }</style>\r\n",
+      "original_byte_length": 217,
+      "original_sha256": "c0a6e4563e5da18de2d50643ba78cd8387d111c8bf44731a465b61808e2779e3",
+      "original_content_base64": "77u/PHRlbXBsYXRlPjxzcGFuPvCfmYI8L3NwYW4+PC90ZW1wbGF0ZT4NCjxzY3JpcHQ+DQppbXBvcnQgeyBpZGVudGl0eSB9IGZyb20gJy4vbGliLmpzJzsNCmV4cG9ydCBkZWZhdWx0IHsgbWV0aG9kczogeyBlY2hvKHZhbHVlKSB7IHJldHVybiBpZGVudGl0eSh2YWx1ZSk7IH0gfSB9Ow0KPC9zY3JpcHQ+DQo8c3R5bGU+c3BhbiB7IGRpc3BsYXk6IGJsb2NrOyB9PC9zdHlsZT4NCg==",
+      "proposed_parse_context": "BROWSER_MODULE",
+      "scope_status": "DOCUMENT_DEFINED_HAND_AUTHORED_INPUT_NOT_A_SUBJECT_OBSERVATION"
+    }
+  ],
+  "raw_source_file_count": 4,
+  "total_original_bytes": 570,
+  "execution_status": "NOT_EXECUTED",
+  "native_output_status": "NOT_PRODUCED",
+  "warning": "These strings and byte arithmetic define an independent example. No JavaScript source files, fixture runner, parser or test were created or run."
+}

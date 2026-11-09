@@ -1,0 +1,17 @@
+{
+  "route": "PROJECT_ROOTS_R9",
+  "repository_key": "bounded-collection:my-project",
+  "revision": "local-source-1",
+  "roots": ["."],
+  "profiles": [
+    {
+      "root": ".",
+      "realm": "SERVER",
+      "purpose": "PRODUCTION",
+      "aliases": [],
+      "adopt_jsconfig": false,
+      "configuration_evidence": []
+    }
+  ],
+  "exclude": []
+}

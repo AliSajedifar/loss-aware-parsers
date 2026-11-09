@@ -1,0 +1,6 @@
+{
+  "name": "same-label",
+  "_moduleAliases": {
+    "@": "src"
+  }
+}

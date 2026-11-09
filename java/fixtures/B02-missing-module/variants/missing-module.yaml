@@ -1,0 +1,13 @@
+variant_version: "1.0"
+id: missing-module
+# Input condition: modules/lib is absent from the project model, so the analysis has no evidence
+# that the region exists at all.
+active_build_units: [modules/altlib, modules/app]
+missing_build_units: [modules/lib]
+scope_state: CLOSED
+# Execution policy: declared-target resolution is still requested, which is what makes this variant
+# a resolution test rather than a not-attempted test. No expected resolution state is declared here.
+resolution_requested: true
+resolution_profile: DECLARED_TARGETS
+resolution_environment: INCOMPLETE
+requested_mode: FULL

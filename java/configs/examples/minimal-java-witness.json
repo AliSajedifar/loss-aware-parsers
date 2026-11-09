@@ -1,0 +1,7 @@
+{
+  "source_path": "src/main/java/example/OrderService.java",
+  "caller_signature": "total()",
+  "target_signature": "count()",
+  "target_source_path": "src/main/java/example/OrderRepository.java",
+  "site_source_text": "repository.count()"
+}

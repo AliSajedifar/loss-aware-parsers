@@ -1,0 +1,50 @@
+[
+  {
+    "path": "parser-contract/src/main/java/org/mono2micro/parser/contract/Hashing.java",
+    "revision": "4237f8b8a9e66555856f71f6597d8d8da07df40a",
+    "original_sha256": "bcb057c707ac5df2f615bd9978a1c7091ceeec5a1442643ba0a9e1070a9c78b9",
+    "change": "Unchanged"
+  },
+  {
+    "path": "parser-contract/src/main/java/org/mono2micro/parser/contract/M2mCanonical.java",
+    "revision": "4237f8b8a9e66555856f71f6597d8d8da07df40a",
+    "original_sha256": "20956df70b5f95ad347d259d4c6d14605dd863a61823a45be55af76741a28409",
+    "change": "Unchanged"
+  },
+  {
+    "path": "parser-identity/src/main/java/org/mono2micro/parser/identity/IdentityService.java",
+    "revision": "4237f8b8a9e66555856f71f6597d8d8da07df40a",
+    "original_sha256": "ac77770b415b45331a3a242036c07cd4fbf2776cdbe92d2d7ba7115068dfb2b3",
+    "change": "Unchanged"
+  },
+  {
+    "path": "parser-identity/src/main/java/org/mono2micro/parser/identity/SemanticKey.java",
+    "revision": "4237f8b8a9e66555856f71f6597d8d8da07df40a",
+    "original_sha256": "e4d0af6c18090cf4eeb36a572a704eb411b9dc27535b61d9cf77501b59c47d4d",
+    "change": "Unchanged"
+  },
+  {
+    "path": "parser-identity/src/main/java/org/mono2micro/parser/identity/StableId.java",
+    "revision": "4237f8b8a9e66555856f71f6597d8d8da07df40a",
+    "original_sha256": "cfafdac6aa84578e76b957b34776142ea5016d0d0e7cdbe051d9aeec04e88cf4",
+    "change": "Unchanged"
+  },
+  {
+    "path": "parser-identity/src/main/java/org/mono2micro/parser/identity/IdentityConflictException.java",
+    "revision": "4237f8b8a9e66555856f71f6597d8d8da07df40a",
+    "original_sha256": "88a3f60cf6c670b287378dc66f54d3757c7dda8c0029ccefc82f9895c54f8561",
+    "change": "Unchanged"
+  },
+  {
+    "path": "parser-identity/src/main/java/org/mono2micro/parser/identity/IdentityKind.java",
+    "revision": "4237f8b8a9e66555856f71f6597d8d8da07df40a",
+    "original_sha256": "1de801f612f2547619a649f8cd2ca16cc0ada6ee19da193dbbf7f63fa5a07a4d",
+    "change": "Native prefixes only File-level modification notice added when applying Apache-2.0; original donor hash retained."
+  },
+  {
+    "path": "parser-serialization/src/main/java/org/mono2micro/parser/serialization/CanonicalJsonWriter.java",
+    "revision": "4237f8b8a9e66555856f71f6597d8d8da07df40a",
+    "original_sha256": "d0dc7be4646f26767feaa8cb3c22c2c0b9b3f6a808ed4cdc3eecf9be425e730f",
+    "change": "Adapted in GoParser: separate 256-byte small-value/validation buffers from 64 KiB bulk-file buffers; canonical encoding and donor origin preserved. File-level modification notice added when applying Apache-2.0; original donor hash retained."
+  }
+]

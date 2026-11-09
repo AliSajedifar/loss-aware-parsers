@@ -1,0 +1,9 @@
+input_manifest_version: "1.0"
+status: TECHNICAL_UNREVIEWED
+algorithm: SHA-256
+files:
+  fake/frontend-input-semantically-resolved.yaml: 765a83ded385eca655efb65aa7f65c5f79d5e911ee2f192d7b9a28100a429b79
+  fake/frontend-input-syntactic.yaml: 8053e6b347ec8f6258951e94a8fe23a23c0adcd201623117b4f7eddc158ee043
+  project/src/main/java/b05/Annotated.java: 0be1bc097ab5bfa7162127eef4c092e476905dfa5eb06ed571e5ceb66c9d1134
+  variants/semantically-resolved.yaml: 624ef3ceb94aadd7df09c476f1fbede4ccf75996616d35db022d24e2fc1bcfb4
+  variants/syntactic.yaml: 0a1f5427c1dfac5ba30f75891c1f99bff9ee3021895c049b75ac83c47e7ac818

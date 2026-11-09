@@ -1,0 +1,75 @@
+review_status: FROZEN
+reviewer: independent-stage3-oracle-review
+implementation_output_may_update_oracle: false
+scientific_facts_authored: true
+reviewed_expected_hashes:
+  expected-facts-broken-non-source-build.yaml: d232709023d45b0dbc530f0340742c1fc81e4d602e314f6fb367e9b3a511d753
+  expected-facts-manual-model.yaml: 1c977d3b66ed5a96b8a0fcee54156c5210ef925f19045becad81034ebe2959fe
+  expected-facts.yaml: bc7629ddfa448dc9e10e788e47813107b294d76dfe41d25f5beedb7924a2b3c2
+reviewed_input_hashes:
+  fake/frontend-input.yaml: a4b732c3e501424d754d3d627fbc707931484c78ee3e5af3eadd5910996dec29
+  fixture.yaml: 0acf68ab12f8917cca528df333670f69936bf9bdf2931d542691e3bdb5ae067e
+  input-manifest.yaml: 71a089768ba17bd92835568f58d040e5bd82bbf0c1822ec67fc401b3fdcc07bf
+  project/pom.xml: e9ca2e875d5c25c295501be5672c5fe4bfc649dc2667b796e16719eceae15df5
+  project/src/main/java/b04/StillParsable.java: 873557f31fc63218b70f2a5ac9d03d3b34fd05e8d08d75844c92eeae1ddc3740
+  variants/broken-non-source-build.yaml: c567f3fa04f1e87bd5bd630c8bf118cf140f745c9ad801e0793238b939329393
+  variants/manual-model.yaml: 71701099bfb564442aa0a368f8fa575a0ef6a49c20132cab24524ecaf2c7814c
+  variants/normal.yaml: 80691a3337c906534ea7b0ba46a175c55424c04d4728d3d3b27955e4518d6334
+required_families:
+  normal:
+  - analysis
+  - repository_snapshots
+  - build_units
+  - source_roots
+  - scope_decisions
+  - source_files
+  - entities
+  - java_types
+  - executables
+  - fields
+  - annotation_facts
+  - lexical_facts
+  - comment_facts
+  - invocation_sites
+  - relations
+  - diagnostics
+  - coverage
+  - extensions
+  broken-non-source-build:
+  - analysis
+  - repository_snapshots
+  - build_units
+  - source_roots
+  - scope_decisions
+  - source_files
+  - entities
+  - java_types
+  - executables
+  - fields
+  - annotation_facts
+  - lexical_facts
+  - comment_facts
+  - invocation_sites
+  - relations
+  - diagnostics
+  - coverage
+  - extensions
+  manual-model:
+  - analysis
+  - repository_snapshots
+  - build_units
+  - source_roots
+  - scope_decisions
+  - source_files
+  - entities
+  - java_types
+  - executables
+  - fields
+  - annotation_facts
+  - lexical_facts
+  - comment_facts
+  - invocation_sites
+  - relations
+  - diagnostics
+  - coverage
+  - extensions

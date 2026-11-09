@@ -1,0 +1,219 @@
+oracle_version: '2.1'
+authoring_status: AUTHORING_COMPLETE
+closed_world: true
+expectation_unit:
+  fixture_id: B03
+  variant_id: degraded
+authoring_required_fields:
+- requested_mode
+- achieved_mode
+- downgrade_reason
+- diagnostic_id
+facts:
+  analysis:
+    analysis_id: analysis:999b961f5210c11b155c398cc5a54a42c04dd68497b83fff86c3bd13ee491dcd
+    schema_version: '2.1'
+    identity_version: m2m-id-v1
+    requested_mode: FULL
+    achieved_mode: DEGRADED
+    scientific_config_hash: 49aa8d0095623d3becfe2fa60937a7104829553c3d533fe25d64d46c26b64cfb
+    implementation_config_hash: '0000000000000000000000000000000000000000000000000000000000000000'
+    scope_manifest_hash: d5a9bdc90a3bf2e53a07ce1d902d4c09b7f99f5b3b40f6c18bfea8f9d4513ef2
+    semantic_environment:
+      environment_hash: af03eba7ad4f8ad2032e258aabc8c2d8d24e2c6d79b28d4dad53ace2dc080ff7
+      jdk_distribution: fixture-jdk
+      jdk_version: '21'
+      build_tool_version: Maven 3.9.12
+      ordered_classpath: []
+      ordered_module_path: []
+      source_hashes:
+      - 65c61e2ad5a9727b12c65a680a3105daae688d7370b0ec5a3a5d7cb8d186dced
+      generated_output_hashes: []
+      frontend_artifacts:
+      - frontend-fixture:2.0.0
+    active_requirements:
+    - JPR-BUILD-001
+    - JPR-BUILD-002
+    - JPR-BUILD-003
+    - JPR-COV-001
+    - JPR-DET-001
+    - JPR-DIAG-001
+    - JPR-ENT-001
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    - JPR-REL-002
+    - JPR-REL-003
+    - JPR-REP-001
+    - JPR-REP-002
+    - JPR-REP-003
+    - JPR-RES-001
+    - JPR-RES-002
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+    - JPR-VAL-001
+    active_profiles: []
+  repository_snapshots:
+  - id: snapshot:273281ed76a6dfc4f822bbf3e54749c8ee5fee46c4fe6eda05b75d534999e002
+    semantic_key: m2m-id-v1|kind=8:snapshot|manifest=64:c9a03b40cd943bffa9701083d647f82c016e86ea6f151768113776c022647782|repository=21:synthetic-fixture:B03|revision=19:fixture-version:1.0|submodules=64:1e2c92b9bd7e9975b001ab206c39b1d45bfc47e543327fd361187ab5e74d8f1d
+    repository_key: synthetic-fixture:B03
+    revision: fixture-version:1.0
+    submodule_state_hash: 1e2c92b9bd7e9975b001ab206c39b1d45bfc47e543327fd361187ab5e74d8f1d
+    content_manifest_hash: c9a03b40cd943bffa9701083d647f82c016e86ea6f151768113776c022647782
+    requirement_refs:
+    - JPR-BUILD-001
+    - JPR-DET-001
+    - JPR-SCOPE-001
+  build_units:
+  - id: unit:4ca6c0b4de9ca94277b1e2afc1ce11cc6292bdc3db1574893b414fbfa6dd8c91
+    semantic_key: m2m-id-v1|kind=4:unit|buildSystem=6:MANUAL|modulePath=0:|snapshot=73:snapshot:273281ed76a6dfc4f822bbf3e54749c8ee5fee46c4fe6eda05b75d534999e002
+    repository_snapshot_id: snapshot:273281ed76a6dfc4f822bbf3e54749c8ee5fee46c4fe6eda05b75d534999e002
+    build_system: MANUAL
+    module_path: .
+    compiler_level: 21
+    compiler_options: {}
+    ordered_classpath: []
+    ordered_module_path: []
+    dependency_edges: []
+    environment_hash: 781f398cfa70570c74fccd91bddf25bf31df0949c39d66fdb06f29927806d357
+    completeness_status: COMPLETE
+    diagnostic_ids: []
+    requirement_refs:
+    - JPR-BUILD-001
+    - JPR-BUILD-002
+    - JPR-BUILD-003
+  source_roots:
+  - id: root:7744b9bb1a3b2c34e21e7da0e7bf3ec16b38256103bfbb604bebb555e8e28a62
+    semantic_key: m2m-id-v1|kind=4:root|origin=8:MANIFEST|path=21:project/src/main/java|role=10:PRODUCTION|unit=69:unit:4ca6c0b4de9ca94277b1e2afc1ce11cc6292bdc3db1574893b414fbfa6dd8c91
+    build_unit_id: unit:4ca6c0b4de9ca94277b1e2afc1ce11cc6292bdc3db1574893b414fbfa6dd8c91
+    path: project/src/main/java
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-BUILD-002
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+  scope_decisions:
+  - id: scope-decision:7e7f77876cda9657f39c400198fc54b6de56c1cd18e4003d18d74f1dd31ff88a
+    semantic_key: m2m-id-v1|kind=14:scope-decision|inclusion=8:INCLUDED|manifest=64:d5a9bdc90a3bf2e53a07ce1d902d4c09b7f99f5b3b40f6c18bfea8f9d4513ef2|subject=69:file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+    subject_id: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+    subject_kind: SOURCE_FILE
+    path: project/src/main/java/A.java
+    inclusion_state: INCLUDED
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    component_role: APPLICATION
+    reason: CONTROLLED_SYNTHETIC_FIXTURE
+    evidence_refs:
+    - scope-manifest:d5a9bdc90a3bf2e53a07ce1d902d4c09b7f99f5b3b40f6c18bfea8f9d4513ef2
+    requirement_refs:
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+  - id: scope-decision:ff57d0503233875f509e5e5d3e53e7023afe43ac6c0270c7fb4e143a0c258d43
+    semantic_key: m2m-id-v1|kind=14:scope-decision|inclusion=8:INCLUDED|manifest=64:d5a9bdc90a3bf2e53a07ce1d902d4c09b7f99f5b3b40f6c18bfea8f9d4513ef2|subject=69:root:7744b9bb1a3b2c34e21e7da0e7bf3ec16b38256103bfbb604bebb555e8e28a62
+    subject_id: root:7744b9bb1a3b2c34e21e7da0e7bf3ec16b38256103bfbb604bebb555e8e28a62
+    subject_kind: SOURCE_ROOT
+    path: project/src/main/java
+    inclusion_state: INCLUDED
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    component_role: APPLICATION
+    reason: CONTROLLED_SYNTHETIC_FIXTURE
+    evidence_refs:
+    - fixture:B03:variant:degraded
+    requirement_refs:
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+  source_files:
+  - id: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+    semantic_key: m2m-id-v1|kind=4:file|path=28:project/src/main/java/A.java|root=69:root:7744b9bb1a3b2c34e21e7da0e7bf3ec16b38256103bfbb604bebb555e8e28a62
+    source_root_id: root:7744b9bb1a3b2c34e21e7da0e7bf3ec16b38256103bfbb604bebb555e8e28a62
+    path: project/src/main/java/A.java
+    original_hash: 65c61e2ad5a9727b12c65a680a3105daae688d7370b0ec5a3a5d7cb8d186dced
+    original_byte_length: 194
+    encoding: UTF-8
+    original_content_base64: QGludGVyZmFjZSBNYXJrZXIge30KCmVudW0gQ2hvaWNlIHsgT05FIH0KCnJlY29yZCBQYWlyKGludCB2YWx1ZSkge30KCmNsYXNzIEEgewogIGNsYXNzIE1lbWJlciB7fQoKICB2b2lkIHJ1bigpIHsKICAgIGNsYXNzIExvY2FsIHt9CiAgICBPYmplY3QgYW5vbnltb3VzID0gbmV3IE9iamVjdCgpIHt9OwogICAgbWlzc2luZygpOwogIH0KfQo=
+    canonical_utf8_length: 194
+    canonical_utf8_text: "@interface Marker {}\n\nenum Choice { ONE }\n\nrecord Pair(int value) {}\n\nclass A {\n  class Member {}\n\n  void run()\
+      \ {\n    class Local {}\n    Object anonymous = new Object() {};\n    missing();\n  }\n}\n"
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    component_role: APPLICATION
+    inclusion_state: INCLUDED
+    parse_status: PARSED_FULL
+    diagnostic_ids: []
+    requirement_refs:
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-SCOPE-002
+  annotation_facts: []
+  lexical_facts: []
+  comment_facts: []
+  diagnostics:
+  - diagnostic_id: diagnostic:657107658f341cccb8c5ba114971571269b4a0febb064b067d342eef7ce7df16
+    code: M2M-MODE-DOWNGRADED
+    category: SCOPE_CONFIGURATION
+    severity: WARNING
+    stage: REQUEST
+    parameters:
+      requested_mode: FULL
+      achieved_mode: DEGRADED
+      cause: INCOMPLETE_SEMANTIC_EVIDENCE
+    related_fact_ids:
+    - site:3dba71d27c3ea28ef950e7f69ddc7345916fb9ec59ff76453d05d48da4aee32b
+    disposition: MODE_DOWNGRADED
+    requirement_refs:
+    - JPR-DIAG-001
+  - diagnostic_id: diagnostic:c9e91a3e5008d8495542d78d1ee78c433838ca2486334351700576e781e7e3f0
+    code: M2M-GENERATED-MEMBER-GAP
+    category: GENERATED_SOURCE
+    severity: WARNING
+    stage: EXTRACTION
+    parameters:
+      owner_entity_id: type:418120d5a353ee8448abe5fc9a85efa9b114c8217af7c1b7bc198eaa1fd294d0
+      member_kind: CONSTRUCTOR
+    related_fact_ids:
+    - type:418120d5a353ee8448abe5fc9a85efa9b114c8217af7c1b7bc198eaa1fd294d0
+    disposition: FACT_DROPPED
+    requirement_refs:
+    - JPR-DIAG-001
+    location:
+      file_id: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+      start_utf8_byte: 156
+      end_utf8_byte: 171
+      start_original_byte: 156
+      end_original_byte: 171
+      start_position:
+        line: 12
+        column: 23
+      end_position:
+        line: 12
+        column: 38
+  - diagnostic_id: diagnostic:da1eb487ae2f40a47102d002783f7b1e3e1c680590240011e33a8e0062b6ed13
+    code: M2M-SYMBOL-UNRESOLVED
+    category: RESOLUTION
+    severity: WARNING
+    stage: RESOLUTION
+    parameters:
+      descriptor: missing()
+      expected_kind: EXECUTABLE
+    related_fact_ids:
+    - site:3dba71d27c3ea28ef950e7f69ddc7345916fb9ec59ff76453d05d48da4aee32b
+    disposition: MODE_DOWNGRADED
+    requirement_refs:
+    - JPR-DIAG-001
+    location:
+      file_id: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+      start_utf8_byte: 177
+      end_utf8_byte: 186
+      start_original_byte: 177
+      end_original_byte: 186
+      start_position:
+        line: 13
+        column: 4
+      end_position:
+        line: 13
+        column: 13
+  extensions: []

@@ -1,0 +1,6 @@
+fixture_version: "1.0"
+id: B07
+status: DEFINITION_SCAFFOLD
+scenario: raw, processor-materialized, supplied-root, and language-implicit entities
+required_variants: [raw, processor-materialized, supplied-root]
+oracle_status: PENDING_INDEPENDENT_AUTHORING

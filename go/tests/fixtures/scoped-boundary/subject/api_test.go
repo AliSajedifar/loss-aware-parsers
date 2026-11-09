@@ -1,0 +1,3 @@
+package boundary
+
+THIS FORBIDDEN TEST IS NOT VALID GO

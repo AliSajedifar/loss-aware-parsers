@@ -1,0 +1,253 @@
+oracle_version: '2.1'
+authoring_status: AUTHORING_COMPLETE
+closed_world: true
+expectation_unit:
+  fixture_id: B03
+  variant_id: degraded
+authoring_required_fields:
+- candidate_denominators
+- terminal_states
+- conservation_equations
+- silent_loss_count
+facts:
+  coverage:
+    contract_version: 2.0.0
+    observed_candidates: 33
+    terminal_candidates: 33
+    terminal_buckets:
+      ENTITY/entity.declaration/EMITTED: 13
+      ENTITY/entity.declaration/SKIPPED_BY_POLICY: 1
+      FILE/file.parse/EMITTED: 1
+      RELATION/relation.declaration/EMITTED: 13
+      RELATION/relation.invocation/EMITTED: 1
+      RELATION/relation.invocation/EMITTED_UNRESOLVED: 1
+      RESOLUTION/resolution.candidate/EMITTED: 1
+      RESOLUTION/resolution.candidate/EMITTED_UNRESOLVED: 1
+      SCOPE/scope.file/EMITTED: 1
+    unobservable_denominators: 0
+    conserved: true
+    events:
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:0884a18eb0683209a36db96f1af2c572c0fd7f3d5ddf58c46dfff1cf1c8b2add
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:105e5dea3e55b982e5dd0cc1aaea77cfbcd9f434e405c354f8ee13cfc0fafdd2
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:362d07490497df5e41738e546814c9dc93922a3bc6048b7033d77bd57bb6b8ce
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:4aaadba43755835bf0b21669d1795974d2af12ff8838686d692606e6e678bd6e
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:5f1c11d2f950b89f42d7f2afd37f4ed59bba0821964ebd6c50962b3689b56273
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:8f61d8da73f8d35a27e263b8c240929106d9183a1f1fd98357645c18892e4729
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:28516ad3fb39bb201e1394aa13b818c74f3cf5b334a93586686abf8d00a58826
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:2ce5d790ea18ef0c14386cea6cf406fe83f311cb4ee373de62e38506eb1d9c0f
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:418120d5a353ee8448abe5fc9a85efa9b114c8217af7c1b7bc198eaa1fd294d0
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:418120d5a353ee8448abe5fc9a85efa9b114c8217af7c1b7bc198eaa1fd294d0#<init>
+      terminal_state: SKIPPED_BY_POLICY
+      diagnostic_ids:
+      - diagnostic:c9e91a3e5008d8495542d78d1ee78c433838ca2486334351700576e781e7e3f0
+      cause_code: ANONYMOUS_CONSTRUCTOR_POLICY
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:7e17a94ec71a140bd89d2f0ffe299744ba1841be8ea0fa6d8dd3b2e46857a14d
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:a3284c569214d0c4a9eec71f464eca031de1eaa322944bbe6c1f389674a40c67
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:f9a907d7ce9356cdd29b83bf5afa30443deb98c9c917fcb3110b1916585449ca
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:fb69c22ca8d70cf37b4e2f9033953122bd73fcb0282055d53a8fff13c49dc016
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: FILE
+        kind: file.parse
+        source_key: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:09e3568a56b72de15dfe1f9901230b3c91fc1687a3dc89b6505fe0c4384b44da
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:16a02adebd0b819dda02621524bd5dc634373f673c9d2e28ca402b5a521c655c
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:20325026672b527b5146cceff1bc118d10b20000623a80d07605e2f78b5bd18b
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:3cddd6e812f3c49a868730930176591d4ea7262dcc64b6fa4dee8b71d44316b7
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:6fb1e8fc5446e36faf8a5e702159f059fc1e218b104123764c711d4b18bf3f7d
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:78231a21b94cc8d3cbd4dcf85fddc6dee473a4de5184612939b02fede91fa6f9
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:78570a3a126193dc7c8909e95e092b1ab9a0b12020e2dad31f7ed5d4f531a683
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:83e0dd413c32361ef2c2cbf7b870ee7650ffecc92f34ad7a3c888cd884c7a3e4
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:a79d7d9ba1006ffa89121b3c161db30273752be3963e564baffd29ec79e27986
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:bb4229ed8ea2ae70dbdd3676eb7d7d097d0a81fef174c1217e1e036e2b0178f8
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:d77ee4932edf9e585d82ae32df8afa9ef18284f8099705ea39621afb85517a14
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:e50014f209aef5234a063a1c91170d65083355066190d70b6cc99de5fe4e6ae7
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:fd82c4d125153ba118621ac1689ad59f4a0b25b8989a41383823e1bfddd2e912
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.invocation
+        source_key: relation:4747718095d1edd14dde27091f11edb2a61f6cdd68332222b3b2a99411282066
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.invocation
+        source_key: relation:5764340906a097159d9f95f48236bf9e1b97878485521df7cacc9bdd411d2a89
+      terminal_state: EMITTED_UNRESOLVED
+      diagnostic_ids:
+      - diagnostic:da1eb487ae2f40a47102d002783f7b1e3e1c680590240011e33a8e0062b6ed13
+      cause_code: DECLARATION_NOT_FOUND
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: site:3dba71d27c3ea28ef950e7f69ddc7345916fb9ec59ff76453d05d48da4aee32b#declaredTarget
+      terminal_state: EMITTED_UNRESOLVED
+      diagnostic_ids:
+      - diagnostic:da1eb487ae2f40a47102d002783f7b1e3e1c680590240011e33a8e0062b6ed13
+      cause_code: DECLARATION_NOT_FOUND
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: site:7079b5b1a144963d113a7b982a289bb2d00df5fef91d3396f87689c0e3a6a4b4#declaredTarget
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: SCOPE
+        kind: scope.file
+        source_key: file:aaf11564113b48614e6be1e3d81477e53e8fc9a33369863428419a822059d044
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    denominator_definitions:
+      entity.declaration: every activated declaration candidate including explicit implicit-member policy outcomes
+      file.parse: every included source file whose parse is attempted
+      relation.declaration: one containment relation per emitted declaration
+      relation.invocation: one relation candidate per source invocation occurrence
+      resolution.candidate: every activated declared-type or declared-target resolution position
+      scope.file: every controlled source file represented in variant scope evidence
+    conservation_checks:
+      entity.declaration: true
+      file.parse: true
+      relation.declaration: true
+      relation.invocation: true
+      resolution.candidate: true
+      scope.file: true
+    silent_loss_count: 0
+    invariant_status: SATISFIED
+    requirement_refs:
+    - JPR-COV-001
+    - JPR-DIAG-001
+    - JPR-VAL-001

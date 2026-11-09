@@ -1,0 +1,12 @@
+input_version: "2.0"
+package_name: api
+source: modules/lib/src/main/java/api/Target.java
+encoding: UTF-8
+source_end_utf8: 43
+parse_status: PARSED_FULL
+native_candidate_counts: { declaration: 2, invocation: 0, annotation: 0, comment: 0 }
+declarations:
+  - { token: 1, kind: CLASS, name: Target, owner: absent, nesting: TOP_LEVEL, start_utf8: 14, end_utf8: 42 }
+  - { token: 2, kind: CONSTRUCTOR, name: Target, owner: 1, nesting: NOT_APPLICABLE, implicit: true, provenance: LANGUAGE_IMPLICIT }
+invocations: []
+resolutions: []

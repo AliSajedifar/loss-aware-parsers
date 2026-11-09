@@ -1,0 +1,7 @@
+input_manifest_version: "1.0"
+status: TECHNICAL_UNREVIEWED
+algorithm: SHA-256
+files:
+  fake/frontend-input.yaml: 69882da91991851e8791fa1b4dd1f09442c6c82a6a5318ce9ff7eee41d844e84
+  project/src/main/java/A.java: 65c61e2ad5a9727b12c65a680a3105daae688d7370b0ec5a3a5d7cb8d186dced
+  variants/degraded.yaml: 9aece3ed531a96a13fdacdbffd337084f38d0af53a0108dbe7b94617be4dd5aa

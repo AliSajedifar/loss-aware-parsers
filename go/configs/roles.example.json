@@ -1,0 +1,7 @@
+[
+  {
+    "path": "tools",
+    "role": "TOOL",
+    "reason": "Developer maintenance commands retained in the source inventory."
+  }
+]

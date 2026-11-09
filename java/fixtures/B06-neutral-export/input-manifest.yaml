@@ -1,0 +1,9 @@
+input_manifest_version: "1.0"
+status: TECHNICAL_UNREVIEWED
+algorithm: SHA-256
+files:
+  fake/frontend-input.yaml: 353e9494c904099096f90e6ee41da58f35d76bc8c64dea3b8a14850826319e3a
+  mutations/cases.yaml: 544c7963d50334254e2dc86f70aa74db5d36dfc15fae73172abea74c988d7558
+  project/src/main/java/b06/Neutral.java: 04d90970b98b6fb3f0901896943b2abd1e8a1f91d8139c94126d3c149801805e
+  variants/mutation-suite.yaml: c93179cdfe1f3410bb24df8411f43f7e2bcf539edf3bb37a1613007671434ed8
+  variants/valid.yaml: d9474b3a461c64f5685d77d1cd22f8c7afc82740b1d44ac3e4ad485c1b8b85d0

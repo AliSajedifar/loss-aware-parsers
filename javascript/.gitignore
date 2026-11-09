@@ -1,0 +1,9 @@
+/target/
+/worker/node_modules/
+/output/
+/jobs/
+/.runtime/
+/.m2/
+/gc-*.log
+/hs_err_pid*.log
+/replay_pid*.log

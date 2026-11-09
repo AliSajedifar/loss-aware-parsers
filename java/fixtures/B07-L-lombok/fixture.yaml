@@ -1,0 +1,6 @@
+fixture_version: "1.0"
+id: B07-L
+status: DEFINITION_SCAFFOLD
+scenario: pinned Lombok transformation with explicit generated-member gaps
+required_variants: [raw, supported-materialized]
+oracle_status: PENDING_INDEPENDENT_AUTHORING

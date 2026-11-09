@@ -1,0 +1,11 @@
+input_manifest_version: "1.0"
+status: GENERATED_INPUT_CUSTODY
+algorithm: SHA-256
+files:
+  fake/frontend-input-marker.yaml: 064a38bbe9d61cc1981da0a34b73dd917055ba6199302def548cdb23877696f0
+  fake/frontend-input-neutral.yaml: 9de7b9f807766be6777db10f92c9ff7599b1e25be1fadcf76f8ee4edd5c655a7
+  fake/frontend-input-support.yaml: f8a1ffe2619c602c9fcc8d31cdc7b54690b8ffc096d9a7f7f1f9e56aad3907b9
+  project/src/main/java/neutral/Marker.java: 4a3504d76838a77f5dfea88622fabc363d86773e70d12bd67940f1d8c6ed1c09
+  project/src/main/java/neutral/Neutral.java: d9a829900a2c29e40482f85045011c9feec397994fff1387c29bb889b1a48c85
+  project/src/main/java/neutral/Support.java: 41cc61579451a4c25deaafb8df1f0da9e854c95ea36756d2441d245d7b4459b3
+  variants/valid.yaml: 1ece7ccd5d6d557eb51849c86c8df6dcf4385fdcb2af99377694d5c71c81abf3

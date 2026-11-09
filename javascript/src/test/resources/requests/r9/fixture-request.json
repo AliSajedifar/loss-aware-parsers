@@ -1,0 +1,109 @@
+{
+  "route": "PROJECT_ROOTS_R9",
+  "repository_key": "bounded-collection:r9-independent-project",
+  "revision": "source-defined-r9",
+  "input_root": "src/test/resources/r9/project",
+  "roots": [
+    "."
+  ],
+  "content_manifest_sha256": "44941c8483985f481ef9c67725813963237caef2c77c147144c990e22868a69c",
+  "profiles": [
+    {
+      "root": ".",
+      "goal": "MODULE",
+      "jsx": false,
+      "realm": "BROWSER",
+      "purpose": "PRODUCTION",
+      "extensions": [],
+      "directory_index": false,
+      "aliases": [],
+      "adopt_jsconfig": false,
+      "configuration_evidence": []
+    },
+    {
+      "root": "backend",
+      "goal": "COMMONJS",
+      "jsx": false,
+      "realm": "SERVER",
+      "purpose": "PRODUCTION",
+      "extensions": [
+        ".js",
+        ".cjs",
+        ".json"
+      ],
+      "directory_index": true,
+      "aliases": [],
+      "adopt_jsconfig": false,
+      "configuration_evidence": []
+    },
+    {
+      "root": "frontend",
+      "goal": "MODULE",
+      "jsx": false,
+      "realm": "BROWSER",
+      "purpose": "PRODUCTION",
+      "extensions": [],
+      "directory_index": false,
+      "aliases": [],
+      "adopt_jsconfig": true,
+      "configuration_evidence": [],
+      "literal_configurations": [
+        "frontend/vite.config.js"
+      ]
+    },
+    {
+      "root": "packages/app/bin",
+      "goal": "COMMONJS",
+      "jsx": false,
+      "realm": "SERVER",
+      "purpose": "PRODUCTION",
+      "extensions": [
+        ".js",
+        ".cjs",
+        ".json"
+      ],
+      "directory_index": true,
+      "aliases": [],
+      "adopt_jsconfig": false,
+      "configuration_evidence": []
+    }
+  ],
+  "source_provenance": [
+    {
+      "pattern": "**",
+      "origin": "HANDWRITTEN",
+      "ownership": "FIRST_PARTY",
+      "reason": "All fixture bytes authored for this parser-owned control"
+    }
+  ],
+  "memberships": [
+    {
+      "pattern": "frontend/src/shared.js",
+      "profile": {
+        "root": "frontend",
+        "goal": "MODULE",
+        "jsx": false,
+        "realm": "BROWSER",
+        "purpose": "TEST",
+        "extensions": [],
+        "directory_index": false,
+        "aliases": [
+          {
+            "match_kind": "PREFIX",
+            "pattern": "@/",
+            "replacements": [
+              "frontend/alternate/"
+            ]
+          }
+        ],
+        "adopt_jsconfig": false,
+        "configuration_evidence": []
+      }
+    }
+  ],
+  "exclude": [
+    "packages/app/excluded.js"
+  ],
+  "upstream": [],
+  "boundary": "Complete byte custody of this parser-owned fixture only; no subject repository claim"
+}

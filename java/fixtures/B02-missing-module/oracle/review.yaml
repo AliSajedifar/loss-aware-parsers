@@ -1,0 +1,82 @@
+review_status: FROZEN
+reviewer: independent-stage3-oracle-review
+implementation_output_may_update_oracle: false
+scientific_facts_authored: true
+reviewed_expected_hashes:
+  expected-facts-excluded-module.yaml: 07661d101fd807c724e216fe2740fe0bebc9f335984ea73c2f9902658f0ffe05
+  expected-facts-missing-module.yaml: 5e9cfc45519211573a0609fd8f17854c2f555380ec1ea6766513fc835146138c
+  expected-facts.yaml: 4d6b06f5d127b12cf8a108fd2739095e009876881cb078176a3d76e5aa7f0937
+reviewed_input_hashes:
+  fake/altlib-dup-Shared.yaml: 4be5b25be63511ff930a24128f5ef4c323274e7d6d9398299ec14b09aa62c94a
+  fake/app-UseShared-complete.yaml: 2824183b96b13ff7784eb293cfddff146c3e1d910b2cde0e84bb77d18c8efddb
+  fake/app-UseShared-excluded-module.yaml: d4eed04d216341d78d2717fd7a96b41fa2be369cc5d4f49a9dd1a3df92d95a17
+  fake/app-UseShared-missing-module.yaml: 538f50a8e26826200bdaacb23342e6b430ced751a165aab4b5f8d6ced3356e94
+  fake/lib-dup-Shared.yaml: 2cb49d9bc6b99fb9168e29366a7449556e5b6782c5b9bffc03b0aee58ce87568
+  fake/lib-Target.yaml: 0d263818a03cd342af15e9754b66ac0e598a8f318cc56d9984200106a497a45f
+  fixture.yaml: 8edfa1da62ec87ebfde1478e6cb6bf6d8cfa79b84671963e333170d74dfc4ff1
+  input-manifest.yaml: 122ddc3d1ace5ec1d7ab13933fc62d0c0d3e84c7026d7adf6a617377adaefd3b
+  modules/altlib/src/main/java/dup/Shared.java: 6684c89d30860066c8c694c50e625ea03930db27a682e3c2acebecd8cb8b185c
+  modules/app/src/main/java/app/UseShared.java: 71342174e93e6fe249ace7bcf03ac96a3ee93875b02920847402011724b9af0e
+  modules/lib/src/main/java/api/Target.java: 3950b73e3c5da8e6585842f54fa8d2f7aecaf086aba0002a13771e21a0f9b626
+  modules/lib/src/main/java/dup/Shared.java: c846d1bc921ed964aab39967e9e4cb1ba7980cff9de2975be8c05c3c540426a3
+  variants/complete.yaml: f18342c8f9536e61591c408980bc80d596ae80ce29145d4b3ac8e359f2e2354f
+  variants/excluded-module.yaml: c24dda5e7a769c38e9d20a9976aa18d3f7fc8cdc87d6cfd98a6d3936006f61e3
+  variants/missing-module.yaml: 84b92f5af78ee3b567531caa06fc727f98707d3e3971f20f3c7d3d19a7a8717e
+required_families:
+  complete:
+  - analysis
+  - repository_snapshots
+  - build_units
+  - source_roots
+  - scope_decisions
+  - source_files
+  - entities
+  - java_types
+  - executables
+  - fields
+  - annotation_facts
+  - lexical_facts
+  - comment_facts
+  - invocation_sites
+  - relations
+  - diagnostics
+  - coverage
+  - extensions
+  missing-module:
+  - analysis
+  - repository_snapshots
+  - build_units
+  - source_roots
+  - scope_decisions
+  - source_files
+  - entities
+  - java_types
+  - executables
+  - fields
+  - annotation_facts
+  - lexical_facts
+  - comment_facts
+  - invocation_sites
+  - relations
+  - diagnostics
+  - coverage
+  - extensions
+  excluded-module:
+  - analysis
+  - repository_snapshots
+  - build_units
+  - source_roots
+  - scope_decisions
+  - source_files
+  - entities
+  - java_types
+  - executables
+  - fields
+  - annotation_facts
+  - lexical_facts
+  - comment_facts
+  - invocation_sites
+  - relations
+  - diagnostics
+  - coverage
+  - extensions

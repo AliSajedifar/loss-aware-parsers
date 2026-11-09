@@ -1,0 +1,13 @@
+input_version: "2.0"
+package_name: dup
+source: modules/lib/src/main/java/dup/Shared.java
+encoding: UTF-8
+source_end_utf8: 93
+parse_status: PARSED_FULL
+native_candidate_counts: { declaration: 3, invocation: 0, annotation: 0, comment: 0 }
+declarations:
+  - { token: 1, kind: CLASS, name: Shared, owner: absent, nesting: TOP_LEVEL, start_utf8: 14, end_utf8: 92 }
+  - { token: 2, kind: METHOD, name: owner, owner: 1, nesting: NOT_APPLICABLE, start_utf8: 44, end_utf8: 90, body_start_utf8: 73, body_end_utf8: 90 }
+  - { token: 3, kind: CONSTRUCTOR, name: Shared, owner: 1, nesting: NOT_APPLICABLE, implicit: true, provenance: LANGUAGE_IMPLICIT }
+invocations: []
+resolutions: []

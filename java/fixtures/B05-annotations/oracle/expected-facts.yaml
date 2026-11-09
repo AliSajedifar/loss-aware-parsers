@@ -1,0 +1,1741 @@
+oracle_version: '2.1'
+authoring_status: AUTHORING_COMPLETE
+closed_world: true
+expectation_unit:
+  fixture_id: B05
+  variant_id: semantically-resolved
+facts:
+  analysis:
+    analysis_id: analysis:dc3cf797ed1fcd2f8722760cdc21bf15e26b5d249efa3c463ffe221181d654d8
+    schema_version: '2.1'
+    identity_version: m2m-id-v1
+    requested_mode: FULL
+    achieved_mode: FULL
+    scientific_config_hash: c448457a2622307cbb1a776f87fbf186e9f8676e9653849ab3ebc5bac52f2eb0
+    implementation_config_hash: '0000000000000000000000000000000000000000000000000000000000000000'
+    scope_manifest_hash: d5a9bdc90a3bf2e53a07ce1d902d4c09b7f99f5b3b40f6c18bfea8f9d4513ef2
+    semantic_environment:
+      environment_hash: 564d075e83272f784f0e715efc573087a252557d7e2e898669fe5d0bcc36b4d8
+      jdk_distribution: fixture-jdk
+      jdk_version: '21'
+      build_tool_version: Maven 3.9.12
+      ordered_classpath: []
+      ordered_module_path: []
+      source_hashes:
+      - 0be1bc097ab5bfa7162127eef4c092e476905dfa5eb06ed571e5ceb66c9d1134
+      generated_output_hashes: []
+      frontend_artifacts:
+      - frontend-fixture:2.0.0
+    active_requirements:
+    - JPR-ANN-001
+    - JPR-BUILD-001
+    - JPR-BUILD-002
+    - JPR-BUILD-003
+    - JPR-COV-001
+    - JPR-DET-001
+    - JPR-DIAG-001
+    - JPR-ENT-001
+    - JPR-ENT-002
+    - JPR-ENT-003
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    - JPR-REP-001
+    - JPR-REP-002
+    - JPR-REP-003
+    - JPR-RES-001
+    - JPR-RES-002
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+    - JPR-VAL-001
+    active_profiles: []
+  repository_snapshots:
+  - id: snapshot:61d8cbf0f242eec399205afa21f73bc68d6db8b4d53f64494302f424e2fe160d
+    semantic_key: m2m-id-v1|kind=8:snapshot|manifest=64:7c101edc7dbf20bd7a227e2cb93cfabc43384756879dab01a30d8a57c4ca680d|repository=21:synthetic-fixture:B05|revision=19:fixture-version:1.0|submodules=64:1e2c92b9bd7e9975b001ab206c39b1d45bfc47e543327fd361187ab5e74d8f1d
+    repository_key: synthetic-fixture:B05
+    revision: fixture-version:1.0
+    submodule_state_hash: 1e2c92b9bd7e9975b001ab206c39b1d45bfc47e543327fd361187ab5e74d8f1d
+    content_manifest_hash: 7c101edc7dbf20bd7a227e2cb93cfabc43384756879dab01a30d8a57c4ca680d
+    requirement_refs:
+    - JPR-BUILD-001
+    - JPR-DET-001
+    - JPR-SCOPE-001
+  build_units:
+  - id: unit:4776192782d4fbea12da87aa4bb3f9e9ad0ec70427fa8c1d25cb5a0b086ab21b
+    semantic_key: m2m-id-v1|kind=4:unit|buildSystem=6:MANUAL|modulePath=0:|snapshot=73:snapshot:61d8cbf0f242eec399205afa21f73bc68d6db8b4d53f64494302f424e2fe160d
+    repository_snapshot_id: snapshot:61d8cbf0f242eec399205afa21f73bc68d6db8b4d53f64494302f424e2fe160d
+    build_system: MANUAL
+    module_path: .
+    compiler_level: 21
+    compiler_options: {}
+    ordered_classpath: []
+    ordered_module_path: []
+    dependency_edges: []
+    environment_hash: 781f398cfa70570c74fccd91bddf25bf31df0949c39d66fdb06f29927806d357
+    completeness_status: COMPLETE
+    diagnostic_ids: []
+    requirement_refs:
+    - JPR-BUILD-001
+    - JPR-BUILD-002
+    - JPR-BUILD-003
+  source_roots:
+  - id: root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b
+    semantic_key: m2m-id-v1|kind=4:root|origin=8:MANIFEST|path=21:project/src/main/java|role=10:PRODUCTION|unit=69:unit:4776192782d4fbea12da87aa4bb3f9e9ad0ec70427fa8c1d25cb5a0b086ab21b
+    build_unit_id: unit:4776192782d4fbea12da87aa4bb3f9e9ad0ec70427fa8c1d25cb5a0b086ab21b
+    path: project/src/main/java
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-BUILD-002
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+  scope_decisions:
+  - id: scope-decision:5eb2b8e7642acd9589d46f687171f9659dab979175134b4bbd36180ee6f8abc2
+    semantic_key: m2m-id-v1|kind=14:scope-decision|inclusion=8:INCLUDED|manifest=64:d5a9bdc90a3bf2e53a07ce1d902d4c09b7f99f5b3b40f6c18bfea8f9d4513ef2|subject=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b
+    subject_id: root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b
+    subject_kind: SOURCE_ROOT
+    path: project/src/main/java
+    inclusion_state: INCLUDED
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    component_role: APPLICATION
+    reason: CONTROLLED_SYNTHETIC_FIXTURE
+    evidence_refs:
+    - fixture:B05:variant:semantically-resolved
+    requirement_refs:
+    - JPR-SCOPE-001
+    - JPR-SCOPE-002
+  source_files:
+  - id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    semantic_key: m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b
+    source_root_id: root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b
+    path: project/src/main/java/b05/Annotated.java
+    original_hash: 0be1bc097ab5bfa7162127eef4c092e476905dfa5eb06ed571e5ceb66c9d1134
+    original_byte_length: 436
+    encoding: UTF-8
+    original_content_base64: cGFja2FnZSBiMDU7CgplbnVtIE1vZGUgeyBGQVNULCBTQUZFIH0KCkBpbnRlcmZhY2UgTmVzdGVkIHsKICBTdHJpbmcgdmFsdWUoKTsKfQoKQGludGVyZmFjZSBDb25maWcgewogIGludCBudW1iZXIoKTsKICBpbnQgZGVmYXVsdGVkKCkgZGVmYXVsdCA3OwogIFN0cmluZ1tdIG5hbWVzKCk7CiAgTW9kZSBtb2RlKCk7CiAgQ2xhc3M8Pz4gdHlwZSgpOwogIE5lc3RlZCBuZXN0ZWQoKTsKfQoKQENvbmZpZyhudW1iZXIgPSBDb25zdGFudHMuTlVNQkVSLCBuYW1lcyA9IHsiYSIsICJiIn0sIG1vZGUgPSBNb2RlLkZBU1QsCiAgICAgICAgdHlwZSA9IFN0cmluZy5jbGFzcywgbmVzdGVkID0gQE5lc3RlZCgiaW5zaWRlIikpCmZpbmFsIGNsYXNzIEFubm90YXRlZCB7fQoKZmluYWwgY2xhc3MgQ29uc3RhbnRzIHsKICBzdGF0aWMgZmluYWwgaW50IE5VTUJFUiA9IDExOwp9Cg==
+    canonical_utf8_length: 436
+    canonical_utf8_text: "package b05;\n\nenum Mode { FAST, SAFE }\n\n@interface Nested {\n  String value();\n}\n\n@interface Config {\n  int\
+      \ number();\n  int defaulted() default 7;\n  String[] names();\n  Mode mode();\n  Class<?> type();\n  Nested nested();\n}\n\n@Config(number\
+      \ = Constants.NUMBER, names = {\"a\", \"b\"}, mode = Mode.FAST,\n        type = String.class, nested = @Nested(\"inside\"))\nfinal class\
+      \ Annotated {}\n\nfinal class Constants {\n  static final int NUMBER = 11;\n}\n"
+    source_set_role: PRODUCTION
+    origin: MANIFEST
+    component_role: APPLICATION
+    inclusion_state: INCLUDED
+    parse_status: PARSED_FULL
+    diagnostic_ids: []
+    requirement_refs:
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-SCOPE-002
+  entities:
+  - id: exec:04b8b320d8958726d0e03d981239067f76d6064100e54b84780912f7caf584ba
+    semantic_key: m2m-id-v1|kind=4:exec|name=9:defaulted|owner=250:m2m-id-v1|kind=4:type|declarationKind=10:ANNOTATION|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=6:Config|package=3:b05|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: defaulted
+    signature: defaulted()
+    owner_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 119
+      end_utf8_byte: 145
+      start_original_byte: 119
+      end_original_byte: 145
+      start_position:
+        line: 11
+        column: 2
+      end_position:
+        line: 11
+        column: 28
+    exact_source_slice: int defaulted() default 7;
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: exec:09d11e806cbb17443e0741367a7c873c4cc0c72916f40c3b6f67aa2903a4d66f
+    semantic_key: m2m-id-v1|kind=4:exec|name=5:value|owner=250:m2m-id-v1|kind=4:type|declarationKind=10:ANNOTATION|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=6:Nested|package=3:b05|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: value
+    signature: value()
+    owner_id: type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 62
+      end_utf8_byte: 77
+      start_original_byte: 62
+      end_original_byte: 77
+      start_position:
+        line: 6
+        column: 2
+      end_position:
+        line: 6
+        column: 17
+    exact_source_slice: String value();
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: exec:246c1e875deae57e9ea36914ec94399154294cb579ecb0b1c007b74ae63350f2
+    semantic_key: m2m-id-v1|kind=4:exec|name=6:nested|owner=250:m2m-id-v1|kind=4:type|declarationKind=10:ANNOTATION|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=6:Config|package=3:b05|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: nested
+    signature: nested()
+    owner_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 202
+      end_utf8_byte: 218
+      start_original_byte: 202
+      end_original_byte: 218
+      start_position:
+        line: 15
+        column: 2
+      end_position:
+        line: 15
+        column: 18
+    exact_source_slice: Nested nested();
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: exec:3012b6546e2fa08a1b1d0ba468aa9efad2423662235c165c2bd7a69ebcd76b44
+    semantic_key: m2m-id-v1|kind=4:exec|name=6:number|owner=250:m2m-id-v1|kind=4:type|declarationKind=10:ANNOTATION|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=6:Config|package=3:b05|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: number
+    signature: number()
+    owner_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 103
+      end_utf8_byte: 116
+      start_original_byte: 103
+      end_original_byte: 116
+      start_position:
+        line: 10
+        column: 2
+      end_position:
+        line: 10
+        column: 15
+    exact_source_slice: int number();
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: exec:323d4b25af48e2a404f73513c9699ef246ed1cbd45d49e87ff4a6b528ecb5b4c
+    semantic_key: m2m-id-v1|kind=4:exec|name=5:names|owner=250:m2m-id-v1|kind=4:type|declarationKind=10:ANNOTATION|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=6:Config|package=3:b05|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: names
+    signature: names()
+    owner_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 148
+      end_utf8_byte: 165
+      start_original_byte: 148
+      end_original_byte: 165
+      start_position:
+        line: 12
+        column: 2
+      end_position:
+        line: 12
+        column: 19
+    exact_source_slice: String[] names();
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: exec:351f369942b7d072f91904b328ebf1aea22e0623922465c1cca76233da575f0b
+    semantic_key: m2m-id-v1|kind=4:exec|name=6:<init>|owner=247:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=9:Constants|package=3:b05|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: <init>
+    signature: <init>()
+    owner_id: type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    origin: LANGUAGE_IMPLICIT
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: exec:8b9d0ec0d50c0885fb7439291c5e4225cca04fdac7731285dfe1176fe39ba4ba
+    semantic_key: m2m-id-v1|kind=4:exec|name=6:<init>|owner=241:m2m-id-v1|kind=4:type|declarationKind=4:ENUM|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=4:Mode|package=3:b05|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: <init>
+    signature: <init>()
+    owner_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    origin: LANGUAGE_IMPLICIT
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: exec:ccdb8675b079e4e27ede9d095cce8ed1fe090bcd77ec4ca2083cd0594cde9c80
+    semantic_key: m2m-id-v1|kind=4:exec|name=6:<init>|owner=247:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=9:Annotated|package=3:b05|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: <init>
+    signature: <init>()
+    owner_id: type:4f3734c43985d051216e1dcb74b9a23330eef0e542cb33c218da285ed6c2bcc8
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    origin: LANGUAGE_IMPLICIT
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: exec:e32ffa0f07179f4102a9fd5d3bc85d16a1b44ece482547c0cc0199fd2088151c
+    semantic_key: m2m-id-v1|kind=4:exec|name=4:type|owner=250:m2m-id-v1|kind=4:type|declarationKind=10:ANNOTATION|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=6:Config|package=3:b05|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: type
+    signature: type()
+    owner_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 183
+      end_utf8_byte: 199
+      start_original_byte: 183
+      end_original_byte: 199
+      start_position:
+        line: 14
+        column: 2
+      end_position:
+        line: 14
+        column: 18
+    exact_source_slice: Class<?> type();
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: exec:f5948681dce73aae3bca4d9fce06141d3362fcbac47ab376616b56d1a1d42b5a
+    semantic_key: m2m-id-v1|kind=4:exec|name=4:mode|owner=250:m2m-id-v1|kind=4:type|declarationKind=10:ANNOTATION|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=6:Config|package=3:b05|parameters=2:[]|typeParameterCount=1:0|varargs=5:false
+    kind: EXECUTABLE
+    name: mode
+    signature: mode()
+    owner_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 168
+      end_utf8_byte: 180
+      start_original_byte: 168
+      end_original_byte: 180
+      start_position:
+        line: 13
+        column: 2
+      end_position:
+        line: 13
+        column: 14
+    exact_source_slice: Mode mode();
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: field:52989512d6578a0f0c3ecd223c42bd4aa639468ba9fc7b0ea814843e84a6e062
+    semantic_key: m2m-id-v1|kind=5:field|name=6:NUMBER|owner=247:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=9:Constants|package=3:b05
+    kind: FIELD
+    name: NUMBER
+    owner_id: type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 404
+      end_utf8_byte: 433
+      start_original_byte: 404
+      end_original_byte: 433
+      start_position:
+        line: 23
+        column: 2
+      end_position:
+        line: 23
+        column: 31
+    exact_source_slice: static final int NUMBER = 11;
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-003
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: field:adbb2717946a39a1eb08de8ade671edb9f72237967df5439c027bce0d29863f0
+    semantic_key: m2m-id-v1|kind=5:field|name=4:SAFE|owner=241:m2m-id-v1|kind=4:type|declarationKind=4:ENUM|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=4:Mode|package=3:b05
+    kind: FIELD
+    name: SAFE
+    owner_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 32
+      end_utf8_byte: 36
+      start_original_byte: 32
+      end_original_byte: 36
+      start_position:
+        line: 3
+        column: 18
+      end_position:
+        line: 3
+        column: 22
+    exact_source_slice: SAFE
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-003
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: field:f7c86a84d6ef1c746ee8412fc1899a69dffa26d977e13f69437c20bcbc0737f9
+    semantic_key: m2m-id-v1|kind=5:field|name=4:FAST|owner=241:m2m-id-v1|kind=4:type|declarationKind=4:ENUM|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=4:Mode|package=3:b05
+    kind: FIELD
+    name: FAST
+    owner_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 26
+      end_utf8_byte: 30
+      start_original_byte: 26
+      end_original_byte: 30
+      start_position:
+        line: 3
+        column: 12
+      end_position:
+        line: 3
+        column: 16
+    exact_source_slice: FAST
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-003
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    semantic_key: m2m-id-v1|kind=4:type|declarationKind=10:ANNOTATION|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=6:Config|package=3:b05
+    kind: TYPE
+    name: Config
+    qualified_name: b05.Config
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 81
+      end_utf8_byte: 220
+      start_original_byte: 81
+      end_original_byte: 220
+      start_position:
+        line: 9
+        column: 0
+      end_position:
+        line: 16
+        column: 1
+    exact_source_slice: "@interface Config {\n  int number();\n  int defaulted() default 7;\n  String[] names();\n  Mode mode();\n  Class<?> type();\n\
+      \  Nested nested();\n}"
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: type:4f3734c43985d051216e1dcb74b9a23330eef0e542cb33c218da285ed6c2bcc8
+    semantic_key: m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=9:Annotated|package=3:b05
+    kind: TYPE
+    name: Annotated
+    qualified_name: b05.Annotated
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 352
+      end_utf8_byte: 376
+      start_original_byte: 352
+      end_original_byte: 376
+      start_position:
+        line: 20
+        column: 0
+      end_position:
+        line: 20
+        column: 24
+    exact_source_slice: final class Annotated {}
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea
+    semantic_key: m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=9:Constants|package=3:b05
+    kind: TYPE
+    name: Constants
+    qualified_name: b05.Constants
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 378
+      end_utf8_byte: 435
+      start_original_byte: 378
+      end_original_byte: 435
+      start_position:
+        line: 22
+        column: 0
+      end_position:
+        line: 24
+        column: 1
+    exact_source_slice: "final class Constants {\n  static final int NUMBER = 11;\n}"
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470
+    semantic_key: m2m-id-v1|kind=4:type|declarationKind=10:ANNOTATION|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=6:Nested|package=3:b05
+    kind: TYPE
+    name: Nested
+    qualified_name: b05.Nested
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 40
+      end_utf8_byte: 79
+      start_original_byte: 40
+      end_original_byte: 79
+      start_position:
+        line: 5
+        column: 0
+      end_position:
+        line: 7
+        column: 1
+    exact_source_slice: "@interface Nested {\n  String value();\n}"
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  - id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+    semantic_key: m2m-id-v1|kind=4:type|declarationKind=4:ENUM|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=4:Mode|package=3:b05
+    kind: TYPE
+    name: Mode
+    qualified_name: b05.Mode
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 14
+      end_utf8_byte: 38
+      start_original_byte: 14
+      end_original_byte: 38
+      start_position:
+        line: 3
+        column: 0
+      end_position:
+        line: 3
+        column: 24
+    exact_source_slice: enum Mode { FAST, SAFE }
+    origin: HANDWRITTEN
+    inclusion_state: INCLUDED
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-REL-001
+    extension_refs: []
+  java_types:
+  - entity_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    declaration_kind: ANNOTATION
+    nesting_kind: TOP_LEVEL
+    modifiers: []
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-REL-001
+  - entity_id: type:4f3734c43985d051216e1dcb74b9a23330eef0e542cb33c218da285ed6c2bcc8
+    declaration_kind: CLASS
+    nesting_kind: TOP_LEVEL
+    modifiers: []
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-REL-001
+  - entity_id: type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea
+    declaration_kind: CLASS
+    nesting_kind: TOP_LEVEL
+    modifiers: []
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-REL-001
+  - entity_id: type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470
+    declaration_kind: ANNOTATION
+    nesting_kind: TOP_LEVEL
+    modifiers: []
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-REL-001
+  - entity_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+    declaration_kind: ENUM
+    nesting_kind: TOP_LEVEL
+    modifiers: []
+    requirement_refs:
+    - JPR-ENT-001
+    - JPR-ID-001
+    - JPR-REL-001
+  executables:
+  - entity_id: exec:04b8b320d8958726d0e03d981239067f76d6064100e54b84780912f7caf584ba
+    owner_type_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    executable_kind: METHOD
+    declaration_signature: defaulted()
+    syntactic_signature: defaulted()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: HANDWRITTEN
+    implicit: false
+    declaration_span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 119
+      end_utf8_byte: 145
+      start_original_byte: 119
+      end_original_byte: 145
+      start_position:
+        line: 11
+        column: 2
+      end_position:
+        line: 11
+        column: 28
+    exact_source_slice: int defaulted() default 7;
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  - entity_id: exec:09d11e806cbb17443e0741367a7c873c4cc0c72916f40c3b6f67aa2903a4d66f
+    owner_type_id: type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470
+    executable_kind: METHOD
+    declaration_signature: value()
+    syntactic_signature: value()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: HANDWRITTEN
+    implicit: false
+    declaration_span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 62
+      end_utf8_byte: 77
+      start_original_byte: 62
+      end_original_byte: 77
+      start_position:
+        line: 6
+        column: 2
+      end_position:
+        line: 6
+        column: 17
+    exact_source_slice: String value();
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  - entity_id: exec:246c1e875deae57e9ea36914ec94399154294cb579ecb0b1c007b74ae63350f2
+    owner_type_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    executable_kind: METHOD
+    declaration_signature: nested()
+    syntactic_signature: nested()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: HANDWRITTEN
+    implicit: false
+    declaration_span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 202
+      end_utf8_byte: 218
+      start_original_byte: 202
+      end_original_byte: 218
+      start_position:
+        line: 15
+        column: 2
+      end_position:
+        line: 15
+        column: 18
+    exact_source_slice: Nested nested();
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  - entity_id: exec:3012b6546e2fa08a1b1d0ba468aa9efad2423662235c165c2bd7a69ebcd76b44
+    owner_type_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    executable_kind: METHOD
+    declaration_signature: number()
+    syntactic_signature: number()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: HANDWRITTEN
+    implicit: false
+    declaration_span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 103
+      end_utf8_byte: 116
+      start_original_byte: 103
+      end_original_byte: 116
+      start_position:
+        line: 10
+        column: 2
+      end_position:
+        line: 10
+        column: 15
+    exact_source_slice: int number();
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  - entity_id: exec:323d4b25af48e2a404f73513c9699ef246ed1cbd45d49e87ff4a6b528ecb5b4c
+    owner_type_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    executable_kind: METHOD
+    declaration_signature: names()
+    syntactic_signature: names()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: HANDWRITTEN
+    implicit: false
+    declaration_span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 148
+      end_utf8_byte: 165
+      start_original_byte: 148
+      end_original_byte: 165
+      start_position:
+        line: 12
+        column: 2
+      end_position:
+        line: 12
+        column: 19
+    exact_source_slice: String[] names();
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  - entity_id: exec:351f369942b7d072f91904b328ebf1aea22e0623922465c1cca76233da575f0b
+    owner_type_id: type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea
+    executable_kind: CONSTRUCTOR
+    declaration_signature: <init>()
+    syntactic_signature: <init>()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: LANGUAGE_IMPLICIT
+    implicit: true
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  - entity_id: exec:8b9d0ec0d50c0885fb7439291c5e4225cca04fdac7731285dfe1176fe39ba4ba
+    owner_type_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+    executable_kind: CONSTRUCTOR
+    declaration_signature: <init>()
+    syntactic_signature: <init>()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: LANGUAGE_IMPLICIT
+    implicit: true
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  - entity_id: exec:ccdb8675b079e4e27ede9d095cce8ed1fe090bcd77ec4ca2083cd0594cde9c80
+    owner_type_id: type:4f3734c43985d051216e1dcb74b9a23330eef0e542cb33c218da285ed6c2bcc8
+    executable_kind: CONSTRUCTOR
+    declaration_signature: <init>()
+    syntactic_signature: <init>()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: LANGUAGE_IMPLICIT
+    implicit: true
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  - entity_id: exec:e32ffa0f07179f4102a9fd5d3bc85d16a1b44ece482547c0cc0199fd2088151c
+    owner_type_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    executable_kind: METHOD
+    declaration_signature: type()
+    syntactic_signature: type()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: HANDWRITTEN
+    implicit: false
+    declaration_span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 183
+      end_utf8_byte: 199
+      start_original_byte: 183
+      end_original_byte: 199
+      start_position:
+        line: 14
+        column: 2
+      end_position:
+        line: 14
+        column: 18
+    exact_source_slice: Class<?> type();
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  - entity_id: exec:f5948681dce73aae3bca4d9fce06141d3362fcbac47ab376616b56d1a1d42b5a
+    owner_type_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    executable_kind: METHOD
+    declaration_signature: mode()
+    syntactic_signature: mode()
+    source_parameter_types: []
+    type_parameter_count: 0
+    varargs: false
+    origin: HANDWRITTEN
+    implicit: false
+    declaration_span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 168
+      end_utf8_byte: 180
+      start_original_byte: 168
+      end_original_byte: 180
+      start_position:
+        line: 13
+        column: 2
+      end_position:
+        line: 13
+        column: 14
+    exact_source_slice: Mode mode();
+    requirement_refs:
+    - JPR-ENT-002
+    - JPR-ID-001
+    - JPR-LEX-001
+  fields:
+  - entity_id: field:52989512d6578a0f0c3ecd223c42bd4aa639468ba9fc7b0ea814843e84a6e062
+    owner_type_id: type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea
+    source_order_ordinal: 0
+    declared_type_syntax: int
+    declared_type:
+      requested: false
+      attempted: false
+      status: NOT_APPLICABLE
+      candidates: []
+      descriptor: int
+      cause_code: PRIMITIVE_TYPE
+      diagnostic_ids: []
+    declaration_span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 404
+      end_utf8_byte: 433
+      start_original_byte: 404
+      end_original_byte: 433
+      start_position:
+        line: 23
+        column: 2
+      end_position:
+        line: 23
+        column: 31
+    exact_source_slice: static final int NUMBER = 11;
+    origin: HANDWRITTEN
+    requirement_refs:
+    - JPR-ENT-003
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-RES-001
+  - entity_id: field:adbb2717946a39a1eb08de8ade671edb9f72237967df5439c027bce0d29863f0
+    owner_type_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+    source_order_ordinal: 1
+    declared_type_syntax: Mode
+    declared_type:
+      requested: true
+      attempted: true
+      status: RESOLVED_LOCAL
+      target:
+        reference_kind: LOCAL
+        stable_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+        descriptor: b05.Mode
+      candidates: []
+      descriptor: b05.Mode
+      diagnostic_ids: []
+    declaration_span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 32
+      end_utf8_byte: 36
+      start_original_byte: 32
+      end_original_byte: 36
+      start_position:
+        line: 3
+        column: 18
+      end_position:
+        line: 3
+        column: 22
+    exact_source_slice: SAFE
+    origin: HANDWRITTEN
+    requirement_refs:
+    - JPR-ENT-003
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-RES-001
+  - entity_id: field:f7c86a84d6ef1c746ee8412fc1899a69dffa26d977e13f69437c20bcbc0737f9
+    owner_type_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+    source_order_ordinal: 0
+    declared_type_syntax: Mode
+    declared_type:
+      requested: true
+      attempted: true
+      status: RESOLVED_LOCAL
+      target:
+        reference_kind: LOCAL
+        stable_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+        descriptor: b05.Mode
+      candidates: []
+      descriptor: b05.Mode
+      diagnostic_ids: []
+    declaration_span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 26
+      end_utf8_byte: 30
+      start_original_byte: 26
+      end_original_byte: 30
+      start_position:
+        line: 3
+        column: 12
+      end_position:
+        line: 3
+        column: 16
+    exact_source_slice: FAST
+    origin: HANDWRITTEN
+    requirement_refs:
+    - JPR-ENT-003
+    - JPR-ID-001
+    - JPR-LEX-001
+    - JPR-RES-001
+  annotation_facts:
+  - id: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53
+    semantic_key: m2m-id-v1|kind=10:annotation|endUtf8=3:351|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|ordinal=1:0|startUtf8=3:222|target=247:m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=148:m2m-id-v1|kind=4:file|path=40:project/src/main/java/b05/Annotated.java|root=69:root:fc1943da6e7d90d640106fed52126e90b665f9204c250d8c8fc154310ce7991b|name=9:Annotated|package=3:b05
+    target_id: type:4f3734c43985d051216e1dcb74b9a23330eef0e542cb33c218da285ed6c2bcc8
+    file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    span:
+      file_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      start_utf8_byte: 222
+      end_utf8_byte: 351
+      start_original_byte: 222
+      end_original_byte: 351
+      start_position:
+        line: 18
+        column: 0
+      end_position:
+        line: 19
+        column: 56
+    exact_source_slice: "@Config(number = Constants.NUMBER, names = {\"a\", \"b\"}, mode = Mode.FAST,\n        type = String.class, nested = @Nested(\"\
+      inside\"))"
+    annotation_type:
+      requested: true
+      attempted: true
+      status: RESOLVED_LOCAL
+      target:
+        reference_kind: LOCAL
+        stable_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+        descriptor: b05.Config
+      candidates: []
+      descriptor: b05.Config
+      diagnostic_ids: []
+    member_values:
+    - member_name: defaulted
+      value_kind: LITERAL
+      normalized_value:
+        kind: LITERAL
+        literal_kind: INT
+        canonical_value: '7'
+      origin: DEFAULT
+      resolution:
+        requested: true
+        attempted: true
+        status: RESOLVED_LOCAL
+        target:
+          reference_kind: LOCAL
+          stable_id: exec:04b8b320d8958726d0e03d981239067f76d6064100e54b84780912f7caf584ba
+          descriptor: defaulted()
+        candidates: []
+        descriptor: b05.Config.defaulted
+        diagnostic_ids: []
+    - member_name: mode
+      value_kind: ENUM
+      raw_expression: Mode.FAST
+      normalized_value:
+        kind: ENUM_CONSTANT
+        enum_type:
+          reference_kind: LOCAL
+          stable_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+          descriptor: b05.Mode
+        constant_name: FAST
+      origin: EXPLICIT
+      resolution:
+        requested: true
+        attempted: true
+        status: RESOLVED_LOCAL
+        target:
+          reference_kind: LOCAL
+          stable_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+          descriptor: b05.Mode
+        candidates: []
+        descriptor: b05.Mode.FAST
+        diagnostic_ids: []
+    - member_name: names
+      value_kind: ARRAY
+      raw_expression: '{"a", "b"}'
+      normalized_value:
+        kind: ARRAY
+        elements:
+        - kind: LITERAL
+          literal_kind: STRING
+          canonical_value: a
+        - kind: LITERAL
+          literal_kind: STRING
+          canonical_value: b
+      origin: EXPLICIT
+      resolution:
+        requested: false
+        attempted: false
+        status: NOT_APPLICABLE
+        candidates: []
+        descriptor: java.lang.String[]
+        cause_code: AGGREGATE_VALUE
+        diagnostic_ids: []
+    - member_name: nested
+      value_kind: NESTED_ANNOTATION
+      raw_expression: '@Nested("inside")'
+      normalized_value:
+        kind: NESTED_ANNOTATION
+        annotation_type:
+          reference_kind: LOCAL
+          stable_id: type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470
+          descriptor: b05.Nested
+        member_values:
+        - member_name: value
+          value_kind: LITERAL
+          raw_expression: '"inside"'
+          normalized_value:
+            kind: LITERAL
+            literal_kind: STRING
+            canonical_value: inside
+          origin: EXPLICIT
+          resolution:
+            requested: true
+            attempted: true
+            status: RESOLVED_LOCAL
+            target:
+              reference_kind: LOCAL
+              stable_id: exec:09d11e806cbb17443e0741367a7c873c4cc0c72916f40c3b6f67aa2903a4d66f
+              descriptor: value()
+            candidates: []
+            descriptor: b05.Nested.value
+            diagnostic_ids: []
+      origin: EXPLICIT
+      resolution:
+        requested: true
+        attempted: true
+        status: RESOLVED_LOCAL
+        target:
+          reference_kind: LOCAL
+          stable_id: type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470
+          descriptor: b05.Nested
+        candidates: []
+        descriptor: b05.Nested
+        diagnostic_ids: []
+    - member_name: number
+      value_kind: CONSTANT
+      raw_expression: Constants.NUMBER
+      normalized_value:
+        kind: CONSTANT
+        constant_reference:
+          reference_kind: LOCAL
+          stable_id: field:52989512d6578a0f0c3ecd223c42bd4aa639468ba9fc7b0ea814843e84a6e062
+          descriptor: b05.Constants.NUMBER
+        value:
+          kind: LITERAL
+          literal_kind: INT
+          canonical_value: '11'
+      origin: EXPLICIT
+      resolution:
+        requested: true
+        attempted: true
+        status: RESOLVED_LOCAL
+        target:
+          reference_kind: LOCAL
+          stable_id: field:52989512d6578a0f0c3ecd223c42bd4aa639468ba9fc7b0ea814843e84a6e062
+          descriptor: b05.Constants.NUMBER
+        candidates: []
+        descriptor: b05.Constants.NUMBER
+        diagnostic_ids: []
+    - member_name: type
+      value_kind: CLASS_LITERAL
+      raw_expression: String.class
+      normalized_value:
+        kind: CLASS_LITERAL
+        type_reference:
+          reference_kind: EXTERNAL
+          descriptor: java.lang.String
+          origin: java.base
+          external_id: external:f0d8d6a83872c2e3ebb6000a4fa783881db81c94d9fad79449c1fe918d6b804b
+      origin: EXPLICIT
+      resolution:
+        requested: true
+        attempted: true
+        status: RESOLVED_EXTERNAL
+        target:
+          reference_kind: EXTERNAL
+          descriptor: java.lang.String
+          origin: java.base
+          external_id: external:f0d8d6a83872c2e3ebb6000a4fa783881db81c94d9fad79449c1fe918d6b804b
+        candidates: []
+        descriptor: java.lang.String
+        diagnostic_ids: []
+    requirement_refs:
+    - JPR-ANN-001
+    - JPR-LEX-001
+    - JPR-RES-001
+  lexical_facts: []
+  comment_facts: []
+  invocation_sites: []
+  relations:
+  - id: relation:05b62133cd23725c77017456dcd88fc1d4e484b59a5d5e1f92d5a0cafccb72a6
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029|target=69:exec:246c1e875deae57e9ea36914ec94399154294cb579ecb0b1c007b74ae63350f2
+    kind: DECLARES_EXECUTABLE
+    source_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:246c1e875deae57e9ea36914ec94399154294cb579ecb0b1c007b74ae63350f2
+      descriptor: nested()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:0da053183357930270fd5aa24adc1429e6f6b07cec371090a0ae5a9afade3c7e
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d|target=69:type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+    kind: DECLARES_TYPE
+    source_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+      descriptor: b05.Mode
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:0ebef5c7ff5eab0ae08d18ed4cd5fc413e03432e3ea21f55b47e6dfe27a6e155
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:4f3734c43985d051216e1dcb74b9a23330eef0e542cb33c218da285ed6c2bcc8|target=69:exec:ccdb8675b079e4e27ede9d095cce8ed1fe090bcd77ec4ca2083cd0594cde9c80
+    kind: DECLARES_EXECUTABLE
+    source_id: type:4f3734c43985d051216e1dcb74b9a23330eef0e542cb33c218da285ed6c2bcc8
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:ccdb8675b079e4e27ede9d095cce8ed1fe090bcd77ec4ca2083cd0594cde9c80
+      descriptor: <init>()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:10e41386b1b977a8ede492c20a5ab5c511b1e85f52153f93df335c4225771a3d
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d|target=69:type:4f3734c43985d051216e1dcb74b9a23330eef0e542cb33c218da285ed6c2bcc8
+    kind: DECLARES_TYPE
+    source_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:4f3734c43985d051216e1dcb74b9a23330eef0e542cb33c218da285ed6c2bcc8
+      descriptor: b05.Annotated
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:11d64c61149fc1620469311929a68c87bfeb6bc31b867896453e9a27d16682ed
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029|target=69:exec:e32ffa0f07179f4102a9fd5d3bc85d16a1b44ece482547c0cc0199fd2088151c
+    kind: DECLARES_EXECUTABLE
+    source_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:e32ffa0f07179f4102a9fd5d3bc85d16a1b44ece482547c0cc0199fd2088151c
+      descriptor: type()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:1a07224e3655de6bfb30d48d9a73d9465416d6f403474e9bc8b7f1ce3e06650b
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029|target=69:exec:3012b6546e2fa08a1b1d0ba468aa9efad2423662235c165c2bd7a69ebcd76b44
+    kind: DECLARES_EXECUTABLE
+    source_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:3012b6546e2fa08a1b1d0ba468aa9efad2423662235c165c2bd7a69ebcd76b44
+      descriptor: number()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:1bca7107c9d53fa6ae1abc54c21cd9d0843976fd55a2946e9dda42fd0be77d24
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029|target=69:exec:323d4b25af48e2a404f73513c9699ef246ed1cbd45d49e87ff4a6b528ecb5b4c
+    kind: DECLARES_EXECUTABLE
+    source_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:323d4b25af48e2a404f73513c9699ef246ed1cbd45d49e87ff4a6b528ecb5b4c
+      descriptor: names()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:4395414617d03fd1bbc45dc8d5356df04b193aabd513ec3d758d51f33b28042a
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470|target=69:exec:09d11e806cbb17443e0741367a7c873c4cc0c72916f40c3b6f67aa2903a4d66f
+    kind: DECLARES_EXECUTABLE
+    source_id: type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:09d11e806cbb17443e0741367a7c873c4cc0c72916f40c3b6f67aa2903a4d66f
+      descriptor: value()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:7b981ae456e0affc3fd18e28d851d12b7fbc3f4e67263862225fae425447200e
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d|target=69:type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    kind: DECLARES_TYPE
+    source_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+      descriptor: b05.Config
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:982d793df24120a0f620fa513bb2c5b9ee8b24c243df669a3e035fd4222ec854
+    semantic_key: m2m-id-v1|kind=8:relation|kind=14:DECLARES_FIELD|source=69:type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727|target=70:field:adbb2717946a39a1eb08de8ade671edb9f72237967df5439c027bce0d29863f0
+    kind: DECLARES_FIELD
+    source_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: field:adbb2717946a39a1eb08de8ade671edb9f72237967df5439c027bce0d29863f0
+      descriptor: SAFE
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:a0fc61e0bb81c8f21eae823fe74d78644f70dda010a97f245d48576de129bfc1
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d|target=69:type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470
+    kind: DECLARES_TYPE
+    source_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470
+      descriptor: b05.Nested
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:a14400b1f2c31f0cef74d1367659f91c43ac3d0a1f32f36cda1ea0b3de7952f1
+    semantic_key: m2m-id-v1|kind=8:relation|kind=14:DECLARES_FIELD|source=69:type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea|target=70:field:52989512d6578a0f0c3ecd223c42bd4aa639468ba9fc7b0ea814843e84a6e062
+    kind: DECLARES_FIELD
+    source_id: type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: field:52989512d6578a0f0c3ecd223c42bd4aa639468ba9fc7b0ea814843e84a6e062
+      descriptor: NUMBER
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:bfb8781f6807c36d13d68b9e89a9f2019e287962939d58d9df4a1507d302d6ba
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029|target=69:exec:04b8b320d8958726d0e03d981239067f76d6064100e54b84780912f7caf584ba
+    kind: DECLARES_EXECUTABLE
+    source_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:04b8b320d8958726d0e03d981239067f76d6064100e54b84780912f7caf584ba
+      descriptor: defaulted()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:c90ceb93081e304f0f9ae91394ce8d038588589bcc4c2f9b1b97a829a2666079
+    semantic_key: m2m-id-v1|kind=8:relation|kind=13:DECLARES_TYPE|source=69:file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d|target=69:type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea
+    kind: DECLARES_TYPE
+    source_id: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea
+      descriptor: b05.Constants
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:cbd14f0635553e97104ecdfc402a4479783bfffc498e4e9546ccc33f5bc88135
+    semantic_key: m2m-id-v1|kind=8:relation|kind=14:DECLARES_FIELD|source=69:type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727|target=70:field:f7c86a84d6ef1c746ee8412fc1899a69dffa26d977e13f69437c20bcbc0737f9
+    kind: DECLARES_FIELD
+    source_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: field:f7c86a84d6ef1c746ee8412fc1899a69dffa26d977e13f69437c20bcbc0737f9
+      descriptor: FAST
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:d88c03eef50cc03088a3e81ecf4b694e05a83c63c8203fa4fe2a86dc2340f632
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727|target=69:exec:8b9d0ec0d50c0885fb7439291c5e4225cca04fdac7731285dfe1176fe39ba4ba
+    kind: DECLARES_EXECUTABLE
+    source_id: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:8b9d0ec0d50c0885fb7439291c5e4225cca04fdac7731285dfe1176fe39ba4ba
+      descriptor: <init>()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:e2d7c853cf2709a7323d75bd21c954dc739c98ee0377666399dddb9036e35a95
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029|target=69:exec:f5948681dce73aae3bca4d9fce06141d3362fcbac47ab376616b56d1a1d42b5a
+    kind: DECLARES_EXECUTABLE
+    source_id: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:f5948681dce73aae3bca4d9fce06141d3362fcbac47ab376616b56d1a1d42b5a
+      descriptor: mode()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  - id: relation:e6cab6adc9199b39f516392b1d7351d17dc671a3b0d9df073c627e95055cafa8
+    semantic_key: m2m-id-v1|kind=8:relation|kind=19:DECLARES_EXECUTABLE|source=69:type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea|target=69:exec:351f369942b7d072f91904b328ebf1aea22e0623922465c1cca76233da575f0b
+    kind: DECLARES_EXECUTABLE
+    source_id: type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea
+    target_reference:
+      reference_kind: LOCAL
+      stable_id: exec:351f369942b7d072f91904b328ebf1aea22e0623922465c1cca76233da575f0b
+      descriptor: <init>()
+    evidence_channel: JAVA_LEXICAL_DECLARATION
+    requirement_refs:
+    - JPR-REL-001
+  diagnostics: []
+  coverage:
+    contract_version: 2.0.0
+    observed_candidates: 59
+    terminal_candidates: 59
+    terminal_buckets:
+      ANNOTATION/annotation.value/EMITTED: 10
+      ENTITY/entity.declaration/EMITTED: 18
+      FILE/file.parse/EMITTED: 1
+      RELATION/relation.declaration/EMITTED: 18
+      RESOLUTION/resolution.candidate/EMITTED: 11
+      SCOPE/scope.file/EMITTED: 1
+    unobservable_denominators: 0
+    conserved: true
+    events:
+    - candidate:
+        dimension: ANNOTATION
+        kind: annotation.value
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=defaulted
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ANNOTATION
+        kind: annotation.value
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=mode
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ANNOTATION
+        kind: annotation.value
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=names
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ANNOTATION
+        kind: annotation.value
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=names|element=0
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ANNOTATION
+        kind: annotation.value
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=names|element=1
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ANNOTATION
+        kind: annotation.value
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=nested
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ANNOTATION
+        kind: annotation.value
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=nested|member=value
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ANNOTATION
+        kind: annotation.value
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=number
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ANNOTATION
+        kind: annotation.value
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=number|constant
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ANNOTATION
+        kind: annotation.value
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=type
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:04b8b320d8958726d0e03d981239067f76d6064100e54b84780912f7caf584ba
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:09d11e806cbb17443e0741367a7c873c4cc0c72916f40c3b6f67aa2903a4d66f
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:246c1e875deae57e9ea36914ec94399154294cb579ecb0b1c007b74ae63350f2
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:3012b6546e2fa08a1b1d0ba468aa9efad2423662235c165c2bd7a69ebcd76b44
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:323d4b25af48e2a404f73513c9699ef246ed1cbd45d49e87ff4a6b528ecb5b4c
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:351f369942b7d072f91904b328ebf1aea22e0623922465c1cca76233da575f0b
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:8b9d0ec0d50c0885fb7439291c5e4225cca04fdac7731285dfe1176fe39ba4ba
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:ccdb8675b079e4e27ede9d095cce8ed1fe090bcd77ec4ca2083cd0594cde9c80
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:e32ffa0f07179f4102a9fd5d3bc85d16a1b44ece482547c0cc0199fd2088151c
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: exec:f5948681dce73aae3bca4d9fce06141d3362fcbac47ab376616b56d1a1d42b5a
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: field:52989512d6578a0f0c3ecd223c42bd4aa639468ba9fc7b0ea814843e84a6e062
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: field:adbb2717946a39a1eb08de8ade671edb9f72237967df5439c027bce0d29863f0
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: field:f7c86a84d6ef1c746ee8412fc1899a69dffa26d977e13f69437c20bcbc0737f9
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:4f3734c43985d051216e1dcb74b9a23330eef0e542cb33c218da285ed6c2bcc8
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:51fcef7997b8f7dfa6e7cf96679d5315c272f440cb28f8c537d61bf16684abea
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: ENTITY
+        kind: entity.declaration
+        source_key: type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: FILE
+        kind: file.parse
+        source_key: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:05b62133cd23725c77017456dcd88fc1d4e484b59a5d5e1f92d5a0cafccb72a6
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:0da053183357930270fd5aa24adc1429e6f6b07cec371090a0ae5a9afade3c7e
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:0ebef5c7ff5eab0ae08d18ed4cd5fc413e03432e3ea21f55b47e6dfe27a6e155
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:10e41386b1b977a8ede492c20a5ab5c511b1e85f52153f93df335c4225771a3d
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:11d64c61149fc1620469311929a68c87bfeb6bc31b867896453e9a27d16682ed
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:1a07224e3655de6bfb30d48d9a73d9465416d6f403474e9bc8b7f1ce3e06650b
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:1bca7107c9d53fa6ae1abc54c21cd9d0843976fd55a2946e9dda42fd0be77d24
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:4395414617d03fd1bbc45dc8d5356df04b193aabd513ec3d758d51f33b28042a
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:7b981ae456e0affc3fd18e28d851d12b7fbc3f4e67263862225fae425447200e
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:982d793df24120a0f620fa513bb2c5b9ee8b24c243df669a3e035fd4222ec854
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:a0fc61e0bb81c8f21eae823fe74d78644f70dda010a97f245d48576de129bfc1
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:a14400b1f2c31f0cef74d1367659f91c43ac3d0a1f32f36cda1ea0b3de7952f1
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:bfb8781f6807c36d13d68b9e89a9f2019e287962939d58d9df4a1507d302d6ba
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:c90ceb93081e304f0f9ae91394ce8d038588589bcc4c2f9b1b97a829a2666079
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:cbd14f0635553e97104ecdfc402a4479783bfffc498e4e9546ccc33f5bc88135
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:d88c03eef50cc03088a3e81ecf4b694e05a83c63c8203fa4fe2a86dc2340f632
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:e2d7c853cf2709a7323d75bd21c954dc739c98ee0377666399dddb9036e35a95
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RELATION
+        kind: relation.declaration
+        source_key: relation:e6cab6adc9199b39f516392b1d7351d17dc671a3b0d9df073c627e95055cafa8
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#annotationType
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=defaulted
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=mode
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=names
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=nested
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=nested|member=value
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=number
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: annotation:a11665a2c15b059597fdc3b0d163f2162b3b96655ad17de8b38000a82cfb2c53#value:|member=type
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: field:52989512d6578a0f0c3ecd223c42bd4aa639468ba9fc7b0ea814843e84a6e062#declaredType
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: field:adbb2717946a39a1eb08de8ade671edb9f72237967df5439c027bce0d29863f0#declaredType
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: RESOLUTION
+        kind: resolution.candidate
+        source_key: field:f7c86a84d6ef1c746ee8412fc1899a69dffa26d977e13f69437c20bcbc0737f9#declaredType
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    - candidate:
+        dimension: SCOPE
+        kind: scope.file
+        source_key: file:bcbe45e77cde086e5d5d01f662edbc6bb9207076fba8f799d4743a00d43df67d
+      terminal_state: EMITTED
+      diagnostic_ids: []
+    denominator_definitions:
+      annotation.value: every canonical annotation value structural position
+      entity.declaration: every activated declaration candidate including explicit implicit-member policy outcomes
+      file.parse: every included source file whose parse is attempted
+      relation.declaration: one containment relation per emitted declaration
+      resolution.candidate: every activated declared-type or declared-target resolution position
+      scope.file: every controlled source file represented in variant scope evidence
+    conservation_checks:
+      annotation.value: true
+      entity.declaration: true
+      file.parse: true
+      relation.declaration: true
+      resolution.candidate: true
+      scope.file: true
+    silent_loss_count: 0
+    invariant_status: SATISFIED
+    requirement_refs:
+    - JPR-COV-001
+    - JPR-DIAG-001
+    - JPR-VAL-001
+  extensions: []

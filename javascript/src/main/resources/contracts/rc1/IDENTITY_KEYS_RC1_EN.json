@@ -1,0 +1,304 @@
+{
+  "status": "PROPOSED_DESIGN_RC1_NOT_EXECUTED",
+  "scheme": "javascript-id-v1-rc1",
+  "key_algorithm": "SemanticKey/IdentityService behavior from A:S030 and JRBC:S003, with explicit native scheme and kinds",
+  "ordering": "UTF16_LEXICOGRAPHIC_BY_INGREDIENT_NAME; the listed ingredient sequence documents fields, not an override of this ordering",
+  "string_domain": "Scalar-valid Unicode; fixed ASCII ingredient names; canonical decimal nonnegative offsets/ordinals; no object.toString or malformed-surrogate replacement",
+  "canonical_embedded_json": "Use retained CanonicalJsonWriter byte/text contract, never arbitrary default JSON rendering",
+  "record_rules": [
+    {
+      "record_kind": "repository_snapshot",
+      "prefix": "snapshot",
+      "ingredients_in_protocol_order": [
+        "repository_key",
+        "revision",
+        "content_manifest_hash",
+        "submodule_state_hash"
+      ],
+      "selection_rule": "Actual source-state inventory; never an observation ZIP/rendered text substituted for content custody."
+    },
+    {
+      "record_kind": "build_unit",
+      "prefix": "unit",
+      "ingredients_in_protocol_order": [
+        "snapshot",
+        "path",
+        "unit_kind"
+      ],
+      "selection_rule": "path is normalized repository-relative module_path; package name is not identity."
+    },
+    {
+      "record_kind": "source_root",
+      "prefix": "root",
+      "ingredients_in_protocol_order": [
+        "unit",
+        "path"
+      ],
+      "selection_rule": "Path/owning real unit from explicit inventory."
+    },
+    {
+      "record_kind": "source_file",
+      "prefix": "file",
+      "ingredients_in_protocol_order": [
+        "snapshot",
+        "path"
+      ],
+      "selection_rule": "Exactly one physical file per snapshot/path; acquired content hash is validated against its source-state inventory, not another context identity."
+    },
+    {
+      "record_kind": "syntax_profile",
+      "prefix": "syntax-profile",
+      "ingredients_in_protocol_order": [
+        "configuration_sha256"
+      ],
+      "selection_rule": "Hash complete scalar canonical syntax configuration with defining id, semantic_key, requirement_refs and diagnostic/evidence links omitted. Exact frontend binding is an input."
+    },
+    {
+      "record_kind": "resolver_profile",
+      "prefix": "resolver-profile",
+      "ingredients_in_protocol_order": [
+        "configuration_sha256"
+      ],
+      "selection_rule": "Same projection rule; include ordered aliases/conditions/lookup rules and dependency-inventory identity. Alias evidence links omitted from hash; literal rules remain."
+    },
+    {
+      "record_kind": "context",
+      "prefix": "context",
+      "ingredients_in_protocol_order": [
+        "unit",
+        "realm",
+        "purpose",
+        "configuration_base",
+        "resolution_base",
+        "syntax_profile",
+        "resolver_profile"
+      ],
+      "selection_rule": "Native per-package/context identity, independent of analysis output or absolute cwd."
+    },
+    {
+      "record_kind": "region",
+      "prefix": "region",
+      "ingredients_in_protocol_order": [
+        "file",
+        "container_kind",
+        "language",
+        "region_role",
+        "region_form",
+        "source_anchor",
+        "extractor_binding"
+      ],
+      "selection_rule": "source_anchor is canonical JSON of ordered original [start,end] ranges. Plain regions use one range. Extractor binding is an exact future artifact/config identity."
+    },
+    {
+      "record_kind": "membership",
+      "prefix": "membership",
+      "ingredients_in_protocol_order": [
+        "file",
+        "root",
+        "context",
+        "role",
+        "regions"
+      ],
+      "selection_rule": "regions is canonical JSON array of region IDs sorted by original source anchors."
+    },
+    {
+      "record_kind": "scope_decision",
+      "prefix": "scope-decision",
+      "ingredients_in_protocol_order": [
+        "subject",
+        "subject_kind",
+        "context_or_none",
+        "region_or_none",
+        "decision_role"
+      ],
+      "selection_rule": "Use literal <none> only for an inapplicable contextual identity ingredient, never as an ID, byte hash or target. Reasons/status are finalized fact contents, not identity."
+    },
+    {
+      "record_kind": "source_map",
+      "prefix": "source-map",
+      "ingredients_in_protocol_order": [
+        "file",
+        "context",
+        "extractor_binding",
+        "virtual_text_sha256",
+        "segments_sha256"
+      ],
+      "selection_rule": "Segments hash covers exact ordered virtual ranges, SOURCE original spans or SYNTHETIC reasons; no program/entity ID enters this hash."
+    },
+    {
+      "record_kind": "parse_unit",
+      "prefix": "parse-unit",
+      "ingredients_in_protocol_order": [
+        "file",
+        "context",
+        "syntax_profile",
+        "regions",
+        "source_map_or_none"
+      ],
+      "selection_rule": "regions is ordered by original anchors; ordinary complete file can have no source map."
+    },
+    {
+      "record_kind": "PROGRAM entity",
+      "prefix": "program",
+      "ingredients_in_protocol_order": [
+        "parse_unit"
+      ],
+      "selection_rule": "One native program entity for a parse unit. No owner input or invented CommonJS wrapper."
+    },
+    {
+      "record_kind": "Authored entities",
+      "prefix": "by-native-kind",
+      "ingredients_in_protocol_order": [
+        "file",
+        "context",
+        "region",
+        "native_kind",
+        "owner",
+        "start_original_byte",
+        "end_original_byte",
+        "role_ordinal"
+      ],
+      "selection_rule": "SCOPE->scope, CLASS->type, EXECUTABLE->exec, FIELD->field, PARAMETER->parameter, INITIALIZER->initializer, OBJECT->object. PROGRAM/BINDING/implicit forms use their own rules. Owner is previously defined source-containment owner; role ordinal distinguishes roles with identical source spans."
+    },
+    {
+      "record_kind": "Binding entity",
+      "prefix": "binding",
+      "ingredients_in_protocol_order": [
+        "scope",
+        "identifier",
+        "binding_namespace"
+      ],
+      "selection_rule": "Namespace is LEXICAL, PRIVATE or LANGUAGE_IMPLICIT as applicable. Redeclaration coalescing requires a native rule; same spelling alone never merges source declarations. All original declaration occurrences survive."
+    },
+    {
+      "record_kind": "Language-implicit entity",
+      "prefix": "by-native-kind",
+      "ingredients_in_protocol_order": [
+        "anchor",
+        "context",
+        "implicit_rule"
+      ],
+      "selection_rule": "Anchor is a real existing program/entity. No fabricated authored span. Native kind fixes prefix; include no runtime value."
+    },
+    {
+      "record_kind": "Authored semantic occurrences",
+      "prefix": "by-family",
+      "ingredients_in_protocol_order": [
+        "file",
+        "context",
+        "region",
+        "family",
+        "source_owner",
+        "start_original_byte",
+        "end_original_byte",
+        "role_ordinal"
+      ],
+      "selection_rule": "Prefixes declaration, pattern, reference, property, array-element, module-occurrence, literal, invocation, lexical, comment, sequence, relation. Primary source-only identity does not include a chosen resolution target. A relation derived from another occurrence uses that source occurrence as source_owner plus its own family/ordinal."
+    },
+    {
+      "record_kind": "Capture",
+      "prefix": "capture",
+      "ingredients_in_protocol_order": [
+        "capturing_executable",
+        "binding",
+        "capture_kind"
+      ],
+      "selection_rule": "A confirmed lexical-binding edge, not an unresolved target. Its edge identity may change if binding evidence changes; declaration identity does not."
+    },
+    {
+      "record_kind": "External symbol",
+      "prefix": "external",
+      "ingredients_in_protocol_order": [
+        "context",
+        "origin",
+        "symbol_kind",
+        "descriptor"
+      ],
+      "selection_rule": "Descriptor is part of a nonlocal inventory key only, with explicit origin; no claim of runtime object identity."
+    },
+    {
+      "record_kind": "Excluded symbol",
+      "prefix": "excluded-symbol",
+      "ingredients_in_protocol_order": [
+        "file",
+        "context",
+        "symbol_kind",
+        "source_anchor",
+        "descriptor"
+      ],
+      "selection_rule": "Real excluded inventory/source evidence is mandatory. Never invent a stub solely to make a dangling target validate."
+    },
+    {
+      "record_kind": "Evidence",
+      "prefix": "evidence",
+      "ingredients_in_protocol_order": [
+        "evidence_kind",
+        "input_anchor",
+        "rule_or_none",
+        "occurrence_ordinal"
+      ],
+      "selection_rule": "input_anchor is canonical JSON of sorted input IDs and original source location when present. Exclude descriptions, output diagnostics and targets to avoid circularity. Same anchor/rule with distinct evidence observations gets a source-defined ordinal."
+    },
+    {
+      "record_kind": "Candidate",
+      "prefix": "candidate",
+      "ingredients_in_protocol_order": [
+        "dimension",
+        "family",
+        "source_key"
+      ],
+      "selection_rule": "source_key is a framed, source-derived key using actual file/context/region/owner/span/role when applicable. It excludes output_fact_ids/terminal events. Candidate SHA-256 is SHA256(UTF8(semantic_key)). Inventory candidates may use an existing unit/file ID without fabricated regions. dimension is derived from FAMILY_REGISTRY_RC1_EN.json; PROCESS_OBLIGATION keys describe declared input/profile obligations, not source occurrences."
+    },
+    {
+      "record_kind": "Diagnostic",
+      "prefix": "diagnostic",
+      "ingredients_in_protocol_order": [
+        "code",
+        "category",
+        "stage",
+        "context_or_none",
+        "region_or_none",
+        "source_anchor",
+        "parameters",
+        "related_facts"
+      ],
+      "selection_rule": "parameters is canonical JSON of the string map; related_facts is sorted unique canonical JSON IDs. No callback/run-local tokens. Descriptor/evidence updates that change a cause create a new diagnostic with coherent references."
+    },
+    {
+      "record_kind": "Dependency edge",
+      "prefix": "dependency",
+      "ingredients_in_protocol_order": [
+        "unit",
+        "context",
+        "specifier",
+        "declaration_anchor"
+      ],
+      "selection_rule": "Declaration anchor is original source/config input identity, not resolved destination."
+    },
+    {
+      "record_kind": "Extension",
+      "prefix": "extension",
+      "ingredients_in_protocol_order": [
+        "analysis",
+        "payload_kind",
+        "subject_ids"
+      ],
+      "selection_rule": "Catalog subject IDs are sorted units; per-file is exactly that file ID. Payload contents do not feed back into analysis identity."
+    },
+    {
+      "record_kind": "Analysis",
+      "prefix": "analysis",
+      "ingredients_in_protocol_order": [
+        "schema_version",
+        "identity_version",
+        "profile_id",
+        "scientific_config_hash",
+        "implementation_config_hash",
+        "scope_manifest_hash",
+        "environment_hash"
+      ],
+      "selection_rule": "All hashes are derived from persisted/reconstructible inputs before analysis ID; no output file digest, elapsed time or publication receipt enters this key."
+    }
+  ],
+  "same_fact_fingerprint_policy": "Obtain IDs before enrichment using idFor. Register/conflict-check only finalized canonical facts; do not submit competing mutable enrichment stages as separate facts."
+}

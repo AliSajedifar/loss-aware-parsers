@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.org/schema/parser/1.0/bundle.schema.json",
+  "title": "Mono2Micro Java Parser Bundle 1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["analysis", "source_files", "entities", "invocation_sites", "relations", "diagnostics", "coverage", "extensions"],
+  "properties": {
+    "analysis": {"$ref": "#/$defs/analysis"},
+    "source_files": {"type": "array", "items": {"$ref": "#/$defs/source_file"}},
+    "entities": {"type": "array", "items": {"$ref": "#/$defs/entity"}},
+    "invocation_sites": {"type": "array", "items": {"$ref": "#/$defs/site"}},
+    "relations": {"type": "array", "items": {"$ref": "#/$defs/relation"}},
+    "diagnostics": {"type": "array", "items": {"$ref": "#/$defs/diagnostic"}},
+    "coverage": {"$ref": "#/$defs/coverage"},
+    "extensions": {"type": "array", "items": {"$ref": "#/$defs/extension"}}
+  },
+  "$defs": {
+    "non_empty": {"type": "string", "minLength": 1},
+    "id": {"type": "string", "pattern": "^[a-z-]+:[0-9a-f]{64}$"},
+    "span": {
+      "type": "object", "additionalProperties": false,
+      "required": ["file_id", "start_utf8_byte", "end_utf8_byte", "start_original_byte", "end_original_byte", "start_position", "end_position"],
+      "properties": {
+        "file_id": {"$ref": "#/$defs/non_empty"},
+        "start_utf8_byte": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "end_utf8_byte": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "start_original_byte": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "end_original_byte": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "start_position": {"$ref": "#/$defs/position"},
+        "end_position": {"$ref": "#/$defs/position"}
+      }
+    },
+    "position": {
+      "type": "object", "additionalProperties": false, "required": ["line", "column"],
+      "properties": {"line": {"type": "integer", "minimum": 1}, "column": {"type": "integer", "minimum": 0}}
+    },
+    "analysis": {
+      "type": "object", "additionalProperties": false,
+      "required": ["analysis_id", "schema_version", "identity_version", "requested_mode", "achieved_mode", "active_requirements"],
+      "properties": {
+        "analysis_id": {"type": "string", "pattern": "^analysis:[0-9a-f]{64}$"},
+        "schema_version": {"const": "1.0"}, "identity_version": {"const": "m2m-id-v1"},
+        "requested_mode": {"enum": ["FULL", "DEGRADED"]}, "achieved_mode": {"enum": ["FULL", "DEGRADED"]},
+        "active_requirements": {"type": "array", "items": {"type": "string", "pattern": "^JPR-[A-Z]+-[0-9]{3}$"}, "uniqueItems": true}
+      }
+    },
+    "source_file": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "path", "original_hash", "encoding", "canonical_utf8_length", "parse_status"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "path": {"$ref": "#/$defs/non_empty"},
+        "original_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "encoding": {"$ref": "#/$defs/non_empty"},
+        "canonical_utf8_length": {"type": "integer", "minimum": 0},
+        "parse_status": {"enum": ["PARSED_FULL", "PARSED_PARTIAL", "PARSED_FAILED", "NOT_ATTEMPTED"]}
+      }
+    },
+    "entity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "kind", "name", "file_id", "source_parameter_types", "span", "provenance"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"}, "kind": {"$ref": "#/$defs/non_empty"},
+        "name": {"$ref": "#/$defs/non_empty"}, "owner_id": {"$ref": "#/$defs/id"}, "file_id": {"$ref": "#/$defs/id"},
+        "source_parameter_types": {"type": "array", "items": {"type": "string"}}, "span": {"$ref": "#/$defs/span"},
+        "provenance": {"$ref": "#/$defs/non_empty"}
+      }
+    },
+    "site": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "caller_id", "file_id", "kind", "lexical_descriptor", "span"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"}, "caller_id": {"$ref": "#/$defs/id"},
+        "file_id": {"$ref": "#/$defs/id"}, "kind": {"$ref": "#/$defs/non_empty"}, "lexical_descriptor": {"$ref": "#/$defs/non_empty"},
+        "span": {"$ref": "#/$defs/span"}
+      }
+    },
+    "relation": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "kind", "source_id", "site_id", "declared_target"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"}, "kind": {"$ref": "#/$defs/non_empty"},
+        "source_id": {"$ref": "#/$defs/id"}, "site_id": {"$ref": "#/$defs/id"}, "declared_target": {"$ref": "#/$defs/resolution"}
+      }
+    },
+    "reference": {
+      "oneOf": [
+        {"type": "object", "additionalProperties": false, "required": ["reference_kind", "stable_id"], "properties": {"reference_kind": {"const": "LOCAL"}, "stable_id": {"$ref": "#/$defs/id"}, "descriptor": {"type": "string"}}},
+        {"type": "object", "additionalProperties": false, "required": ["reference_kind", "stable_id"], "properties": {"reference_kind": {"const": "PROJECT_EXCLUDED"}, "stable_id": {"$ref": "#/$defs/id"}, "descriptor": {"type": "string"}}},
+        {"type": "object", "additionalProperties": false, "required": ["reference_kind", "external_id", "descriptor"], "properties": {"reference_kind": {"const": "EXTERNAL"}, "external_id": {"$ref": "#/$defs/id"}, "descriptor": {"$ref": "#/$defs/non_empty"}, "origin": {"type": "string"}}},
+        {"type": "object", "additionalProperties": false, "required": ["reference_kind", "descriptor", "expected_kind"], "properties": {"reference_kind": {"const": "UNRESOLVED"}, "descriptor": {"$ref": "#/$defs/non_empty"}, "expected_kind": {"$ref": "#/$defs/non_empty"}}},
+        {"type": "object", "additionalProperties": false, "required": ["reference_kind", "values", "descriptor"], "properties": {"reference_kind": {"const": "CANDIDATES"}, "values": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/reference"}}, "descriptor": {"$ref": "#/$defs/non_empty"}}}
+      ]
+    },
+    "resolution": {
+      "type": "object", "additionalProperties": false,
+      "required": ["requested", "attempted", "status", "candidates", "diagnostic_ids"],
+      "properties": {
+        "requested": {"type": "boolean"}, "attempted": {"type": "boolean"},
+        "status": {"enum": ["RESOLVED_LOCAL", "RESOLVED_PROJECT_EXCLUDED", "RESOLVED_EXTERNAL", "RECOVERED_PARTIAL", "AMBIGUOUS", "UNRESOLVED", "NOT_ATTEMPTED", "NOT_APPLICABLE", "EXCLUDED", "FAILED"]},
+        "target": {"$ref": "#/$defs/reference"}, "candidates": {"type": "array", "items": {"$ref": "#/$defs/reference"}},
+        "descriptor": {"type": "string"}, "cause_code": {"type": "string", "minLength": 1},
+        "diagnostic_ids": {"type": "array", "items": {"type": "string", "pattern": "^diagnostic:[0-9a-f]{64}$"}}
+      },
+      "allOf": [
+        {"if": {"properties": {"status": {"enum": ["RESOLVED_LOCAL", "RESOLVED_PROJECT_EXCLUDED", "RESOLVED_EXTERNAL"]}}}, "then": {"required": ["target"], "properties": {"requested": {"const": true}, "attempted": {"const": true}, "candidates": {"maxItems": 0}}}},
+        {"if": {"properties": {"status": {"const": "UNRESOLVED"}}}, "then": {"required": ["descriptor", "cause_code"], "not": {"required": ["target"]}, "properties": {"requested": {"const": true}, "attempted": {"const": true}, "candidates": {"maxItems": 0}}}},
+        {"if": {"properties": {"status": {"const": "NOT_ATTEMPTED"}}}, "then": {"required": ["cause_code"], "not": {"required": ["target"]}, "properties": {"attempted": {"const": false}, "candidates": {"maxItems": 0}}}},
+        {"if": {"properties": {"status": {"const": "FAILED"}}}, "then": {"required": ["cause_code"], "not": {"required": ["target"]}, "properties": {"diagnostic_ids": {"minItems": 1}, "candidates": {"maxItems": 0}}}}
+      ]
+    },
+    "diagnostic": {
+      "type": "object", "additionalProperties": false,
+      "required": ["diagnostic_id", "code", "severity", "stage", "parameters", "related_fact_ids", "disposition"],
+      "properties": {
+        "diagnostic_id": {"type": "string", "pattern": "^diagnostic:[0-9a-f]{64}$"},
+        "code": {"type": "string", "pattern": "^M2M-[A-Z0-9-]+$"},
+        "severity": {"enum": ["INFO", "WARNING", "ERROR", "FATAL"]},
+        "stage": {"enum": ["REQUEST", "SCOPE", "DISCOVERY", "BUILD_MODEL", "SOURCE_ACQUISITION", "PARSE", "RESOLUTION", "EXTRACTION", "IDENTITY", "REPRESENTATION", "VALIDATION", "SERIALIZATION", "ADAPTER"]},
+        "location": {"$ref": "#/$defs/span"}, "parameters": {"type": "object", "additionalProperties": {"type": "string"}},
+        "related_fact_ids": {"type": "array", "items": {"type": "string"}},
+        "disposition": {"enum": ["CONTINUED", "FACT_DROPPED", "FILE_PARTIAL", "MODE_DOWNGRADED", "BUNDLE_REJECTED", "RUN_ABORTED"]}
+      }
+    },
+    "coverage": {
+      "type": "object", "additionalProperties": false,
+      "required": ["contract_version", "observed_candidates", "terminal_candidates", "terminal_buckets", "unobservable_denominators", "conserved"],
+      "properties": {
+        "contract_version": {"$ref": "#/$defs/non_empty"}, "observed_candidates": {"type": "integer", "minimum": 0},
+        "terminal_candidates": {"type": "integer", "minimum": 0}, "terminal_buckets": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+        "unobservable_denominators": {"type": "integer", "minimum": 0}, "conserved": {"const": true}
+      }
+    },
+    "extension": {
+      "type": "object", "additionalProperties": false,
+      "required": ["namespace", "version", "profile_id", "required_semantics", "subjects", "payload"],
+      "properties": {
+        "namespace": {"type": "string", "pattern": "^[a-zA-Z0-9]+(\\.[a-zA-Z0-9_-]+)+$"}, "version": {"$ref": "#/$defs/non_empty"},
+        "profile_id": {"$ref": "#/$defs/non_empty"}, "required_semantics": {"type": "boolean"},
+        "subjects": {"type": "array", "items": {"$ref": "#/$defs/id"}}, "payload": {"type": "object"}
+      }
+    }
+  }
+}

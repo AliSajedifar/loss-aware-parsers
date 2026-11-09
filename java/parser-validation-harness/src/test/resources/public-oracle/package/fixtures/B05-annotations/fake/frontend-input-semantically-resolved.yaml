@@ -1,0 +1,106 @@
+input_version: "2.0"
+package_name: b05
+source: project/src/main/java/b05/Annotated.java
+encoding: UTF-8
+source_end_utf8: 436
+parse_status: PARSED_FULL
+native_candidate_counts: { declaration: 17, invocation: 0, annotation: 1, comment: 0 }
+declarations:
+  - { token: 1, kind: ENUM, name: Mode, owner: absent, nesting: TOP_LEVEL, start_utf8: 14, end_utf8: 38 }
+  - { token: 2, kind: ANNOTATION, name: Nested, owner: absent, nesting: TOP_LEVEL, start_utf8: 40, end_utf8: 79 }
+  - { token: 3, kind: METHOD, name: value, owner: 2, nesting: NOT_APPLICABLE, start_utf8: 62, end_utf8: 77 }
+  - { token: 4, kind: ANNOTATION, name: Config, owner: absent, nesting: TOP_LEVEL, start_utf8: 81, end_utf8: 220 }
+  - { token: 5, kind: METHOD, name: number, owner: 4, nesting: NOT_APPLICABLE, start_utf8: 103, end_utf8: 116 }
+  - { token: 6, kind: METHOD, name: defaulted, owner: 4, nesting: NOT_APPLICABLE, start_utf8: 119, end_utf8: 145 }
+  - { token: 7, kind: METHOD, name: names, owner: 4, nesting: NOT_APPLICABLE, start_utf8: 148, end_utf8: 165 }
+  - { token: 8, kind: METHOD, name: mode, owner: 4, nesting: NOT_APPLICABLE, start_utf8: 168, end_utf8: 180 }
+  - { token: 9, kind: METHOD, name: type, owner: 4, nesting: NOT_APPLICABLE, start_utf8: 183, end_utf8: 199 }
+  - { token: 10, kind: METHOD, name: nested, owner: 4, nesting: NOT_APPLICABLE, start_utf8: 202, end_utf8: 218 }
+  - { token: 11, kind: CLASS, name: Annotated, owner: absent, nesting: TOP_LEVEL, start_utf8: 352, end_utf8: 376 }
+  - { token: 12, kind: CLASS, name: Constants, owner: absent, nesting: TOP_LEVEL, start_utf8: 378, end_utf8: 435 }
+  - { token: 13, kind: FIELD, name: FAST, owner: 1, nesting: NOT_APPLICABLE, source_order_ordinal: 0, declared_type_syntax: Mode, start_utf8: 26, end_utf8: 30 }
+  - { token: 14, kind: FIELD, name: NUMBER, owner: 12, nesting: NOT_APPLICABLE, source_order_ordinal: 0, declared_type_syntax: int, start_utf8: 404, end_utf8: 433 }
+  - { token: 15, kind: CONSTRUCTOR, name: Annotated, owner: 11, nesting: NOT_APPLICABLE, implicit: true, provenance: LANGUAGE_IMPLICIT }
+  - { token: 16, kind: CONSTRUCTOR, name: Constants, owner: 12, nesting: NOT_APPLICABLE, implicit: true, provenance: LANGUAGE_IMPLICIT }
+  - { token: 17, kind: FIELD, name: SAFE, owner: 1, nesting: NOT_APPLICABLE, source_order_ordinal: 1, declared_type_syntax: Mode, start_utf8: 32, end_utf8: 36 }
+invocations: []
+annotations:
+  - token: 100
+    target: 11
+    start_utf8: 222
+    end_utf8: 351
+    member_values:
+      - member_name: number
+        value_kind: CONSTANT
+        raw_expression: Constants.NUMBER
+        origin: EXPLICIT
+        resolution_token: 101
+        normalized_value:
+          kind: CONSTANT
+          constant_reference: { reference_kind: LOCAL, stable_id: "field:52989512d6578a0f0c3ecd223c42bd4aa639468ba9fc7b0ea814843e84a6e062", descriptor: b05.Constants.NUMBER }
+          value: { kind: LITERAL, literal_kind: INT, canonical_value: "11" }
+      - member_name: names
+        value_kind: ARRAY
+        raw_expression: '{"a", "b"}'
+        origin: EXPLICIT
+        resolution_token: 102
+        normalized_value:
+          kind: ARRAY
+          elements:
+            - { kind: LITERAL, literal_kind: STRING, canonical_value: a }
+            - { kind: LITERAL, literal_kind: STRING, canonical_value: b }
+      - member_name: mode
+        value_kind: ENUM
+        raw_expression: Mode.FAST
+        origin: EXPLICIT
+        resolution_token: 103
+        normalized_value:
+          kind: ENUM_CONSTANT
+          enum_type: { reference_kind: LOCAL, stable_id: "type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727", descriptor: b05.Mode }
+          constant_name: FAST
+      - member_name: type
+        value_kind: CLASS_LITERAL
+        raw_expression: String.class
+        origin: EXPLICIT
+        resolution_token: 104
+        normalized_value:
+          kind: CLASS_LITERAL
+          type_reference: { reference_kind: EXTERNAL, external_id: "external:f0d8d6a83872c2e3ebb6000a4fa783881db81c94d9fad79449c1fe918d6b804b", descriptor: java.lang.String, origin: java.base }
+      - member_name: nested
+        value_kind: NESTED_ANNOTATION
+        raw_expression: '@Nested("inside")'
+        origin: EXPLICIT
+        resolution_token: 105
+        normalized_value:
+          kind: NESTED_ANNOTATION
+          annotation_type: { reference_kind: LOCAL, stable_id: "type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470", descriptor: b05.Nested }
+          member_values:
+            - member_name: value
+              value_kind: LITERAL
+              raw_expression: '"inside"'
+              origin: EXPLICIT
+              resolution_token: 107
+              normalized_value: { kind: LITERAL, literal_kind: STRING, canonical_value: inside }
+      - member_name: defaulted
+        value_kind: LITERAL
+        origin: DEFAULT
+        resolution_token: 106
+        normalized_value: { kind: LITERAL, literal_kind: INT, canonical_value: "7" }
+comments: []
+resolutions:
+  - { token: 13, status: RESOLVED_LOCAL, stable_id: "type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727", descriptor: b05.Mode }
+  - { token: 14, status: NOT_APPLICABLE, descriptor: primitive-int, cause: PRIMITIVE_TYPE }
+  - { token: 17, status: RESOLVED_LOCAL, stable_id: "type:c5362af362349a1b84796ac517be2240abd32f4d950813b29c58f1fb91c29727", descriptor: b05.Mode }
+  - { token: 100, status: RESOLVED_LOCAL, stable_id: "type:05841d1468ef0b6b2bb191b02cbe62f1e44d970156597d317bd13252b7fee029", descriptor: b05.Config }
+  - { token: 101, status: RESOLVED_LOCAL, stable_id: "field:52989512d6578a0f0c3ecd223c42bd4aa639468ba9fc7b0ea814843e84a6e062", descriptor: b05.Constants.NUMBER }
+  - { token: 102, status: NOT_APPLICABLE, descriptor: array-literal, cause: AGGREGATE_VALUE }
+  - { token: 103, status: RESOLVED_LOCAL, stable_id: "field:f7c86a84d6ef1c746ee8412fc1899a69dffa26d977e13f69437c20bcbc0737f9", descriptor: b05.Mode.FAST }
+  - token: 104
+    status: RESOLVED_EXTERNAL
+    external_id: "external:f0d8d6a83872c2e3ebb6000a4fa783881db81c94d9fad79449c1fe918d6b804b"
+    descriptor: java.lang.String
+    origin: java.base
+    external_identity: { environment_key: "8291dadf2e05371a3b4f16e38cc783ca323bb59b6afb51c15eb4c202859c7865", origin: java.base, binary_name: java.lang.String, signature: "" }
+  - { token: 105, status: RESOLVED_LOCAL, stable_id: "type:930f94a81e16ae9645dc5d5c48934d879bde84a628313b1f61068411d3865470", descriptor: b05.Nested }
+  - { token: 106, status: NOT_APPLICABLE, descriptor: annotation-default, cause: DEFAULT_VALUE }
+  - { token: 107, status: NOT_APPLICABLE, descriptor: string-literal, cause: LITERAL_VALUE }

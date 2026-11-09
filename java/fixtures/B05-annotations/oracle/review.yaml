@@ -1,0 +1,54 @@
+review_status: FROZEN
+reviewer: independent-stage3-oracle-review
+implementation_output_may_update_oracle: false
+scientific_facts_authored: true
+reviewed_expected_hashes:
+  expected-facts-syntactic.yaml: 87bf9f20b1e8e79858838a25394fc1cf0bbf7bcbb1467067f8a19218d6957fa0
+  expected-facts.yaml: 61c859f4ff50ffa0b7133015a567b6998a20815862697395900a334628d77898
+reviewed_input_hashes:
+  fake/frontend-input-semantically-resolved.yaml: 765a83ded385eca655efb65aa7f65c5f79d5e911ee2f192d7b9a28100a429b79
+  fake/frontend-input-syntactic.yaml: 8053e6b347ec8f6258951e94a8fe23a23c0adcd201623117b4f7eddc158ee043
+  fixture.yaml: 29d4f2cfcde96d30ac0a437f93e937ce0cc0d95ae7b6706b9079c95756e5dd67
+  input-manifest.yaml: 0ea8fd4c4d556b50c5fbab7f0864f962ceba5e74dc2b343d145cb8ed8eed66ae
+  project/src/main/java/b05/Annotated.java: 0be1bc097ab5bfa7162127eef4c092e476905dfa5eb06ed571e5ceb66c9d1134
+  variants/semantically-resolved.yaml: 624ef3ceb94aadd7df09c476f1fbede4ccf75996616d35db022d24e2fc1bcfb4
+  variants/syntactic.yaml: 0a1f5427c1dfac5ba30f75891c1f99bff9ee3021895c049b75ac83c47e7ac818
+required_families:
+  semantically-resolved:
+  - analysis
+  - repository_snapshots
+  - build_units
+  - source_roots
+  - scope_decisions
+  - source_files
+  - entities
+  - java_types
+  - executables
+  - fields
+  - annotation_facts
+  - lexical_facts
+  - comment_facts
+  - invocation_sites
+  - relations
+  - diagnostics
+  - coverage
+  - extensions
+  syntactic:
+  - analysis
+  - repository_snapshots
+  - build_units
+  - source_roots
+  - scope_decisions
+  - source_files
+  - entities
+  - java_types
+  - executables
+  - fields
+  - annotation_facts
+  - lexical_facts
+  - comment_facts
+  - invocation_sites
+  - relations
+  - diagnostics
+  - coverage
+  - extensions

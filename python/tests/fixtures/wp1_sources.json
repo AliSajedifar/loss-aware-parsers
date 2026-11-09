@@ -1,0 +1,26 @@
+{
+  "s01": {
+    "repository": "wp1-s01",
+    "files": [
+      {"path": "caller.py", "role": "APPLICATION", "text": "def relay(callback):\n    return callback()\n\nclass Worker:\n    def run(self):\n        return relay(self.handler)\n"}
+    ]
+  },
+  "base": {
+    "repository": "wp1-base",
+    "files": [
+      {"path": "caller.py", "role": "APPLICATION", "text": "def relay(callback):\n    return callback()\n\nclass Worker:\n    def run(self):\n        return relay(self.handler)\n\nfrom provider import run\nfrom limits import LIMIT\n\ndef drive():\n    run()\n    run()\n"},
+      {"path": "provider.py", "role": "APPLICATION", "text": "def run():\n    return 1\n"},
+      {"path": "limits.py", "role": "APPLICATION", "text": "LIMIT = 3\n"},
+      {"path": "second.py", "role": "APPLICATION", "text": "import limits as cfg\n"},
+      {"path": "isolated.py", "role": "APPLICATION", "text": "def alone():\n    return 0\n"},
+      {"path": "tests/test_caller.py", "role": "TEST", "text": "from caller import drive\ndrive()\n"}
+    ]
+  },
+  "submodule": {
+    "repository": "wp1-submodule",
+    "files": [
+      {"path": "pkg/__init__.py", "role": "APPLICATION", "text": "from . import worker\n"},
+      {"path": "pkg/worker.py", "role": "APPLICATION", "text": "VALUE = 1\n"}
+    ]
+  }
+}

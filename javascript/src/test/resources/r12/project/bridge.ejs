@@ -1,0 +1,8 @@
+<% function format(x) { return x; } function fallback() { return 0; } const serverOnly = 1; %>
+<% if (enabled) %><%= format(value) %><% else %><%= fallback() %>
+<% for (const item of items) { %><p><%= item.name %></p><% } %>
+<script>const browserValue = readBrowser(); consume(browserValue);</script>
+
+<script>consume(serverOnly);</script>
+<%# invisible() %><%% escaped delimiter %>
+<% each(items, function(item) { %><p><%= item %></p><% }); %>

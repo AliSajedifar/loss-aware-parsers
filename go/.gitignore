@@ -1,0 +1,8 @@
+/runs/
+/.deps/
+/.tools/
+/assembler/target/
+/extractor/bin/
+__pycache__/
+*.py[cod]
+/javac.*.args

@@ -1,0 +1,3 @@
+package seed
+
+THIS FORBIDDEN SEED IS NOT VALID GO

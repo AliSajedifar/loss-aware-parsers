@@ -1,0 +1,11 @@
+fixture_version: "1.0"
+id: C01
+status: PARTIAL
+source_fixture: ../B03-calls-entities-identity
+isolated_runs: 2
+vary_execution_identity: true
+required_assertions:
+  - EQUAL_SEMANTIC_FACT_MULTISET
+  - EQUAL_CANONICAL_BYTES
+  - DIFFERENT_EXECUTION_IDS
+  - NO_TRAILING_NEWLINE

@@ -1,0 +1,10 @@
+input_manifest_version: "1.0"
+status: TECHNICAL_UNREVIEWED
+algorithm: SHA-256
+files:
+  fake/frontend-input.yaml: a4b732c3e501424d754d3d627fbc707931484c78ee3e5af3eadd5910996dec29
+  project/pom.xml: e9ca2e875d5c25c295501be5672c5fe4bfc649dc2667b796e16719eceae15df5
+  project/src/main/java/b04/StillParsable.java: 873557f31fc63218b70f2a5ac9d03d3b34fd05e8d08d75844c92eeae1ddc3740
+  variants/broken-non-source-build.yaml: c567f3fa04f1e87bd5bd630c8bf118cf140f745c9ad801e0793238b939329393
+  variants/manual-model.yaml: 71701099bfb564442aa0a368f8fa575a0ef6a49c20132cab24524ecaf2c7814c
+  variants/normal.yaml: 80691a3337c906534ea7b0ba46a175c55424c04d4728d3d3b27955e4518d6334

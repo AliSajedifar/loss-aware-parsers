@@ -1,0 +1,14 @@
+package org.mono2micro.parser.coverage;
+
+public enum TerminalState {
+    EMITTED,
+    EMITTED_PARTIAL,
+    EMITTED_UNRESOLVED,
+    EXCLUDED,
+    NOT_ATTEMPTED,
+    DROPPED_EXPLICIT,
+    INVALID_REJECTED,
+    CLASSIFIED_FAILURE,
+    SKIPPED_BY_POLICY,
+    UNOBSERVABLE_DENOMINATOR
+}

@@ -1,0 +1,13 @@
+fixture_catalog_version: "1.0"
+oracle_update_policy: MANUAL_REVIEW_ONLY
+fixtures:
+  - { id: B01, path: B01-incomplete-classpath, status: TECHNICALLY_PREPARED_FOR_ORACLE_AUTHORING }
+  - { id: B02, path: B02-missing-module, status: TECHNICALLY_PREPARED_FOR_ORACLE_AUTHORING }
+  - { id: B03, path: B03-calls-entities-identity, status: PARTIAL }
+  - { id: B04, path: B04-broken-build, status: TECHNICALLY_PREPARED_FOR_ORACLE_AUTHORING }
+  - { id: B05, path: B05-annotations, status: TECHNICALLY_PREPARED_FOR_ORACLE_AUTHORING }
+  - { id: B06, path: B06-neutral-export, status: TECHNICALLY_PREPARED_FOR_ORACLE_AUTHORING }
+  - { id: B07, path: B07-generated-source, status: DEFINITION_SCAFFOLD }
+  - { id: B07-L, path: B07-L-lombok, status: DEFINITION_SCAFFOLD }
+  - { id: B08, path: B08-malformed-comments, status: DEFINITION_SCAFFOLD }
+  - { id: C01, path: C01-determinism, status: PARTIAL }

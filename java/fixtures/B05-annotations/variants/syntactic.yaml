@@ -1,0 +1,4 @@
+variant_version: "1.0"
+id: syntactic
+resolution_profile: NOT_ATTEMPTED
+preserve_raw_expressions: true

@@ -1,0 +1,16 @@
+{
+  "name": "@fixture/lib",
+  "type": "module",
+  "main": "dist.js",
+  "exports": {
+    ".": {
+      "import": "./dist.js",
+      "default": "./dist.js"
+    },
+    "./blocked": false,
+    "./unsupported": {
+      "browser": "./dist.js",
+      "default": "./dist.js"
+    }
+  }
+}

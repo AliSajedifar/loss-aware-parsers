@@ -1,0 +1,84 @@
+{
+  "route": "PROJECT_ROOTS_R9",
+  "repository_key": "bounded-collection:r10-composed",
+  "revision": "source-defined-r10",
+  "input_root": "src/test/resources/r10/composed",
+  "roots": [
+    "."
+  ],
+  "content_manifest_sha256": "cc5859bd48028436af96134500d5d3cc21c1c3c5b17e02f3879662276e15de39",
+  "profiles": [
+    {
+      "root": ".",
+      "goal": "MODULE",
+      "jsx": false,
+      "realm": "BROWSER",
+      "purpose": "PRODUCTION",
+      "extensions": [],
+      "directory_index": false,
+      "aliases": [],
+      "adopt_jsconfig": false,
+      "configuration_evidence": []
+    },
+    {
+      "root": "package-map",
+      "goal": "COMMONJS",
+      "jsx": false,
+      "realm": "SERVER",
+      "purpose": "PRODUCTION",
+      "extensions": [
+        ".js",
+        ".cjs",
+        ".json"
+      ],
+      "directory_index": true,
+      "aliases": [],
+      "adopt_jsconfig": false,
+      "configuration_evidence": []
+    },
+    {
+      "root": "external",
+      "goal": "COMMONJS",
+      "jsx": false,
+      "realm": "SERVER",
+      "purpose": "PRODUCTION",
+      "extensions": [
+        ".js",
+        ".cjs",
+        ".json"
+      ],
+      "directory_index": true,
+      "aliases": [],
+      "adopt_jsconfig": false,
+      "configuration_evidence": []
+    }
+  ],
+  "memberships": [
+    {
+      "pattern": "context/shared.js",
+      "profile": {
+        "root": "context",
+        "goal": "MODULE",
+        "jsx": false,
+        "realm": "SERVER",
+        "purpose": "PRODUCTION",
+        "extensions": [],
+        "directory_index": false,
+        "aliases": [],
+        "adopt_jsconfig": false,
+        "configuration_evidence": []
+      }
+    }
+  ],
+  "exclude": [],
+  "upstream": [],
+  "boundary": "Complete parser-owned control bytes; programs/configuration are not executed",
+  "source_provenance": [
+    {
+      "pattern": "**",
+      "origin": "HANDWRITTEN",
+      "ownership": "FIRST_PARTY",
+      "reason": "Supplied R10 parser control data"
+    }
+  ]
+}

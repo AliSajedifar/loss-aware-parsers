@@ -1,0 +1,77 @@
+{
+  "record_version": "b02-owner-decision-e01-r1",
+  "record_kind": "EXPLICIT_OWNER_DECISION",
+  "status": "RATIFIED",
+  "decision": "RATIFY",
+  "recorded_at_utc": "2026-09-05T11:25:13.011494+00:00",
+  "decision_timestamp": null,
+  "decision_time_basis": "Current user message in this continuation; no independent message timestamp was supplied. recorded_at_utc is the recording time, not backdated consent.",
+  "masked_case_id": "T01",
+  "scope_case_id": "S03",
+  "candidate_commit": "fa68efa1c48b43c547069093037247ecd6ce536c",
+  "candidate_tree": "04fed391c4d9d48961083059f689517793c1375a",
+  "proposal": {
+    "commit": "fa68efa1c48b43c547069093037247ecd6ce536c",
+    "tree": "04fed391c4d9d48961083059f689517793c1375a",
+    "path": "docs/review-artifacts/java-parser-v2-oracle-successors-v2/proposals/b02-controlled-topology.json",
+    "blob_id": "31562885ddd57090784940dafb06b5b4ae48a9cb",
+    "git_object_format": "sha1",
+    "byte_length": 1240,
+    "sha256": "85d51d87778266c8531ebde7da31d8c3bd2cb49481690dfaecf3949d22c9f301",
+    "git_blob_locator": "fa68efa1c48b43c547069093037247ecd6ce536c:docs/review-artifacts/java-parser-v2-oracle-successors-v2/proposals/b02-controlled-topology.json"
+  },
+  "proposal_version": "b02-controlled-topology-v2",
+  "cell": "B02/complete",
+  "owner_module_path": "modules/app",
+  "owner_build_unit_id": "unit:25f7ddcfaf1d9c1a4e42737af2b69dfcf43abdf3fe63721f1a1e40f3e3185d2c",
+  "historical_dependency_edges": [],
+  "proposed_dependency_edges": [
+    "modules/app->modules/lib"
+  ],
+  "authorized_owner_identity": {
+    "description": "Current conversation user; self-declared authorized owner of the synthetic B02 test input",
+    "conversation_session_id": "01a070f4-cc41-7d92-9cd6-947349a47622",
+    "personal_name": null,
+    "independently_authenticated_identity": false,
+    "credentials": null,
+    "signature": null
+  },
+  "owner_authorization_record": {
+    "kind": "DIRECT_USER_SELF_DECLARATION_IN_THIS_CONVERSATION",
+    "conversation_session_id": "01a070f4-cc41-7d92-9cd6-947349a47622",
+    "statement_pointer": "/user_statement",
+    "external_authorization_reference": null,
+    "message_id": null,
+    "evidence_limit": "The user explicitly states authorized ownership and ratifies the exact synthetic input. No separate legal identity, credential, signature or authority registry evidence was supplied or is claimed."
+  },
+  "user_statement": "I confirm, in my capacity as the authorized owner of the synthetic B02 test input,\nthe following proposal:\n\nproposals/b02-controlled-topology.json\n\nSHA-256:\n85d51d87778266c8531ebde7da31d8c3bd2cb49481690dfaecf3949d22c9f301\n\nThis ratification applies only to the B02/complete variant:\n\nmodules/app -> modules/lib\n\nThe dependency belongs only to the `modules/app` BuildUnit.\n\nNo new dependency is introduced for `modules/lib` or `modules/altlib`.\nThe `missing-module` and `excluded-module` variants must remain unchanged.\n\nThis decision defines the intended synthetic topology of the B02 test input.\nIt is not evidence that this dependency was discovered from source code.\n\nIt does not constitute:\n\n- approval of the Java Parser implementation;\n- approval of the expected/oracle results;\n- approval of any scientific result;\n- authorization for scientific execution;\n- a substitute for the independent reviews already required by the protocol.\n\nRecord this decision only within the authority and role limits supported by the\nexisting project contract.\n\nDo not invent, infer, or fabricate any identity, credential, signature, or\nauthorization evidence that I have not actually provided.",
+  "decision_rationale": "Defines intended synthetic B02/complete topology only; not a source-discovered dependency.",
+  "unchanged_units": [
+    "modules/lib",
+    "modules/altlib"
+  ],
+  "unchanged_variants": [
+    "missing-module",
+    "excluded-module"
+  ],
+  "not_authorized": [
+    "Java Parser implementation approval",
+    "expected/oracle results approval by the owner statement",
+    "scientific result approval",
+    "scientific execution",
+    "substitution for required independent reviews"
+  ],
+  "admission": {
+    "reviewer": "Codex (OpenAI AI assistant) /root; reviewer slot 1; session 01a070f4-cc41-7d92-9cd6-947349a47622",
+    "result": "ACCEPT_EXPLICIT_SCOPED_OWNER_RATIFICATION",
+    "contract_basis": [
+      "independent-review-request.md task 3",
+      "consumer-activation-plan.md Approval and coherent selection",
+      "ADR-0005 D11 reviewer-owned approval fields"
+    ],
+    "authorization_reference_basis": "The actual user statement and explicit self-declaration above, not the blank template or a fabricated external role reference.",
+    "limitation": "The inspected contract specifies assigned roles and explicit ratification, not a legal-name, credential-registry or cryptographic-signature requirement. Identity assurance is limited to this conversation."
+  },
+  "template_sha256": "00dcf309fb4d2d79a0ab7465a6a0572e973e68e13fb15a938a89fdf8df15c6eb",
+  "template_modified": false
+}

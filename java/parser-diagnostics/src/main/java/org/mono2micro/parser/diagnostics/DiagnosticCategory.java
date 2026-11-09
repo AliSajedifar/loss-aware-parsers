@@ -1,0 +1,18 @@
+package org.mono2micro.parser.diagnostics;
+
+public enum DiagnosticCategory {
+    SCOPE_CONFIGURATION,
+    SOURCE,
+    BUILD_MODEL,
+    PARSE_RECOVERY,
+    RESOLUTION,
+    UNSUPPORTED_CONSTRUCT,
+    GENERATED_SOURCE,
+    NORMALIZATION,
+    COVERAGE,
+    IDENTITY,
+    SCHEMA_SERIALIZATION,
+    EXTENSION_PROFILE,
+    INTERNAL_TOOL
+}
+

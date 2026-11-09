@@ -1,0 +1,5 @@
+variant_version: "1.0"
+id: removed-dependency
+resolution_environment: INCOMPLETE
+removed_roots: [dependency/src/main/java]
+expected_policy: PRESERVE_LOCAL_FACTS_AND_REPORT_UNRESOLVED_TARGETS

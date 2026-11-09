@@ -1,0 +1,13 @@
+{
+  "units": ["app.go", "methods.go", "types.go"],
+  "file_calls": [[1, 1, 0], [0, 0, 0], [0, 0, 0]],
+  "excluded_generated_file": "generated.go",
+  "method_file": "methods.go",
+  "isolate": "types.go",
+  "required_tokens": ["class", "new"],
+  "token_counts": [
+    {"class": 1, "new": 1, "int": 1, "helper": 2, "use": 1, "w": 2, "worker": 1, "run": 1, "generated": 1},
+    {"w": 1, "worker": 1, "run": 1},
+    {"worker": 1}
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "record_version": "oracle-successor-reconciliation-approval-v1",
+  "publication_type": "DURABLE_REVIEWER_OWNED_APPROVAL_PUBLICATION",
+  "publication_root": "D:/Research/Mono@micro benchmark/Parser/review-publications/oracle-v2-approved-20260905-01a070f4",
+  "actual_recording_session": {
+    "session_id": "01a070f4-cc41-7d92-9cd6-947349a47622",
+    "source": "CODEX_THREAD_ID read from runtime before writing",
+    "reviewer": "Codex (OpenAI AI assistant) /root; reviewer slot 1; session 01a070f4-cc41-7d92-9cd6-947349a47622",
+    "role": "Independent reviewer slot 1; one writer; no preparer/input-owner/other-reviewer role assumed"
+  },
+  "handoff_gate": "JAVA_PARSER_V2_ORACLE_SUCCESSORS_APPROVED_FOR_CONSUMER_ACTIVATION",
+  "P01": {
+    "status": "RESOLVED_BY_EXPLICIT_USER_DELIVERY_CLARIFICATION",
+    "historical_finding": {
+      "id": "P01",
+      "kind": "DELIVERY_ATTRIBUTION_MISMATCH",
+      "status": "OPEN_FOR_ROUTING_RECONCILIATION",
+      "evidence_location": "C:/Users/Ali/Downloads/REVIEWER_1_CONTINUE_E01_ULTRA.txt; opening session and original-seal declarations",
+      "claimed_session_id": "01a070f5-1ae1-7523-b44c-a4b4eb05937e",
+      "claimed_original_report_sha256": {
+        "review-1.md": "6bebaccd5b3919d2d200b9873b4b6aaaf99d2ece5f823d4ec632407fdc8ff1fb",
+        "review-1.json": "4b994efe6a2d969f343355ce263b13087730c567addfa91a29bb048dd029d40d"
+      },
+      "actual_session_id": "01a070f4-cc41-7d92-9cd6-947349a47622",
+      "actual_original_report_seals": [
+        {
+          "path": "C:/Users/Ali/.codex/visualizations/2026/09/05/01a070f4-cc41-7d92-9cd6-947349a47622/reviewer-1-evidence/review-1.md",
+          "byte_length": 13292,
+          "sha256": "564899db17f7802aec44c768246711dba40cdc32582c31352696dde36f65150e"
+        },
+        {
+          "path": "C:/Users/Ali/.codex/visualizations/2026/09/05/01a070f4-cc41-7d92-9cd6-947349a47622/reviewer-1-evidence/review-1.json",
+          "byte_length": 124972,
+          "sha256": "226995d142203675d3cae7aea7f79be3efffd370ecd3a8ed45d5a1ff7a3b0081"
+        }
+      ],
+      "finding": "The continuation header identifies another session and original-report digests. They do not match this task's actual sealed slot-1 review. No report belonging to the cited session was sought or read.",
+      "resolution_applied": "Continue the already assigned reviewer slot 1 in this same session; bind this addendum to this task's actual original seals. Preserve the supplied conflicting header claims without replacing an integrity pin.",
+      "residual_requirement": "Reconcile the delivery header and reviewer attribution before treating this addendum as a continuation of the header's differently identified original review. This is one reviewer plus an addendum, not two independent reviewers.",
+      "effect_on_e01": "None: candidate, packet, assigned slot-1 request, supplement and permitted historical evidence are independently verified.",
+      "effect_on_activation": "This follow-up grants no activation and does not resolve global reviewer-assignment requirements."
+    },
+    "clarification_source": {
+      "source_path": "C:/Users/Ali/Downloads/FINALIZE_EXISTING_ORACLE_REVIEWS_EXTRA_HIGH.txt",
+      "path": "evidence/finalization-user-instructions.txt",
+      "sha256": "3ac544ccc11739dbd70c32c5cbf833e0a21984272bafb9313196f313f45c54d3"
+    },
+    "clarification_quote": "The conflicting headers in earlier continuation instructions were delivery errors. Attribute each report only to its actual session and original seals.",
+    "resolution": "Slot 1 is actual session 01a070f4-cc41-7d92-9cd6-947349a47622. Slot 2 is actual session 01a070f5-1ae1-7523-b44c-a4b4eb05937e, prospectively assigned as stated in its sealed follow-up. Original reports retain their historical labels and are unchanged. P01 is resolved only in this new record."
+  },
+  "independent_reviewer_count": 2,
+  "independence_boundary": "The two distinct reviewer sessions completed their own technical verdicts before reading the other's verdict. The user's finalization instruction now authorizes post-review reconciliation. Eight files are four original/follow-up pairs from two sessions; they do not imply four reviewers or additional human reviewers. Original masking/identity limits remain in the preserved reports.",
+  "review_evidence": [
+    {
+      "slot": 1,
+      "phase": "original",
+      "source_path": "C:/Users/Ali/.codex/visualizations/2026/09/05/01a070f4-cc41-7d92-9cd6-947349a47622/reviewer-1-evidence/review-1.md",
+      "path": "evidence/slot-1/original/review-1.md",
+      "sha256": "564899db17f7802aec44c768246711dba40cdc32582c31352696dde36f65150e",
+      "byte_length": 13292
+    },
+    {
+      "slot": 1,
+      "phase": "original",
+      "source_path": "C:/Users/Ali/.codex/visualizations/2026/09/05/01a070f4-cc41-7d92-9cd6-947349a47622/reviewer-1-evidence/review-1.json",
+      "path": "evidence/slot-1/original/review-1.json",
+      "sha256": "226995d142203675d3cae7aea7f79be3efffd370ecd3a8ed45d5a1ff7a3b0081",
+      "byte_length": 124972
+    },
+    {
+      "slot": 1,
+      "phase": "followup",
+      "source_path": "C:/Users/Ali/.codex/visualizations/2026/09/05/01a070f4-cc41-7d92-9cd6-947349a47622/reviewer-1-evidence/review-1-e01-followup.md",
+      "path": "evidence/slot-1/followup/review-1-e01-followup.md",
+      "sha256": "9c74758ae1eeb04a790ee04c7075ae6c47fe9a2d0e1435a113b8986a4913fbae",
+      "byte_length": 12953
+    },
+    {
+      "slot": 1,
+      "phase": "followup",
+      "source_path": "C:/Users/Ali/.codex/visualizations/2026/09/05/01a070f4-cc41-7d92-9cd6-947349a47622/reviewer-1-evidence/review-1-e01-followup.json",
+      "path": "evidence/slot-1/followup/review-1-e01-followup.json",
+      "sha256": "5e9f7a0cbfdb3bb032d7132175125a1489b25438e7cff88fff70c77d667bb3e1",
+      "byte_length": 248731
+    },
+    {
+      "slot": 2,
+      "phase": "original",
+      "source_path": "C:/Users/Ali/.codex/visualizations/2026/09/05/01a070f5-1ae1-7523-b44c-a4b4eb05937e/reviewer-evidence-slot-1/review-1.md",
+      "path": "evidence/slot-2/original/review-1.md",
+      "sha256": "6bebaccd5b3919d2d200b9873b4b6aaaf99d2ece5f823d4ec632407fdc8ff1fb",
+      "byte_length": 18106
+    },
+    {
+      "slot": 2,
+      "phase": "original",
+      "source_path": "C:/Users/Ali/.codex/visualizations/2026/09/05/01a070f5-1ae1-7523-b44c-a4b4eb05937e/reviewer-evidence-slot-1/review-1.json",
+      "path": "evidence/slot-2/original/review-1.json",
+      "sha256": "4b994efe6a2d969f343355ce263b13087730c567addfa91a29bb048dd029d40d",
+      "byte_length": 69909
+    },
+    {
+      "slot": 2,
+      "phase": "followup",
+      "source_path": "C:/Users/Ali/.codex/visualizations/2026/09/05/01a070f5-1ae1-7523-b44c-a4b4eb05937e/reviewer-evidence-slot-2-e01/review-2-e01-followup.md",
+      "path": "evidence/slot-2/followup/review-2-e01-followup.md",
+      "sha256": "9befce6a0623e0fad491faf45a1a24bd488211a8e4079e9bb5d4c324e2d2f1a4",
+      "byte_length": 13021
+    },
+    {
+      "slot": 2,
+      "phase": "followup",
+      "source_path": "C:/Users/Ali/.codex/visualizations/2026/09/05/01a070f5-1ae1-7523-b44c-a4b4eb05937e/reviewer-evidence-slot-2-e01/review-2-e01-followup.json",
+      "path": "evidence/slot-2/followup/review-2-e01-followup.json",
+      "sha256": "c45f029d21065e8d1772e4ce917bff73a15c3e0dd6e1d12860f303ddb76530bc",
+      "byte_length": 90198
+    }
+  ],
+  "candidate_provenance": {
+    "commit": "fa68efa1c48b43c547069093037247ecd6ce536c",
+    "tree": "04fed391c4d9d48961083059f689517793c1375a",
+    "original_pending_index_sha256": "1c24df16d3d555724aaf9d6208d380910e277c1bf447c331003466c90cfcb838",
+    "packet_sha256": "73d7834c02f7d6fa51c3da2816768cbe60b0c58ec859629b85d052be03ce7f6d",
+    "envelope_sha256": "33fb2eb19fc223587b0986f9034e42a718200ed5b1247061c01cc5a23380f7cc"
+  },
+  "governing_contract_receipts": [
+    {
+      "commit": "fa68efa1c48b43c547069093037247ecd6ce536c",
+      "path": "docs/review-artifacts/java-parser-v2-oracle-successors-v2/independent-review-request.md",
+      "sha256": "47130acc8666518a9c7ac1d04126f534f8a070b2a0b1e31465c543802920f669"
+    },
+    {
+      "commit": "fa68efa1c48b43c547069093037247ecd6ce536c",
+      "path": "docs/review-artifacts/java-parser-v2-oracle-successors-v2/consumer-activation-plan.md",
+      "sha256": "f34fc6c7fb80ff0581db77f1f9cf433f1735dd8ca60eb4245a6f1e16a3b0ffbd"
+    },
+    {
+      "commit": "fa68efa1c48b43c547069093037247ecd6ce536c",
+      "path": "docs/review-artifacts/java-parser-v2-oracle-successors-v2/authority-request-v2.json",
+      "sha256": "f527190cd0158479d748331a8e77798bbbbdbbf4ae183e7eb837aa8389d2a4c0"
+    },
+    {
+      "commit": "fa68efa1c48b43c547069093037247ecd6ce536c",
+      "path": "docs/decisions/ADR-0005-stage-3-oracle-closure-contract.md",
+      "sha256": "8e4b2a9362ab6450e45da40e3d87e8d6f87cf86701cf8fefb64f30cd3ba09982"
+    },
+    {
+      "commit": "fa68efa1c48b43c547069093037247ecd6ce536c",
+      "path": "parser-validation-harness/src/main/java/org/mono2micro/parser/validation/harness/OracleLifecycle.java",
+      "sha256": "480d5e1040c767ac339f74abaf54fdc1ad12522cff169949e44a352581b86b68"
+    }
+  ],
+  "owner_decision": {
+    "path": "D:/Research/Mono@micro benchmark/Parser/review-publications/oracle-v2-approved-20260905-01a070f4/b02-owner-decision.json",
+    "byte_length": 5032,
+    "sha256": "09cf4e43c377687e0f3943c6dac99426465b38e9da6cd5f78034507d1702edb9"
+  },
+  "owner_admission": {
+    "verdict": "ADMITTED_EXPLICIT_SCOPED_RATIFICATION",
+    "proposal_sha256": "85d51d87778266c8531ebde7da31d8c3bd2cb49481690dfaecf3949d22c9f301",
+    "scope": "B02/complete; only modules/app owns [] -> [modules/app->modules/lib]. Other units and missing/excluded variants unchanged.",
+    "authority_evidence": "Actual direct user statement and self-declaration as the authorized synthetic-input owner, recorded verbatim in b02-owner-decision.json. No personal name, external credential, signature or independent identity authentication is asserted.",
+    "owner_statement_does_not_approve": "Parser implementation, expected/oracle results, scientific results/execution or replacement of independent reviews.",
+    "reviewer_approval_basis": "The six compatibility-package approvals below are the reviewer's decision based on the two sealed technical acceptances plus separately admitted input-owner ratification; they are not attributed to the owner's statement."
+  },
+  "fixture_approval_transitions": [
+    {
+      "fixture_id": "B01",
+      "cells": [
+        "B01/baseline",
+        "B01/removed-dependency"
+      ],
+      "review_file": "fixtures/B01-incomplete-classpath/oracle/review.yaml",
+      "original_review_sha256": "bb985ac8dee4d195626e4e7a19f82bad23c641f8521765173361bf13f60451ef",
+      "frozen_review_sha256": "6a3d4c4ce68470382071f1601ca1d0da95aa1ddc905c2fc8f8f3fd0065e30969",
+      "transitions": [
+        {
+          "from_status": "PENDING_INDEPENDENT_REVIEW",
+          "to_status": "REVIEW_IN_PROGRESS",
+          "metadata_sha256": "56b442fcf6fa3aa389639235b85aced0a986b046e4a8494050e25513715bd0f5",
+          "recorded_at_utc": "2026-09-05T11:25:14.745910+00:00",
+          "expected_document_changed": false
+        },
+        {
+          "from_status": "REVIEW_IN_PROGRESS",
+          "to_status": "APPROVED",
+          "metadata_sha256": "13195f9d2a36d57824ac230015c66b00338073ed93c041480b564cbac98a655a",
+          "recorded_at_utc": "2026-09-05T11:25:14.759565+00:00",
+          "expected_document_changed": false
+        },
+        {
+          "from_status": "APPROVED",
+          "to_status": "FROZEN",
+          "metadata_sha256": "6a3d4c4ce68470382071f1601ca1d0da95aa1ddc905c2fc8f8f3fd0065e30969",
+          "recorded_at_utc": "2026-09-05T11:25:14.790786+00:00",
+          "expected_document_changed": false
+        }
+      ],
+      "expected_document_count": 2,
+      "reviewed_input_count": 10,
+      "independent_review_slots": [
+        1,
+        2
+      ],
+      "owner_decision": {
+        "path": "b02-owner-decision.json",
+        "sha256": "09cf4e43c377687e0f3943c6dac99426465b38e9da6cd5f78034507d1702edb9"
+      }
+    },
+    {
+      "fixture_id": "B02",
+      "cells": [
+        "B02/complete",
+        "B02/missing-module",
+        "B02/excluded-module"
+      ],
+      "review_file": "fixtures/B02-missing-module/oracle/review.yaml",
+      "original_review_sha256": "c12f84cd62e841f64a035d55f40554960accda9a52d8c3182e2dfebc0eb203c6",
+      "frozen_review_sha256": "a42f8fdf41d1c11264dfc2fbd7130b5bc772567fd188c571e3621c7f1d3ffb9b",
+      "transitions": [
+        {
+          "from_status": "PENDING_INDEPENDENT_REVIEW",
+          "to_status": "REVIEW_IN_PROGRESS",
+          "metadata_sha256": "8c9aef280b040db764a060fcfe605d5acc4185c6eea76029ac90b4ac7be6cdf1",
+          "recorded_at_utc": "2026-09-05T11:25:14.829817+00:00",
+          "expected_document_changed": false
+        },
+        {
+          "from_status": "REVIEW_IN_PROGRESS",
+          "to_status": "APPROVED",
+          "metadata_sha256": "59297b126c087605668f2536b74d5507ce93f8984c2a14c24a1da84aa2297bdc",
+          "recorded_at_utc": "2026-09-05T11:25:14.868296+00:00",
+          "expected_document_changed": false
+        },
+        {
+          "from_status": "APPROVED",
+          "to_status": "FROZEN",
+          "metadata_sha256": "a42f8fdf41d1c11264dfc2fbd7130b5bc772567fd188c571e3621c7f1d3ffb9b",
+          "recorded_at_utc": "2026-09-05T11:25:14.922472+00:00",
+          "expected_document_changed": false
+        }
+      ],
+      "expected_document_count": 3,
+      "reviewed_input_count": 16,
+      "independent_review_slots": [
+        1,
+        2
+      ],
+      "owner_decision": {
+        "path": "b02-owner-decision.json",
+        "sha256": "09cf4e43c377687e0f3943c6dac99426465b38e9da6cd5f78034507d1702edb9"
+      }
+    },
+    {
+      "fixture_id": "B03",
+      "cells": [
+        "B03/degraded"
+      ],
+      "review_file": "fixtures/B03-calls-entities-identity/oracle/review.yaml",
+      "original_review_sha256": "62def10de359517d7f34e992bcf0efbb1f22653b2fd241bb2889290c055865f2",
+      "frozen_review_sha256": "b38198d07c1beaf53ee9b02dabdefc95def3fa724bc34713d67dd494dc1ca4b1",
+      "transitions": [
+        {
+          "from_status": "PENDING_INDEPENDENT_REVIEW",
+          "to_status": "REVIEW_IN_PROGRESS",
+          "metadata_sha256": "fded46105469d8b789ff977d208f033532876c0f3f50dfeb6b4caeed8e7edf8a",
+          "recorded_at_utc": "2026-09-05T11:25:14.951970+00:00",
+          "expected_document_changed": false
+        },
+        {
+          "from_status": "REVIEW_IN_PROGRESS",
+          "to_status": "APPROVED",
+          "metadata_sha256": "6f263a262188a71045a6283476b8405fea873a27be3955fdaf59e679ecdaf0fa",
+          "recorded_at_utc": "2026-09-05T11:25:14.979721+00:00",
+          "expected_document_changed": false
+        },
+        {
+          "from_status": "APPROVED",
+          "to_status": "FROZEN",
+          "metadata_sha256": "b38198d07c1beaf53ee9b02dabdefc95def3fa724bc34713d67dd494dc1ca4b1",
+          "recorded_at_utc": "2026-09-05T11:25:15.022326+00:00",
+          "expected_document_changed": false
+        }
+      ],
+      "expected_document_count": 4,
+      "reviewed_input_count": 6,
+      "independent_review_slots": [
+        1,
+        2
+      ],
+      "owner_decision": {
+        "path": "b02-owner-decision.json",
+        "sha256": "09cf4e43c377687e0f3943c6dac99426465b38e9da6cd5f78034507d1702edb9"
+      }
+    },
+    {
+      "fixture_id": "B04",
+      "cells": [
+        "B04/normal",
+        "B04/broken-non-source-build",
+        "B04/manual-model"
+      ],
+      "review_file": "fixtures/B04-broken-build/oracle/review.yaml",
+      "original_review_sha256": "7e0df58668b1edd94f25164532477c838934a9c08a01ffe3c763fea548484546",
+      "frozen_review_sha256": "d6768349496b0046075945c43d925471f12890798c0db7fce038839993bbeab7",
+      "transitions": [
+        {
+          "from_status": "PENDING_INDEPENDENT_REVIEW",
+          "to_status": "REVIEW_IN_PROGRESS",
+          "metadata_sha256": "ae30273bb8850b5a0d8bc8784f788b7896eea19c9985b0bbd853bd1a3fe6e2de",
+          "recorded_at_utc": "2026-09-05T11:25:15.068071+00:00",
+          "expected_document_changed": false
+        },
+        {
+          "from_status": "REVIEW_IN_PROGRESS",
+          "to_status": "APPROVED",
+          "metadata_sha256": "098c1ea5f6d597d89a0bcd2b8b1b245686ef038b3d35d70f9803e291f641e80c",
+          "recorded_at_utc": "2026-09-05T11:25:15.112822+00:00",
+          "expected_document_changed": false
+        },
+        {
+          "from_status": "APPROVED",
+          "to_status": "FROZEN",
+          "metadata_sha256": "d6768349496b0046075945c43d925471f12890798c0db7fce038839993bbeab7",
+          "recorded_at_utc": "2026-09-05T11:25:15.181046+00:00",
+          "expected_document_changed": false
+        }
+      ],
+      "expected_document_count": 3,
+      "reviewed_input_count": 9,
+      "independent_review_slots": [
+        1,
+        2
+      ],
+      "owner_decision": {
+        "path": "b02-owner-decision.json",
+        "sha256": "09cf4e43c377687e0f3943c6dac99426465b38e9da6cd5f78034507d1702edb9"
+      }
+    },
+    {
+      "fixture_id": "B05",
+      "cells": [
+        "B05/syntactic",
+        "B05/semantically-resolved"
+      ],
+      "review_file": "fixtures/B05-annotations/oracle/review.yaml",
+      "original_review_sha256": "6d1d1cd2c24e00c0cb3f410995611c655dee25660677fc267f67d71212a42e1e",
+      "frozen_review_sha256": "8b760c37dae87af7f622b1df256d1e28c6f7bbd7e046daeaa4f61de859a3e808",
+      "transitions": [
+        {
+          "from_status": "PENDING_INDEPENDENT_REVIEW",
+          "to_status": "REVIEW_IN_PROGRESS",
+          "metadata_sha256": "6f5f99e99c29685f0838a806c618e164d41943622c81e086f584bce6585bea8b",
+          "recorded_at_utc": "2026-09-05T11:25:15.221708+00:00",
+          "expected_document_changed": false
+        },
+        {
+          "from_status": "REVIEW_IN_PROGRESS",
+          "to_status": "APPROVED",
+          "metadata_sha256": "74bc4c765fdcc46ee5163b26f574172326770da84931950a21dd25cd7a06ddaf",
+          "recorded_at_utc": "2026-09-05T11:25:15.259416+00:00",
+          "expected_document_changed": false
+        },
+        {
+          "from_status": "APPROVED",
+          "to_status": "FROZEN",
+          "metadata_sha256": "8b760c37dae87af7f622b1df256d1e28c6f7bbd7e046daeaa4f61de859a3e808",
+          "recorded_at_utc": "2026-09-05T11:25:15.317672+00:00",
+          "expected_document_changed": false
+        }
+      ],
+      "expected_document_count": 2,
+      "reviewed_input_count": 8,
+      "independent_review_slots": [
+        1,
+        2
+      ],
+      "owner_decision": {
+        "path": "b02-owner-decision.json",
+        "sha256": "09cf4e43c377687e0f3943c6dac99426465b38e9da6cd5f78034507d1702edb9"
+      }
+    },
+    {
+      "fixture_id": "B06",
+      "cells": [
+        "B06/valid"
+      ],
+      "review_file": "fixtures/B06-neutral-export/oracle/review.yaml",
+      "original_review_sha256": "1dd94120129cc19acf0a151ca447beb4d6f5dc735c761ab0b31d57f41ff458cd",
+      "frozen_review_sha256": "aed2a313445ee900695ed043d36a841e3cfe5515b14c54b223ee12274f93276e",
+      "transitions": [
+        {
+          "from_status": "PENDING_INDEPENDENT_REVIEW",
+          "to_status": "REVIEW_IN_PROGRESS",
+          "metadata_sha256": "4ef6814c554bf89ac7ab9449839e813fdfdb0ac58066a992745e0c164dab936e",
+          "recorded_at_utc": "2026-09-05T11:25:15.354819+00:00",
+          "expected_document_changed": false
+        },
+        {
+          "from_status": "REVIEW_IN_PROGRESS",
+          "to_status": "APPROVED",
+          "metadata_sha256": "34b8653e322e2cdba754c73316f4cd5d0d92597e70ef385d1e28caeb7e2bccd2",
+          "recorded_at_utc": "2026-09-05T11:25:15.384164+00:00",
+          "expected_document_changed": false
+        },
+        {
+          "from_status": "APPROVED",
+          "to_status": "FROZEN",
+          "metadata_sha256": "aed2a313445ee900695ed043d36a841e3cfe5515b14c54b223ee12274f93276e",
+          "recorded_at_utc": "2026-09-05T11:25:15.436583+00:00",
+          "expected_document_changed": false
+        }
+      ],
+      "expected_document_count": 1,
+      "reviewed_input_count": 8,
+      "independent_review_slots": [
+        1,
+        2
+      ],
+      "owner_decision": {
+        "path": "b02-owner-decision.json",
+        "sha256": "09cf4e43c377687e0f3943c6dac99426465b38e9da6cd5f78034507d1702edb9"
+      }
+    }
+  ],
+  "approved_artifacts": {
+    "index": {
+      "path": "D:/Research/Mono@micro benchmark/Parser/review-publications/oracle-v2-approved-20260905-01a070f4/package/package-index.json",
+      "byte_length": 17702,
+      "sha256": "1bd79b3059dfa9c2f3eb0261768f0b0c131b201248c7afc61879598a32d84e14"
+    },
+    "external_authority": {
+      "path": "D:/Research/Mono@micro benchmark/Parser/review-publications/oracle-v2-approved-20260905-01a070f4/java-parser-v2-oracle-successors-v2-authority.json",
+      "byte_length": 23410,
+      "sha256": "2a3d99ccbb7eb8e971ac23460b31047647af4e5bb4b39a160b5e72e38f023ecc"
+    }
+  },
+  "immutable_payload_result": {
+    "protected_leaf_count": 105,
+    "protected_leaf_bytes_changed": 0,
+    "expected_documents": 15,
+    "reviewed_input_documents": 57,
+    "package_index_members": 112,
+    "changed_metadata_paths": [
+      "fixtures/B01-incomplete-classpath/oracle/review.yaml",
+      "fixtures/B02-missing-module/oracle/review.yaml",
+      "fixtures/B03-calls-entities-identity/oracle/review.yaml",
+      "fixtures/B04-broken-build/oracle/review.yaml",
+      "fixtures/B05-annotations/oracle/review.yaml",
+      "fixtures/B06-neutral-export/oracle/review.yaml",
+      "package-descriptor.json",
+      "package-index.json"
+    ],
+    "only_review_fields_changed": [
+      "review_status",
+      "reviewer",
+      "reviewed_expected_hashes",
+      "reviewed_input_hashes"
+    ],
+    "dependent_metadata_changes": "Package descriptor review_status set to FROZEN; package index status/reviewer/approval bindings/provenance and actual leaf hashes regenerated. Original pending index retained as provenance; its old hash is not claimed for the new index.",
+    "pending_preparation_records": "authority-request-v2.json, proposal, computed B01-B06 review inputs and masked requests remain byte-identical pending preparation records. The separate external authority supplies completed approval.",
+    "original_materializations": [
+      {
+        "path": "D:/Research/Mono@micro benchmark/Parser/.pilot-cache/java-parser-v2-oracle-successors-v2/docs/review-artifacts/java-parser-v2-oracle-successors-v2",
+        "checked_files": 113,
+        "unchanged": true
+      }
+    ],
+    "original_reports": {
+      "count": 8,
+      "unchanged": true
+    },
+    "blank_owner_template_unchanged": true
+  },
+  "operational_corrections": [
+    {
+      "scope": "Pre-write approval preflight",
+      "issue": "Initial variant-key check included B06 mutation-suite as an analysis cell.",
+      "correction": "Apply ADR-0005 D11.13.2's explicit NOT_AN_ANALYSIS_RUN exemption while retaining the original required_families record exactly. The corrected batch passed.",
+      "candidate_discrepancy": false,
+      "protected_bytes_changed": 0
+    }
+  ],
+  "remaining_conditions": [
+    "Consumer binding/activation must follow the unchanged consumer-activation-plan.md; no implementation activation was performed.",
+    "Reference and JDT qualification remain unexecuted and are not implied by this package approval.",
+    "No Parser-wide acceptance, campaign approval, Export-v2 eligibility, scientific execution or scientific-result approval is granted."
+  ],
+  "consumer_activation": "NOT_RUN",
+  "reference_qualification": "NOT_RUN",
+  "jdt_qualification": "NOT_RUN",
+  "scientific_execution_count": 0,
+  "acyclic_hashing": "Reviewed leaf files -> package-index.json -> sibling external authority -> this reconciliation record. The indexed package never includes the external authority; neither authority nor index hashes this record. Owner and review evidence are separately hashed external leaves.",
+  "durability": "Publication resides under the shared repository's review-publications directory, independently of temporary visualization storage. Exact copies of all eight prior review files and the finalization instruction are included. No Git commit/ref/index was modified.",
+  "verification": {
+    "status": "PASS",
+    "assertions": 234,
+    "lifecycle": [
+      {
+        "fixture_id": "B01",
+        "result": "PASS",
+        "expected_documents": 2,
+        "reviewed_inputs": 10
+      },
+      {
+        "fixture_id": "B02",
+        "result": "PASS",
+        "expected_documents": 3,
+        "reviewed_inputs": 16
+      },
+      {
+        "fixture_id": "B03",
+        "result": "PASS",
+        "expected_documents": 4,
+        "reviewed_inputs": 6
+      },
+      {
+        "fixture_id": "B04",
+        "result": "PASS",
+        "expected_documents": 3,
+        "reviewed_inputs": 9
+      },
+      {
+        "fixture_id": "B05",
+        "result": "PASS",
+        "expected_documents": 2,
+        "reviewed_inputs": 8
+      },
+      {
+        "fixture_id": "B06",
+        "result": "PASS",
+        "expected_documents": 1,
+        "reviewed_inputs": 8
+      }
+    ],
+    "authority_checks": "PASS",
+    "existing_index_verifier": "PASS",
+    "index_verifier_source_sha256": "83705e7ddd45801f4d8a4995aa98e7502312316301047abf7469c801d08c3571",
+    "protected_leaf_count": 105,
+    "protected_leaf_bytes_changed": 0,
+    "expected_map_entries": 15,
+    "input_map_entries": 57,
+    "frozen_reviews": 6,
+    "negative_controls": [
+      {
+        "case": "pending_authority",
+        "result": "REJECTED",
+        "mutation": "IN_MEMORY_ONLY"
+      },
+      {
+        "case": "stale_index",
+        "result": "REJECTED",
+        "mutation": "IN_MEMORY_ONLY"
+      },
+      {
+        "case": "empty_expected_map",
+        "result": "REJECTED",
+        "mutation": "IN_MEMORY_ONLY"
+      },
+      {
+        "case": "empty_input_map",
+        "result": "REJECTED",
+        "mutation": "IN_MEMORY_ONLY"
+      },
+      {
+        "case": "same_reviewer_session",
+        "result": "REJECTED",
+        "mutation": "IN_MEMORY_ONLY"
+      },
+      {
+        "case": "wrong_topology_owner",
+        "result": "REJECTED",
+        "mutation": "IN_MEMORY_ONLY"
+      },
+      {
+        "case": "substituted_review_evidence",
+        "result": "REJECTED",
+        "mutation": "IN_MEMORY_ONLY"
+      },
+      {
+        "case": "missing_frozen_binding",
+        "result": "REJECTED",
+        "mutation": "IN_MEMORY_ONLY"
+      },
+      {
+        "case": "substituted_package_leaf",
+        "result": "REJECTED",
+        "mutation": "IN_MEMORY_ONLY"
+      }
+    ],
+    "java_execution": false,
+    "scientific_execution_count": 0,
+    "method": "Independent Python readback of the pinned OracleLifecycle conditions and activation-plan metadata contract, plus execution of only the inspected read-only members/verify functions from pinned seal.py. No Java loader, parser, Maven, JDT or qualification test was run."
+  },
+  "attribution": [
+    {
+      "slot": 1,
+      "actual_session_id": "01a070f4-cc41-7d92-9cd6-947349a47622",
+      "original_assignment": 1,
+      "current_assignment": 1,
+      "followup_json_sha256": "5e9f7a0cbfdb3bb032d7132175125a1489b25438e7cff88fff70c77d667bb3e1",
+      "followup_md_sha256": "9c74758ae1eeb04a790ee04c7075ae6c47fe9a2d0e1435a113b8986a4913fbae",
+      "technical_verdict": "ACCEPT",
+      "E01": "CLOSED"
+    },
+    {
+      "slot": 2,
+      "actual_session_id": "01a070f5-1ae1-7523-b44c-a4b4eb05937e",
+      "original_assignment": 1,
+      "current_assignment": 2,
+      "assignment_effect": "Prospective reassignment recorded in the sealed slot-2 follow-up and confirmed by the final delivery clarification; historical slot-1 original labels are unchanged.",
+      "request_equivalence": "Verified committed requests differ only at /review_slot, 1 -> 2.",
+      "current_request_sha256": "77c0893e09936c83a6ff43f6b0a784d71f6d9afeb9093839a3666ea78e568585",
+      "followup_json_sha256": "c45f029d21065e8d1772e4ce917bff73a15c3e0dd6e1d12860f303ddb76530bc",
+      "followup_md_sha256": "9befce6a0623e0fad491faf45a1a24bd488211a8e4079e9bb5d4c324e2d2f1a4",
+      "technical_verdict": "ACCEPT",
+      "E01": "CLOSED"
+    }
+  ],
+  "status": "COMPLETE",
+  "unresolved_approval_conditions": [],
+  "publication_receipt_method": "Exact index, authority and this reconciliation record hashes identify the durable publication. No approval commit is claimed. All publication files are made read-only and their byte hashes are verified after preservation; the final record hash is delivered externally.",
+  "completed_at_utc": "2026-09-05 11:27:53 UTC"
+}
+

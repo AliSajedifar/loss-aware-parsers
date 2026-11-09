@@ -1,0 +1,103 @@
+{
+  "input_version": "neutral-reference-input-v2",
+  "package_id": "java-parser-v2-oracle-successors-v2",
+  "fixture_id": "B02",
+  "source_fixture_version": "1.0",
+  "review_status": "PENDING_INDEPENDENT_REVIEW",
+  "reviewer": "unassigned",
+  "reviewed_hashes": {},
+  "registration": "PREPARED_AFTER_OBSERVED_FAILURES",
+  "bindings": [
+    {
+      "cell": "B02/complete",
+      "source_file": "modules/app/src/main/java/app/UseShared.java",
+      "source_file_id": "file:47f25e6b05ca481edeb6c43e8fb3cba67c34d71ed4dd104566240e85136c9af2",
+      "source_sha256": "71342174e93e6fe249ace7bcf03ac96a3ee93875b02920847402011724b9af0e",
+      "observation_token": 2,
+      "observation_input": "fake/app-UseShared-complete.yaml",
+      "observation_input_sha256": "2824183b96b13ff7784eb293cfddff146c3e1d910b2cde0e84bb77d18c8efddb",
+      "declaration_file": "modules/lib/src/main/java/api/Target.java",
+      "declaration_file_id": "file:5ba10ebdefd12646fc80b46bcec0714952590d8a6a0e8b729b21ece5d40b9f53",
+      "declaration_source_sha256": "3950b73e3c5da8e6585842f54fa8d2f7aecaf086aba0002a13771e21a0f9b626",
+      "declaration_token": 1,
+      "declaration_input": "fake/lib-Target.yaml",
+      "declaration_input_sha256": "0d263818a03cd342af15e9754b66ac0e598a8f318cc56d9984200106a497a45f",
+      "observation": {
+        "token": 2,
+        "status": "RESOLVED_EXTERNAL",
+        "external_id": "external:cfc6e1639de8977c94f4e3359069917b7adba5940af6d46067a5761cddecef09",
+        "descriptor": "api.Target",
+        "origin": "fixture:modules/lib",
+        "external_identity": {
+          "environment_key": "10329df3ebd441d3cb3fce8d423076059fc2225715abf6c65ffaa53ecae7995e",
+          "origin": "fixture:modules/lib",
+          "binary_name": "api.Target",
+          "signature": ""
+        }
+      },
+      "source_slice": "api.Target value;",
+      "declaration_slice": "public final class Target {}",
+      "source_span": [
+        40,
+        57
+      ],
+      "declaration_span": [
+        14,
+        42
+      ],
+      "binding_kind": "EXACT_SOURCE_DECLARATION_ALIAS",
+      "legacy_external_id": "external:cfc6e1639de8977c94f4e3359069917b7adba5940af6d46067a5761cddecef09",
+      "external_id": "external:dba93721ac970502e160f8801f6121e1acbe032bad4c9e224a14c74979a7dbc5",
+      "external_semantic_key": "m2m-id-v1|kind=8:external|binaryName=10:api.Target|origin=91:fixture:modules/lib@sha256:0cdb2966b9d3830de52351f50096773860d6ffc70b9527218d5c027c588892fd|signature=0:",
+      "source_addressed_origin": "fixture:modules/lib@sha256:0cdb2966b9d3830de52351f50096773860d6ffc70b9527218d5c027c588892fd",
+      "origin_canonical_body": "fixture-external-origin-v1\nfixture:modules/lib\n41:modules/lib/src/main/java/api/Target.java=3950b73e3c5da8e6585842f54fa8d2f7aecaf086aba0002a13771e21a0f9b626\n41:modules/lib/src/main/java/dup/Shared.java=c846d1bc921ed964aab39967e9e4cb1ba7980cff9de2975be8c05c3c540426a3\n"
+    },
+    {
+      "cell": "B02/excluded-module",
+      "source_file": "modules/app/src/main/java/app/UseShared.java",
+      "source_file_id": "file:47f25e6b05ca481edeb6c43e8fb3cba67c34d71ed4dd104566240e85136c9af2",
+      "source_sha256": "71342174e93e6fe249ace7bcf03ac96a3ee93875b02920847402011724b9af0e",
+      "observation_token": 2,
+      "observation_input": "fake/app-UseShared-excluded-module.yaml",
+      "observation_input_sha256": "d4eed04d216341d78d2717fd7a96b41fa2be369cc5d4f49a9dd1a3df92d95a17",
+      "declaration_file": "modules/lib/src/main/java/api/Target.java",
+      "declaration_file_id": "file:5ba10ebdefd12646fc80b46bcec0714952590d8a6a0e8b729b21ece5d40b9f53",
+      "declaration_source_sha256": "3950b73e3c5da8e6585842f54fa8d2f7aecaf086aba0002a13771e21a0f9b626",
+      "declaration_token": 1,
+      "declaration_input": "fake/lib-Target.yaml",
+      "declaration_input_sha256": "0d263818a03cd342af15e9754b66ac0e598a8f318cc56d9984200106a497a45f",
+      "observation": {
+        "token": 2,
+        "status": "EXCLUDED",
+        "descriptor": "api.Target",
+        "cause": "SCOPE_EXCLUDED_BUILD_UNIT"
+      },
+      "source_slice": "api.Target value;",
+      "declaration_slice": "public final class Target {}",
+      "source_span": [
+        40,
+        57
+      ],
+      "declaration_span": [
+        14,
+        42
+      ],
+      "binding_kind": "PROJECT_EXCLUDED_DECLARATION",
+      "excluded_type_id": "type:f9be941bd33b2685171ad325df4fb10d9dea8556d45aa32592d9bae9be09cb4a",
+      "excluded_type_semantic_key": "m2m-id-v1|kind=4:type|declarationKind=5:CLASS|enclosing=0:|file=149:m2m-id-v1|kind=4:file|path=41:modules/lib/src/main/java/api/Target.java|root=69:root:a53472a3bd7b21fcfcd77f2dae5d5429a7939006d1eb858d9aec5e0415c63cf4|name=6:Target|package=3:api",
+      "excluded_root_id": "root:a53472a3bd7b21fcfcd77f2dae5d5429a7939006d1eb858d9aec5e0415c63cf4"
+    }
+  ],
+  "topology_amendments": [
+    {
+      "cell": "B02/complete",
+      "owner_unit_id": "unit:25f7ddcfaf1d9c1a4e42737af2b69dfcf43abdf3fe63721f1a1e40f3e3185d2c",
+      "owner_module_path": "modules/app",
+      "before": [],
+      "after": [
+        "modules/app->modules/lib"
+      ]
+    }
+  ],
+  "jdt_policy": "REAL_JDT_PROVIDER_WITH_TOPOLOGY_ONLY_NO_SYNTHETIC_RESOLUTION_BINDINGS"
+}

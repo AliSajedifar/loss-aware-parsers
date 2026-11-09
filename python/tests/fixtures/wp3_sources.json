@@ -1,0 +1,9 @@
+{
+  "repository": "wp3-multi-app-captured-witness",
+  "framework_context": {"catalog": "django-3.2-static-v1", "apps": []},
+  "files": [
+    {"path": "project/apps.py", "role": "CONFIGURATION", "text": "from django.apps import AppConfig as AC\nclass AlphaConfig(AC):\n    name = 'project.alpha'\n    label = 'ledger'\nclass BetaConfig(AC):\n    name = 'project.beta'\n    label = 'people'\n"},
+    {"path": "project/alpha/models.py", "role": "APPLICATION", "text": "from django.db import models as dm\nfrom django.db.models import ForeignKey as FK, OneToOneField as One\nfrom project.beta.models import Person as DirectPerson\nAlias = FK\nclass Link(dm.Model):\n    pass\nclass Account(dm.Model):\n    direct = Alias(DirectPerson)\n    relative = One('aCcOuNt')\n    self_link = dm.ForeignKey('self')\n    cross = dm.ManyToManyField('people.pErSoN', through='ledger.Link')\n    title = dm.CharField(max_length=30)\n    unknown = custom('people.Person')\nclass Abstract(dm.Model):\n    relative = FK('Account')\n    class Meta:\n        abstract = True\nclass Override(dm.Model):\n    class Meta:\n        app_label = 'special'\n    relation = FK('special.Override')\n"},
+    {"path": "project/beta/models.py", "role": "APPLICATION", "text": "from django.db import models\nclass Person(models.Model):\n    pass\n"}
+  ]
+}

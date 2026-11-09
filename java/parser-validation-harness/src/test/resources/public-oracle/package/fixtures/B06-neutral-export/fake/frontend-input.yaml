@@ -1,0 +1,85 @@
+input_version: "2.0"
+package_name: b06
+source: project/src/main/java/b06/Neutral.java
+encoding: UTF-8
+source_end_utf8: 350
+parse_status: PARSED_FULL
+native_candidate_counts: { declaration: 12, invocation: 4, annotation: 1, comment: 3 }
+declarations:
+  - { token: 1, kind: ANNOTATION, name: Flag, owner: absent, nesting: TOP_LEVEL, start_utf8: 36, end_utf8: 80 }
+  - { token: 2, kind: METHOD, name: value, owner: 1, nesting: NOT_APPLICABLE, start_utf8: 56, end_utf8: 78 }
+  - { token: 3, kind: CLASS, name: Neutral, owner: absent, nesting: TOP_LEVEL, start_utf8: 118, end_utf8: 349 }
+  - { token: 4, kind: FIELD, name: field, owner: 3, nesting: NOT_APPLICABLE, source_order_ordinal: 0, declared_type_syntax: String, start_utf8: 163, end_utf8: 176 }
+  - { token: 5, kind: CLASS, name: Member, owner: 3, nesting: MEMBER, start_utf8: 179, end_utf8: 194 }
+  - { token: 6, kind: METHOD, name: source, owner: 3, nesting: NOT_APPLICABLE, start_utf8: 198, end_utf8: 327, body_start_utf8: 212, body_end_utf8: 327 }
+  - { token: 7, kind: CLASS, name: Local, owner: 6, nesting: LOCAL, source_order_ordinal: 0, start_utf8: 218, end_utf8: 232 }
+  - { token: 8, kind: CLASS, name: "<anonymous>", owner: 6, nesting: ANONYMOUS, source_order_ordinal: 1, start_utf8: 256, end_utf8: 271 }
+  - { token: 9, kind: METHOD, name: target, owner: 3, nesting: NOT_APPLICABLE, start_utf8: 331, end_utf8: 347, body_start_utf8: 345, body_end_utf8: 347 }
+  - { token: 10, kind: CONSTRUCTOR, name: Neutral, owner: 3, nesting: NOT_APPLICABLE, implicit: true, provenance: LANGUAGE_IMPLICIT }
+  - { token: 11, kind: CONSTRUCTOR, name: Member, owner: 5, nesting: NOT_APPLICABLE, implicit: true, provenance: LANGUAGE_IMPLICIT }
+  - { token: 12, kind: CONSTRUCTOR, name: Local, owner: 7, nesting: NOT_APPLICABLE, implicit: true, provenance: LANGUAGE_IMPLICIT }
+invocations:
+  - { token: 20, kind: CONSTRUCTOR_CALL, caller: 6, lexical_name: Object, lexical_descriptor: "new Object() {}", argument_count: 0, start_utf8: 256, end_utf8: 271 }
+  - { token: 21, kind: METHOD_CALL, caller: 6, lexical_name: toString, lexical_descriptor: "field.toString()", receiver_start_utf8: 277, receiver_end_utf8: 282, argument_count: 0, start_utf8: 277, end_utf8: 293 }
+  - { token: 22, kind: METHOD_CALL, caller: 6, lexical_name: target, lexical_descriptor: "target()", argument_count: 0, start_utf8: 299, end_utf8: 307 }
+  - { token: 23, kind: METHOD_CALL, caller: 6, lexical_name: missing, lexical_descriptor: "missing()", argument_count: 0, start_utf8: 313, end_utf8: 322 }
+annotations:
+  - token: 30
+    target: 3
+    start_utf8: 112
+    end_utf8: 117
+    member_values:
+      - member_name: value
+        value_kind: LITERAL
+        origin: DEFAULT
+        resolution_token: 31
+        normalized_value: { kind: LITERAL, literal_kind: INT, canonical_value: "7" }
+comments:
+  - { token: 40, comment_kind: LINE, association_status: FILE_OWNED, start_utf8: 14, end_utf8: 35, adjacency_targets: [] }
+  - { token: 41, comment_kind: JAVADOC, association_status: OWNED, containment_owner: 3, doc_target: 3, start_utf8: 82, end_utf8: 111, adjacency_targets: [3] }
+  - { token: 42, comment_kind: LINE, association_status: OWNED, containment_owner: 3, start_utf8: 142, end_utf8: 160, adjacency_targets: [4] }
+lexical_facts:
+  - { target: 1, role: TYPE, start_utf8: 47, end_utf8: 51 }
+  - { target: 3, role: TYPE, start_utf8: 130, end_utf8: 137 }
+  - { target: 5, role: TYPE, start_utf8: 185, end_utf8: 191 }
+  - { target: 7, role: TYPE, start_utf8: 224, end_utf8: 229 }
+  - { target: 2, role: METHOD, start_utf8: 60, end_utf8: 65 }
+  - { target: 6, role: METHOD, start_utf8: 203, end_utf8: 209 }
+  - { target: 9, role: METHOD, start_utf8: 336, end_utf8: 342 }
+  - { target: 4, role: FIELD, start_utf8: 170, end_utf8: 175 }
+  - { target: 6, role: LOCAL, start_utf8: 244, end_utf8: 253 }
+resolutions:
+  - token: 4
+    status: RESOLVED_EXTERNAL
+    external_id: "external:f0d8d6a83872c2e3ebb6000a4fa783881db81c94d9fad79449c1fe918d6b804b"
+    descriptor: java.lang.String
+    origin: java.base
+    external_identity: { environment_key: "8291dadf2e05371a3b4f16e38cc783ca323bb59b6afb51c15eb4c202859c7865", origin: java.base, binary_name: java.lang.String, signature: "" }
+  - { token: 30, status: RESOLVED_LOCAL, stable_id: "type:0ba33569edb428522d328e31279e8bec302b232264884f0c4908ab3fcf3fdcf8", descriptor: b06.Flag }
+  - { token: 31, status: NOT_APPLICABLE, descriptor: "literal 7", cause: LITERAL_VALUE }
+  - token: 20
+    status: RESOLVED_EXTERNAL
+    external_id: "external:0d6c1b8d8b5917b0198838d278d51c2b30dc0ad4f9b3fa2563f5ab0c496b02b7"
+    descriptor: "java.lang.Object#<init>()"
+    origin: java.base
+    external_identity: { environment_key: "8291dadf2e05371a3b4f16e38cc783ca323bb59b6afb51c15eb4c202859c7865", origin: java.base, binary_name: java.lang.Object, signature: "<init>()" }
+    declaring_type: { reference_kind: EXTERNAL, external_id: "external:6e69be65ff239f2ed41d3c6e0a94b5b60a9a1d8765c9e5f0125b43831dfbb3ae", descriptor: java.lang.Object, origin: java.base }
+  - token: 21
+    status: RESOLVED_EXTERNAL
+    external_id: "external:d0fdc7a8800351dbebde6e2d73e9699311aece9475464aa258726a3a9f6f6c9d"
+    descriptor: "java.lang.String#toString()"
+    origin: java.base
+    external_identity: { environment_key: "8291dadf2e05371a3b4f16e38cc783ca323bb59b6afb51c15eb4c202859c7865", origin: java.base, binary_name: java.lang.String, signature: "toString()" }
+    declaring_type: { reference_kind: EXTERNAL, external_id: "external:f0d8d6a83872c2e3ebb6000a4fa783881db81c94d9fad79449c1fe918d6b804b", descriptor: java.lang.String, origin: java.base }
+    receiver_type: { reference_kind: EXTERNAL, external_id: "external:f0d8d6a83872c2e3ebb6000a4fa783881db81c94d9fad79449c1fe918d6b804b", descriptor: java.lang.String, origin: java.base }
+  - token: 22
+    status: RESOLVED_LOCAL
+    stable_id: "exec:86988db6fabe41351be2da9b70c25326f04110bb18eb7ef4fc5173d66cb4a3b3"
+    descriptor: "b06.Neutral#target()"
+    declaring_type: { reference_kind: LOCAL, stable_id: "type:70ffaed53973c7999fc1c35033d2a71d10624189fd41e21c7b4584b84fe88225", descriptor: b06.Neutral }
+    receiver_type: { reference_kind: LOCAL, stable_id: "type:70ffaed53973c7999fc1c35033d2a71d10624189fd41e21c7b4584b84fe88225", descriptor: b06.Neutral }
+  - token: 23
+    status: UNRESOLVED
+    descriptor: "missing()"
+    cause: NO_DECLARATION
+    receiver_type: { reference_kind: LOCAL, stable_id: "type:70ffaed53973c7999fc1c35033d2a71d10624189fd41e21c7b4584b84fe88225", descriptor: b06.Neutral }

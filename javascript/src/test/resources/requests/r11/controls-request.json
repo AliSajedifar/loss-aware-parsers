@@ -1,0 +1,68 @@
+{
+  "route": "PROJECT_ROOTS_R9",
+  "repository_key": "bounded-collection:r11-controls",
+  "revision": "source-defined-r11",
+  "input_root": "src/test/resources/r11/project",
+  "roots": [
+    "."
+  ],
+  "content_manifest_sha256": "0dff9f088d71ce8c3fd71d9f57e94d927a77fa4a3d33cf3f368ca7fb1646485e",
+  "profiles": [
+    {
+      "root": ".",
+      "goal": "MODULE",
+      "jsx": false,
+      "realm": "BROWSER",
+      "purpose": "PRODUCTION",
+      "extensions": [],
+      "directory_index": false,
+      "aliases": [],
+      "adopt_jsconfig": false,
+      "configuration_evidence": []
+    },
+    {
+      "root": "packages/cjs",
+      "goal": "COMMONJS",
+      "jsx": false,
+      "realm": "SERVER",
+      "purpose": "PRODUCTION",
+      "extensions": [
+        ".js",
+        ".cjs",
+        ".json"
+      ],
+      "directory_index": true,
+      "aliases": [],
+      "adopt_jsconfig": false,
+      "configuration_evidence": []
+    },
+    {
+      "root": "packages/dual/common.cjs",
+      "goal": "COMMONJS",
+      "jsx": false,
+      "realm": "SERVER",
+      "purpose": "PRODUCTION",
+      "extensions": [
+        ".js",
+        ".cjs",
+        ".json"
+      ],
+      "directory_index": true,
+      "aliases": [],
+      "adopt_jsconfig": false,
+      "configuration_evidence": []
+    }
+  ],
+  "memberships": [],
+  "exclude": [],
+  "upstream": [],
+  "boundary": "Complete parser-owned control bytes; programs and configuration are not executed",
+  "source_provenance": [
+    {
+      "pattern": "**",
+      "origin": "HANDWRITTEN",
+      "ownership": "FIRST_PARTY",
+      "reason": "Supplied R11 parser control data and retained R10 graph patterns"
+    }
+  ]
+}

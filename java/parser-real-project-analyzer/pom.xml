@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.mono2micro</groupId>
+    <artifactId>mono2micro-java-parser</artifactId>
+    <version>0.1.0-SNAPSHOT</version>
+  </parent>
+  <artifactId>parser-real-project-analyzer</artifactId>
+  <name>Mono2Micro Subject-Neutral Real Project Analyzer</name>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.mono2micro</groupId>
+      <artifactId>parser-project-intake</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>org.mono2micro</groupId>
+      <artifactId>parser-validation-harness</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>org.mono2micro</groupId>
+      <artifactId>parser-decomposition-baseline</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>org.mono2micro</groupId>
+      <artifactId>frontend-jdt</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>com.fasterxml.jackson.dataformat</groupId>
+      <artifactId>jackson-dataformat-yaml</artifactId>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <configuration>
+          <archive>
+            <manifest>
+              <addClasspath>true</addClasspath>
+              <classpathPrefix>lib/</classpathPrefix>
+              <mainClass>org.mono2micro.parser.validation.harness.RealProjectAnalyzer</mainClass>
+            </manifest>
+          </archive>
+        </configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-dependency-plugin</artifactId>
+        <version>3.9.0</version>
+        <executions>
+          <execution>
+            <id>copy-runtime-classpath</id>
+            <!-- Refreshed before the tests run so the runtime library the analyzer executes from
+                 is verified against this reactor build rather than against a previous one. -->
+            <phase>process-test-classes</phase>
+            <goals><goal>copy-dependencies</goal></goals>
+            <configuration>
+              <includeScope>runtime</includeScope>
+              <outputDirectory>${project.build.directory}/lib</outputDirectory>
+              <overWriteIfNewer>false</overWriteIfNewer>
+              <overWriteReleases>false</overWriteReleases>
+              <!-- Reactor modules are snapshots. Without this the runtime lib directory keeps
+                   whichever build first populated it, so the executed analyzer can silently lag
+                   the reactor it was built from and a sealed runtime hash can describe code that
+                   is no longer in the tree. Release coordinates are immutable and are not
+                   rewritten. -->
+              <overWriteSnapshots>true</overWriteSnapshots>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
+</project>

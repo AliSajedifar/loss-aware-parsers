@@ -1,0 +1,32 @@
+{
+  "s02": {
+    "repository": "wp2-s02",
+    "files": [
+      {"path": "caller.py", "role": "APPLICATION", "text": "from provider import saved\nsaved()\n"},
+      {"path": "provider.py", "role": "APPLICATION", "text": "def step():\n    return 1\nsaved = step\ndef step():\n    return 2\n"}
+    ]
+  },
+  "s08": {
+    "repository": "wp2-s08",
+    "files": [
+      {"path": "caller.py", "role": "APPLICATION", "text": "from provider import run\nimport provider as p\nrun()\np.run()\n"},
+      {"path": "provider.py", "role": "APPLICATION", "text": "def run():\n    return 1\nclass Base:\n    pass\n"}
+    ]
+  },
+  "package": {
+    "repository": "wp2-package",
+    "files": [
+      {"path": "app.py", "role": "APPLICATION", "text": "from pkg import step, Base, LIMIT\nfrom pkg import *\nimport pkg as facade\nstep()\nfacade.step()\nclass Child(Base, facade.Base):\n    pass\n"},
+      {"path": "pkg/__init__.py", "role": "APPLICATION", "text": "from .impl import step, Base, LIMIT\nfrom .cycle import step as cycled\n__all__ = [\"step\", \"Base\"] + [\"LIMIT\", \"cycled\"]\n"},
+      {"path": "pkg/impl.py", "role": "APPLICATION", "text": "from .cycle import step as again\ndef step():\n    return 1\nclass Base:\n    pass\nLIMIT = 3\n"},
+      {"path": "pkg/cycle.py", "role": "APPLICATION", "text": "from .impl import step\n__all__ = [\"step\"]\n"}
+    ]
+  },
+  "scope": {
+    "repository": "wp2-scope",
+    "files": [
+      {"path": "provider.py", "role": "APPLICATION", "text": "def run():\n    return 1\nclass Base:\n    pass\n"},
+      {"path": "scope.py", "role": "APPLICATION", "text": "from provider import run, Base\ndef outer(a, /, b=run(), *args, flag=run(), **kw):\n    saved = run\n    def inner():\n        nonlocal saved\n        saved = run\n        return saved()\n    global exported\n    exported = run\n    thunk = lambda x=run(): x()\n    values = [run() for run in factory()]\n    return {\"v\": run(), \"s\": f\"{run()}\", \"inner\": inner()}\nclass C(Base):\n    run = opaque\n    probe = run()\n    def method(self):\n        return run()\nclass D(C, Base):\n    pass\ndef shadow():\n    run()\n    run = opaque\n@wrap(run())\ndef decorated():\n    return run()\nclass Dynamic(make_base()):\n    pass\nexported()\ndecorated()\n"}
+    ]
+  }
+}

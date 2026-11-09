@@ -1,0 +1,7 @@
+# Bash is executed through WSL; checkout settings must not introduce CRLF.
+scripts/*.sh text eol=lf
+
+# Source spans, hashes and authored expectations depend on these original bytes.
+# This also preserves deliberately CRLF source fixtures.
+tests/fixtures/** -text
+tests/expected/** -text

@@ -1,0 +1,114 @@
+{
+  "input_version": "neutral-reference-input-v2",
+  "package_id": "java-parser-v2-oracle-successors-v2",
+  "fixture_id": "B01",
+  "source_fixture_version": "1.0",
+  "review_status": "PENDING_INDEPENDENT_REVIEW",
+  "reviewer": "unassigned",
+  "reviewed_hashes": {},
+  "registration": "PREPARED_AFTER_OBSERVED_FAILURES",
+  "bindings": [
+    {
+      "cell": "B01/baseline",
+      "source_file": "project/src/main/java/app/UsesMissing.java",
+      "source_file_id": "file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34",
+      "source_sha256": "045d216811e4e66a0d079987ff15ec5f97684437441a56cfd1076fd68a3faf11",
+      "observation_token": 2,
+      "observation_input": "fake/frontend-input-baseline.yaml",
+      "observation_input_sha256": "2c02be566b8fc7c5489d38587114b53ce7d869956fc4654ce80fa28c42165b68",
+      "declaration_file": "dependency/src/main/java/dep/Missing.java",
+      "declaration_file_id": "file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e",
+      "declaration_source_sha256": "60a17053a01548406244a193808a124473094d01676ef56b744787bb644cd1d5",
+      "declaration_token": 1,
+      "declaration_input": "fake/dependency-Missing.yaml",
+      "declaration_input_sha256": "539995b8dddc9ad44248cf57b9d3ecaf85c8d2344be2382968cd17d1c122cbe7",
+      "observation": {
+        "token": 2,
+        "status": "RESOLVED_EXTERNAL",
+        "external_id": "external:567c53cba98b8ac044e8b0d632fe0fde3cd73308e23e5147d4e3452c1168f265",
+        "descriptor": "dep.Missing",
+        "origin": "fixture:dependency",
+        "external_identity": {
+          "environment_key": "8291dadf2e05371a3b4f16e38cc783ca323bb59b6afb51c15eb4c202859c7865",
+          "origin": "fixture:dependency",
+          "binary_name": "dep.Missing",
+          "signature": ""
+        }
+      },
+      "source_slice": "Missing field;",
+      "declaration_slice": "public final class Missing {\n  private Missing() {}\n\n  public static void call() {}\n}",
+      "source_span": [
+        57,
+        71
+      ],
+      "declaration_span": [
+        14,
+        99
+      ],
+      "binding_kind": "EXACT_SOURCE_DECLARATION_ALIAS",
+      "legacy_external_id": "external:567c53cba98b8ac044e8b0d632fe0fde3cd73308e23e5147d4e3452c1168f265",
+      "external_id": "external:9f9fc154967672ac0eef2949d7b6251ef4506e4611a1c3cf8e250ee871b6fef4",
+      "external_semantic_key": "m2m-id-v1|kind=8:external|binaryName=11:dep.Missing|origin=90:fixture:dependency@sha256:eb99ce7bd40a72c37c8ce04502f851c724b13113f7ef290ba1e99543c0485612|signature=0:",
+      "source_addressed_origin": "fixture:dependency@sha256:eb99ce7bd40a72c37c8ce04502f851c724b13113f7ef290ba1e99543c0485612",
+      "origin_canonical_body": "fixture-external-origin-v1\nfixture:dependency\n41:dependency/src/main/java/dep/Missing.java=60a17053a01548406244a193808a124473094d01676ef56b744787bb644cd1d5\n"
+    },
+    {
+      "cell": "B01/baseline",
+      "source_file": "project/src/main/java/app/UsesMissing.java",
+      "source_file_id": "file:c30cfc6d8b6a0ac6b6f1cf2ed9295ce9d5fedd79a346fb1f51917c352be7db34",
+      "source_sha256": "045d216811e4e66a0d079987ff15ec5f97684437441a56cfd1076fd68a3faf11",
+      "observation_token": 20,
+      "observation_input": "fake/frontend-input-baseline.yaml",
+      "observation_input_sha256": "2c02be566b8fc7c5489d38587114b53ce7d869956fc4654ce80fa28c42165b68",
+      "declaration_file": "dependency/src/main/java/dep/Missing.java",
+      "declaration_file_id": "file:a02d20dfe535a823bd562b17dc2ddf4ca26aa1d0c03dcaf10c1318d67745a68e",
+      "declaration_source_sha256": "60a17053a01548406244a193808a124473094d01676ef56b744787bb644cd1d5",
+      "declaration_token": 3,
+      "declaration_input": "fake/dependency-Missing.yaml",
+      "declaration_input_sha256": "539995b8dddc9ad44248cf57b9d3ecaf85c8d2344be2382968cd17d1c122cbe7",
+      "observation": {
+        "token": 20,
+        "status": "RESOLVED_EXTERNAL",
+        "external_id": "external:4668d7f112ca171894a6d9da510b2fd71ab714d72de11d597f8addee7bdb9b5e",
+        "descriptor": "dep.Missing#call()",
+        "origin": "fixture:dependency",
+        "external_identity": {
+          "environment_key": "8291dadf2e05371a3b4f16e38cc783ca323bb59b6afb51c15eb4c202859c7865",
+          "origin": "fixture:dependency",
+          "binary_name": "dep.Missing",
+          "signature": "call()"
+        },
+        "declaring_type": {
+          "reference_kind": "EXTERNAL",
+          "external_id": "external:567c53cba98b8ac044e8b0d632fe0fde3cd73308e23e5147d4e3452c1168f265",
+          "descriptor": "dep.Missing",
+          "origin": "fixture:dependency"
+        },
+        "receiver_type": {
+          "reference_kind": "EXTERNAL",
+          "external_id": "external:567c53cba98b8ac044e8b0d632fe0fde3cd73308e23e5147d4e3452c1168f265",
+          "descriptor": "dep.Missing",
+          "origin": "fixture:dependency"
+        }
+      },
+      "source_slice": "Missing.call()",
+      "declaration_slice": "public static void call() {}",
+      "source_span": [
+        92,
+        106
+      ],
+      "declaration_span": [
+        69,
+        97
+      ],
+      "binding_kind": "EXACT_SOURCE_DECLARATION_ALIAS",
+      "legacy_external_id": "external:4668d7f112ca171894a6d9da510b2fd71ab714d72de11d597f8addee7bdb9b5e",
+      "external_id": "external:31ec54283ad3a74eddd52c64fca7522e0d68a84dfe4253625e81067304ea1847",
+      "external_semantic_key": "m2m-id-v1|kind=8:external|binaryName=11:dep.Missing|origin=90:fixture:dependency@sha256:eb99ce7bd40a72c37c8ce04502f851c724b13113f7ef290ba1e99543c0485612|signature=6:call()",
+      "source_addressed_origin": "fixture:dependency@sha256:eb99ce7bd40a72c37c8ce04502f851c724b13113f7ef290ba1e99543c0485612",
+      "origin_canonical_body": "fixture-external-origin-v1\nfixture:dependency\n41:dependency/src/main/java/dep/Missing.java=60a17053a01548406244a193808a124473094d01676ef56b744787bb644cd1d5\n"
+    }
+  ],
+  "topology_amendments": [],
+  "jdt_policy": "REAL_JDT_PROVIDER_WITH_TOPOLOGY_ONLY_NO_SYNTHETIC_RESOLUTION_BINDINGS"
+}

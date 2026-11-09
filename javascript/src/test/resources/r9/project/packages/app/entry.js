@@ -1,0 +1,13 @@
+import primary, { run, marker } from '@fixture/lib';
+import { stable } from '../lib/cycle-b.js';
+import { shared, collide } from '../lib/ambiguous.js';
+import { transform, default as absentDefault } from '../lib/diamond.js';
+import { changing } from '../lib/core.js';
+import './excluded.js';
+import './theme.css';
+import 'declared-remote';
+import 'unknown-bare';
+import './later.js';
+import '@fixture/lib/blocked';
+export const result = run(marker);
+primary(result); stable(result); transform(result); changing(result); collide();

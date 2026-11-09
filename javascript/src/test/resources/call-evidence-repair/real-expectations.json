@@ -1,0 +1,18 @@
+{
+  "bytes": 1831,
+  "source_path": "themes/default/bootstrap/js/transition.js",
+  "positive": {
+    "site_start": 435,
+    "site_id": "invocation:e40933b851af6743503fa6a93530a1902e8c49162f143c5456c8e49f407a9ebe",
+    "callee_start": 435,
+    "callee_end": 1821,
+    "target_id": "exec:a9780f700ebb6952f81cc9bcf42cf7dd5c6f8d7f1942868797751e0d0097d364"
+  },
+  "scope": "Entire 1831-byte saved source; parsing only; not application execution",
+  "negative": {
+    "callee": "setTimeout",
+    "reason": "external callable body not established"
+  },
+  "source_id": "file:f7d00ac5b64869eef8785f367d55febe977c046d61171b5ab58f79ae14f0c1af",
+  "sha256": "5b2606fbecaf0a266f2c4e7d92aee164297c7b84d6ab08d86485263dfc683e31"
+}

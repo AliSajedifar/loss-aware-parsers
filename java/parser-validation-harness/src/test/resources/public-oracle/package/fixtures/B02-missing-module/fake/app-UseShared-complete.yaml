@@ -1,0 +1,21 @@
+# Controlled fake frontend observations for the complete variant. These are IMPLEMENTATION INPUTS
+# that drive execution; they are not oracle evidence and they do not state an approved expected fact.
+input_version: "2.0"
+package_name: app
+source: modules/app/src/main/java/app/UseShared.java
+encoding: UTF-8
+source_end_utf8: 60
+parse_status: PARSED_FULL
+native_candidate_counts: { declaration: 3, invocation: 0, annotation: 0, comment: 0 }
+declarations:
+  - { token: 1, kind: CLASS, name: UseShared, owner: absent, nesting: TOP_LEVEL, start_utf8: 14, end_utf8: 59 }
+  - { token: 2, kind: FIELD, name: value, owner: 1, nesting: NOT_APPLICABLE, source_order_ordinal: 0, declared_type_syntax: api.Target, start_utf8: 40, end_utf8: 57 }
+  - { token: 3, kind: CONSTRUCTOR, name: UseShared, owner: 1, nesting: NOT_APPLICABLE, implicit: true, provenance: LANGUAGE_IMPLICIT }
+invocations: []
+resolutions:
+  - token: 2
+    status: RESOLVED_EXTERNAL
+    external_id: "external:cfc6e1639de8977c94f4e3359069917b7adba5940af6d46067a5761cddecef09"
+    descriptor: api.Target
+    origin: "fixture:modules/lib"
+    external_identity: { environment_key: "10329df3ebd441d3cb3fce8d423076059fc2225715abf6c65ffaa53ecae7995e", origin: "fixture:modules/lib", binary_name: api.Target, signature: "" }

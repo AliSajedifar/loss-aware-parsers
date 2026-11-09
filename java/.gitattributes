@@ -1,0 +1,18 @@
+* text=auto
+*.java text eol=lf
+# This annotation fixture is pinned to exact CRLF bytes, including source offsets.
+parser-real-project-analyzer/src/test/resources/ecommerce-annotation/UserServiceImpl.java -text -eol whitespace=cr-at-eol
+*.xml text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+mvnw text eol=lf
+mvnw.cmd text eol=crlf
+
+# Reviewed fixtures are hashed as exact bytes, including on future Git checkouts.
+fixtures/** -text -eol
+parser-validation-harness/src/test/resources/public-oracle/** -text -eol
+
+# The r3 schema contract verifies the exact original resource bytes.
+docs/research/java-static-semantics-extension-v1-schema-r3.json -text -eol
