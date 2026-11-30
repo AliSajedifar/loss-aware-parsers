@@ -93,7 +93,9 @@ Each module owns its intake, extraction, native representation and validation pa
 
 Similar field names or statuses do not imply interchangeable schemas. Follow each native contract when consuming or extending the output. The developer guides identify the extraction rules, fixtures, focused tests and downstream compatibility considerations for each module.
 
-This repository provides parser workflows. It does not provide the complete Adapter/Methods/Evaluation system or establish the results of a downstream decomposition method.
+To use a validated package downstream, choose a workflow in the [Mono2Micro Benchmark](https://github.com/AliSajedifar/microservice-decomposition-benchmark). Its [method Adapter contracts](https://github.com/AliSajedifar/microservice-decomposition-benchmark/blob/main/adapter/docs/DATA_CONTRACTS.md) specify the accepted producer, source bindings and any required cohort evidence. Its [Baseline usage guide](https://github.com/AliSajedifar/microservice-decomposition-benchmark/blob/main/baseline-benchmark/docs/USAGE.md#from-your-python-source-to-a-result) demonstrates a fresh Python capture through all five families on Tide.
+
+The study used the [four-language PetClinic applications](https://github.com/AliSajedifar/petclinic-cross-language-benchmark) as experimental subjects. You can also supply your own project through the language guides above. For the demonstrated parser revisions and the study's source snapshots, see the [research artifact guide](https://github.com/AliSajedifar/microservice-decomposition-benchmark/blob/main/docs/RESEARCH_ARTIFACTS.md).
 
 Static analysis is not automatically a sandbox for arbitrary projects. In particular, [Java Maven metadata preparation](java/docs/real-project-analysis.md#what-metadata-evaluation-runs) can execute project tooling/extensions, and Go loading may require compiler/cgo tooling. Use trusted project build configurations and the documented preparation boundaries. Outputs can contain original source bytes and paths; semantic exclusion does not imply redaction.
 
